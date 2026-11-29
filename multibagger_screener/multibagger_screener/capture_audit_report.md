@@ -1,4 +1,4 @@
-# Top-mover capture-recall audit — 2026-11-20
+# Top-mover capture-recall audit — 2026-11-27
 
 **Recall is a DIAGNOSTIC, not the objective.** The system optimizes
 risk-adjusted expectancy (VALIDATION_REPORT.md), deliberately not recall.
@@ -9,63 +9,63 @@ as-of the latest completed bar in the local cache.
 Labels: **CAUGHT EARLY** (flagged with most of the move ahead) · **CAUGHT** (mid-move) · **CAUGHT LATE** (most of the move gone) · **ALREADY FLAGGED** (CONFIRMED before the window — on the radar, no fresh alert) · **EXTENDED / NO ENTRY** (straight-up, deliberately not chased) · **ANTICIPATION ONLY** (watchlist tier, zero capital) · **TOO YOUNG** (<260 bars, only the EP class can fire) · **NO STRUCTURE** (never passed the trend template) · **MISSED** (defect).
 
 
-## 1w window  (2026-11-13 → 2026-11-20)
+## 1w window  (2026-11-20 → 2026-11-27)
 
-_Recall: **4/7** of the top movers caught (raw) · **4/4** of the ones the strategy could act on (3 structurally ineligible: too young / no Stage-2 structure / never paused) — 3 early/mid, 0 late, 1 already-standing_
-
-| # | Symbol | Return | Class | Identified when | Signal | Move left at signal | Note |
-|--:|--------|-------:|-------|-----------------|--------|--------------------:|------|
-| 1 | **GREAVESCOT** | +18.7% | CAUGHT EARLY | 2026-11-13 | CONFIRMED (watch pivot) | +24.4% | already CONFIRMED entering the window; flagged with most of the move still ahead |
-| 2 | **TTKHLTCARE** | +18.3% | CAUGHT | 2026-11-17 | EPISODIC PIVOT | +3.8% | flagged mid-move |
-| 3 | **SGFIN** | +17.6% | CAUGHT EARLY | 2026-11-13 | CONFIRMED (watch pivot) | +20.7% | already CONFIRMED entering the window; flagged with most of the move still ahead |
-| 4 | **SGMART** | +16.5% | ALREADY FLAGGED | — | — | — | CONFIRMED before the window opened — on the radar the whole time, no fresh transition alert |
-| 5 | **DEEPAKFERT** | +13.9% | NO STRUCTURE | — | — | — | never passed the Stage-2 8-point trend template — did not meet the mechanical uptrend gate |
-| 6 | **YATRA** | +13.9% | NO STRUCTURE | — | — | — | never passed the Stage-2 8-point trend template — did not meet the mechanical uptrend gate |
-| 7 | **BLUESTARCO** | +12.8% | ANTICIPATION ONLY | — | — | — | reached the Stage-1 watchlist tier (zero-capital by design) but never CONFIRMED |
-
-## 1m window  (2026-10-21 → 2026-11-20)
-
-_Recall: **5/7** of the top movers caught (raw) · **5/5** of the ones the strategy could act on (2 structurally ineligible: too young / no Stage-2 structure / never paused) — 5 early/mid, 0 late, 0 already-standing_
+_Recall: **2/7** of the top movers caught (raw) · **2/2** of the ones the strategy could act on (5 structurally ineligible: too young / no Stage-2 structure / never paused) — 2 early/mid, 0 late, 0 already-standing_
 
 | # | Symbol | Return | Class | Identified when | Signal | Move left at signal | Note |
 |--:|--------|-------:|-------|-----------------|--------|--------------------:|------|
-| 1 | **RAMKY** | +52.7% | NO STRUCTURE | — | — | — | never passed the Stage-2 8-point trend template — did not meet the mechanical uptrend gate |
-| 2 | **SGMART** | +46.0% | CAUGHT EARLY | 2026-10-23 | CONFIRMED (watch pivot) | +39.0% | already CONFIRMED entering the window; flagged with most of the move still ahead |
-| 3 | **ICIL** | +41.2% | CAUGHT EARLY | 2026-10-29 | CONFIRMED (watch pivot) | +32.2% | flagged with most of the move still ahead |
-| 4 | **GREAVESCOT** | +38.5% | CAUGHT EARLY | 2026-11-02 | CONFIRMED (watch pivot) | +36.2% | flagged with most of the move still ahead |
-| 5 | **FAZE3Q** | +36.1% | EXTENDED / NO ENTRY | — | — | — | in a straight-up run (EXTENDED) — deliberately not chased; the intended entry is an EXTENDED->pullback re-entry that never set up |
-| 6 | **SSWL** | +34.0% | CAUGHT EARLY | 2026-10-21 | CONFIRMED (watch pivot) | +50.4% | already CONFIRMED entering the window; flagged with most of the move still ahead |
-| 7 | **ATHERENERG** | +33.7% | CAUGHT EARLY | 2026-10-26 | CONFIRMED (watch pivot) | +28.3% | flagged with most of the move still ahead |
+| 1 | **HUBTOWN** | +25.7% | NO STRUCTURE | — | — | — | never passed the Stage-2 8-point trend template — did not meet the mechanical uptrend gate |
+| 2 | **GREAVESCOT** | +20.3% | EXTENDED / NO ENTRY | — | — | — | in a straight-up run (EXTENDED) — deliberately not chased; the intended entry is an EXTENDED->pullback re-entry that never set up |
+| 3 | **WAAREERTL** | +19.1% | NO STRUCTURE | — | — | — | never passed the Stage-2 8-point trend template — did not meet the mechanical uptrend gate |
+| 4 | **JWL** | +17.6% | NO STRUCTURE | — | — | — | never passed the Stage-2 8-point trend template — did not meet the mechanical uptrend gate |
+| 5 | **POLICYBZR** | +16.0% | NO STRUCTURE | — | — | — | never passed the Stage-2 8-point trend template — did not meet the mechanical uptrend gate |
+| 6 | **BEML** | +14.3% | CAUGHT EARLY | 2026-11-20 | CONFIRMED (watch pivot) | +16.1% | already CONFIRMED entering the window; flagged with most of the move still ahead |
+| 7 | **ARIS** | +13.6% | CAUGHT EARLY | 2026-11-20 | CONFIRMED (watch pivot) | +22.4% | already CONFIRMED entering the window; flagged with most of the move still ahead |
 
-## 3m window  (2026-08-21 → 2026-11-20)
+## 1m window  (2026-10-28 → 2026-11-27)
 
-_Recall: **6/7** of the top movers caught (raw) · **6/6** of the ones the strategy could act on (1 structurally ineligible: too young / no Stage-2 structure / never paused) — 5 early/mid, 1 late, 0 already-standing_
+_Recall: **3/7** of the top movers caught (raw) · **3/3** of the ones the strategy could act on (4 structurally ineligible: too young / no Stage-2 structure / never paused) — 3 early/mid, 0 late, 0 already-standing_
 
 | # | Symbol | Return | Class | Identified when | Signal | Move left at signal | Note |
 |--:|--------|-------:|-------|-----------------|--------|--------------------:|------|
-| 1 | **RAYMOND** | +86.4% | CAUGHT EARLY | 2026-08-21 | CONFIRMED (watch pivot) | +108.2% | already CONFIRMED entering the window; flagged with most of the move still ahead |
-| 2 | **SSWL** | +77.9% | CAUGHT EARLY | 2026-08-21 | CONFIRMED (watch pivot) | +99.6% | already CONFIRMED entering the window; flagged with most of the move still ahead |
-| 3 | **PARAGMILK** | +49.4% | CAUGHT LATE | 2026-11-13 | CONFIRMED (watch pivot) | +6.0% | flagged, but most of the move was already gone |
-| 4 | **SHREEJISPG** | +47.3% | CAUGHT EARLY | 2026-09-08 | CONFIRMED (watch pivot) | +32.4% | flagged with most of the move still ahead |
-| 5 | **SUNTV** | +47.1% | ANTICIPATION ONLY | — | — | — | reached the Stage-1 watchlist tier (zero-capital by design) but never CONFIRMED |
-| 6 | **ALICON** | +45.2% | CAUGHT EARLY | 2026-11-08 | CONFIRMED (watch pivot) | +30.4% | flagged with most of the move still ahead |
-| 7 | **LOTUSDEV** | +42.9% | CAUGHT | 2026-09-24 | CONFIRMED (watch pivot) | +15.2% | flagged mid-move |
+| 1 | **GREAVESCOT** | +78.2% | CAUGHT EARLY | 2026-11-02 | CONFIRMED (watch pivot) | +63.2% | flagged with most of the move still ahead |
+| 2 | **HINDOILEXP** | +42.5% | CAUGHT EARLY | 2026-11-11 | CONFIRMED (watch pivot) | +39.5% | flagged with most of the move still ahead |
+| 3 | **THOMASCOOK** | +41.9% | EXTENDED / NO ENTRY | — | — | — | in a straight-up run (EXTENDED) — deliberately not chased; the intended entry is an EXTENDED->pullback re-entry that never set up |
+| 4 | **AGIIL** | +41.7% | NO STRUCTURE | — | — | — | never passed the Stage-2 8-point trend template — did not meet the mechanical uptrend gate |
+| 5 | **ICIL** | +38.2% | CAUGHT EARLY | 2026-10-29 | CONFIRMED (watch pivot) | +33.0% | flagged with most of the move still ahead |
+| 6 | **J&KBANK** | +36.6% | EXTENDED / NO ENTRY | — | — | — | in a straight-up run (EXTENDED) — deliberately not chased; the intended entry is an EXTENDED->pullback re-entry that never set up |
+| 7 | **FAZE3Q** | +35.4% | EXTENDED / NO ENTRY | — | — | — | in a straight-up run (EXTENDED) — deliberately not chased; the intended entry is an EXTENDED->pullback re-entry that never set up |
 
-## 6m window  (2026-05-22 → 2026-11-20)
+## 3m window  (2026-08-28 → 2026-11-27)
 
 _Recall: **7/7** of the top movers caught (raw) · **7/7** of the ones the strategy could act on — 7 early/mid, 0 late, 0 already-standing_
 
 | # | Symbol | Return | Class | Identified when | Signal | Move left at signal | Note |
 |--:|--------|-------:|-------|-----------------|--------|--------------------:|------|
-| 1 | **CUPID** | +203.9% | CAUGHT EARLY | 2026-05-22 | CONFIRMED (watch pivot) | +226.7% | already CONFIRMED entering the window; flagged with most of the move still ahead |
-| 2 | **SIGMAADV** | +163.2% | CAUGHT EARLY | 2026-07-08 | CONFIRMED (watch pivot) | +119.2% | flagged with most of the move still ahead |
-| 3 | **SSWL** | +150.8% | CAUGHT EARLY | 2026-08-20 | CONFIRMED (watch pivot) | +93.2% | flagged with most of the move still ahead |
-| 4 | **TFCILTD** | +133.5% | CAUGHT EARLY | 2026-07-14 | CONFIRMED (watch pivot) | +113.6% | flagged with most of the move still ahead |
-| 5 | **ATHERENERG** | +119.0% | CAUGHT EARLY | 2026-05-22 | CONFIRMED (watch pivot) | +128.7% | already CONFIRMED entering the window; flagged with most of the move still ahead |
-| 6 | **RAYMOND** | +116.8% | CAUGHT EARLY | 2026-08-14 | CONFIRMED (watch pivot) | +110.7% | flagged with most of the move still ahead |
-| 7 | **SHREEJISPG** | +103.0% | CAUGHT | 2026-09-08 | CONFIRMED (watch pivot) | +32.4% | flagged mid-move |
+| 1 | **RAYMOND** | +104.0% | CAUGHT EARLY | 2026-08-28 | CONFIRMED (watch pivot) | +113.6% | already CONFIRMED entering the window; flagged with most of the move still ahead |
+| 2 | **GREAVESCOT** | +66.0% | CAUGHT EARLY | 2026-09-28 | CONFIRMED (watch pivot) | +46.1% | flagged with most of the move still ahead |
+| 3 | **SSWL** | +65.4% | CAUGHT EARLY | 2026-08-28 | CONFIRMED (watch pivot) | +99.3% | already CONFIRMED entering the window; flagged with most of the move still ahead |
+| 4 | **WELSPUNLIV** | +49.9% | CAUGHT EARLY | 2026-08-28 | CONFIRMED (watch pivot) | +50.5% | already CONFIRMED entering the window; flagged with most of the move still ahead |
+| 5 | **ALICON** | +48.6% | CAUGHT | 2026-11-08 | CONFIRMED (watch pivot) | +30.4% | flagged mid-move |
+| 6 | **SHREEJISPG** | +41.6% | CAUGHT EARLY | 2026-09-08 | CONFIRMED (watch pivot) | +34.3% | flagged with most of the move still ahead |
+| 7 | **SAMBHV** | +39.2% | CAUGHT EARLY | 2026-08-28 | CONFIRMED (watch pivot) | +41.2% | already CONFIRMED entering the window; flagged with most of the move still ahead |
 
-_Young listings that IPO'd mid-window (no start price, ranked separately — the EP class is their only entry path): VISL (+13.4% since 2026-06-15), CMRGREEN (+-12.3% since 2026-06-10), VEDPOWER (+-15.2% since 2026-06-15), VOGL (+-19.1% since 2026-06-15)._
+## 6m window  (2026-05-29 → 2026-11-27)
+
+_Recall: **7/7** of the top movers caught (raw) · **7/7** of the ones the strategy could act on — 7 early/mid, 0 late, 0 already-standing_
+
+| # | Symbol | Return | Class | Identified when | Signal | Move left at signal | Note |
+|--:|--------|-------:|-------|-----------------|--------|--------------------:|------|
+| 1 | **CUPID** | +201.8% | CAUGHT | 2026-07-22 | CONFIRMED (watch pivot) | +89.9% | flagged mid-move |
+| 2 | **SSWL** | +142.2% | CAUGHT | 2026-08-20 | CONFIRMED (watch pivot) | +93.2% | flagged mid-move |
+| 3 | **TFCILTD** | +138.2% | CAUGHT EARLY | 2026-07-14 | CONFIRMED (watch pivot) | +117.3% | flagged with most of the move still ahead |
+| 4 | **RAYMOND** | +136.6% | CAUGHT EARLY | 2026-08-14 | CONFIRMED (watch pivot) | +110.7% | flagged with most of the move still ahead |
+| 5 | **SIGMAADV** | +118.6% | CAUGHT EARLY | 2026-07-08 | CONFIRMED (watch pivot) | +119.2% | flagged with most of the move still ahead |
+| 6 | **WELSPUNLIV** | +106.9% | CAUGHT EARLY | 2026-06-05 | CONFIRMED (watch pivot) | +100.3% | flagged with most of the move still ahead |
+| 7 | **SHREEJISPG** | +99.6% | CAUGHT | 2026-09-08 | CONFIRMED (watch pivot) | +34.3% | flagged mid-move |
+
+_Young listings that IPO'd mid-window (no start price, ranked separately — the EP class is their only entry path): VISL (+15.3% since 2026-06-15), VEDPOWER (+-16.8% since 2026-06-15), CMRGREEN (+-18.3% since 2026-06-10), VOGL (+-18.5% since 2026-06-15)._
 
 ---
 
