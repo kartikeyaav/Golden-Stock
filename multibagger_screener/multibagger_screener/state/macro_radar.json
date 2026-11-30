@@ -1,18 +1,18 @@
 {
  "ok": true,
- "generated": "2026-11-27T19:37:01",
+ "generated": "2026-11-30T23:33:09",
  "window_days": 45,
  "half_life_days": 21.0,
- "headlines_read": 9615,
- "policy_hits": 16,
- "stories": 14,
+ "headlines_read": 8988,
+ "policy_hits": 10,
+ "stories": 10,
  "themes": {
   "datacentre": {
-   "pressure": 0.178,
-   "pos_flow": 0.1451,
+   "pressure": 0.163,
+   "pos_flow": 0.1314,
    "neg_flow": 0.0,
    "n_scored": 1,
-   "n_attn": 1,
+   "n_attn": 0,
    "top": [
     {
      "title": "SpaceX Receives Government Approval to Launch Space Data Centers",
@@ -29,14 +29,14 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.1451
+     "weight": 0.1314
     }
    ]
   },
   "renewables": {
-   "pressure": 0.153,
-   "pos_flow": 0.152,
-   "neg_flow": 0.0363,
+   "pressure": 0.139,
+   "pos_flow": 0.1367,
+   "neg_flow": 0.0329,
    "n_scored": 3,
    "n_attn": 0,
    "top": [
@@ -55,7 +55,7 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.1202
+     "weight": 0.1088
     },
     {
      "title": "Govt needs to incentivise domestic solar production as China eyes curbs on tech exports: Solex Chairman",
@@ -72,7 +72,7 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.0363
+     "weight": 0.0329
     },
     {
      "title": "Evolve Energy launches Solar Xperience Centre in Chennai",
@@ -89,15 +89,15 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.0318
+     "weight": 0.0279
     }
    ]
   },
   "ev": {
-   "pressure": 0.016,
-   "pos_flow": 0.0562,
-   "neg_flow": 0.0637,
-   "n_scored": 2,
+   "pressure": -0.052,
+   "pos_flow": 0.0,
+   "neg_flow": 0.0577,
+   "n_scored": 1,
    "n_attn": 0,
    "top": [
     {
@@ -115,59 +115,23 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.0637
-    },
-    {
-     "title": "Centre extends bid deadline for advanced chemistry cell battery PLI scheme to November 10",
-     "date": "2026-10-14T15:34:19",
-     "source": "The Economic Times",
-     "link": "https://economictimes.indiatimes.com/industry/energy/centre-extends-bid-deadline-for-advanced-chemistry-cell-battery-pli-scheme-to-november-10/articleshow/134938625.cms",
-     "themes": [
-      "capex",
-      "ev"
-     ],
-     "polarity": "pos",
-     "event": "scheme/mission",
-     "amount_cr": null,
-     "tier": 1,
-     "hedged": false,
-     "sources": 1,
-     "retellings": 1,
-     "weight": 0.0562
+     "weight": 0.0577
     }
    ]
   },
   "defence": {
-   "pressure": 0.058,
-   "pos_flow": 0.0441,
+   "pressure": 0.0,
+   "pos_flow": 0.0,
    "neg_flow": 0.0,
-   "n_scored": 1,
+   "n_scored": 0,
    "n_attn": 1,
-   "top": [
-    {
-     "title": "Defence Ministry approves over ₹2,400 crore procurement from startups and MSMEs",
-     "date": "2026-10-15T19:27:46",
-     "source": "BusinessLine",
-     "link": "https://www.thehindubusinessline.com/economy/policy/defence-ministry-approves-over-2400-cr-procurement-from-start-ups-msmes-rajnath/article71588630.ece",
-     "themes": [
-      "defence"
-     ],
-     "polarity": "pos",
-     "event": "approval",
-     "amount_cr": 2400.0,
-     "tier": 1,
-     "hedged": false,
-     "sources": 1,
-     "retellings": 1,
-     "weight": 0.0441
-    }
-   ]
+   "top": []
   },
   "railways": {
-   "pressure": 0.166,
-   "pos_flow": 0.1349,
+   "pressure": 0.104,
+   "pos_flow": 0.0813,
    "neg_flow": 0.0,
-   "n_scored": 3,
+   "n_scored": 2,
    "n_attn": 1,
    "top": [
     {
@@ -185,24 +149,7 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.0539
-    },
-    {
-     "title": "Cabinet approves ₹2,010 cr bonus for over 11 lakh railway employees",
-     "date": "2026-10-14T20:10:30",
-     "source": "BusinessLine",
-     "link": "https://www.thehindubusinessline.com/economy/cabinet-approves-2010-cr-bonus-for-over-11-lakh-railway-employees/article71583806.ece",
-     "themes": [
-      "railways"
-     ],
-     "polarity": "pos",
-     "event": "approval",
-     "amount_cr": 2010.0,
-     "tier": 1,
-     "hedged": false,
-     "sources": 2,
-     "retellings": 3,
-     "weight": 0.0434
+     "weight": 0.0472
     },
     {
      "title": "Indian Railways extends optional travel insurance to counter-ticket buyers, mandates digital payment",
@@ -219,7 +166,7 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.0376
+     "weight": 0.034
     }
    ]
   },
@@ -230,33 +177,6 @@
    "n_scored": 0,
    "n_attn": 1,
    "top": []
-  },
-  "capex": {
-   "pressure": 0.073,
-   "pos_flow": 0.0562,
-   "neg_flow": 0.0,
-   "n_scored": 1,
-   "n_attn": 0,
-   "top": [
-    {
-     "title": "Centre extends bid deadline for advanced chemistry cell battery PLI scheme to November 10",
-     "date": "2026-10-14T15:34:19",
-     "source": "The Economic Times",
-     "link": "https://economictimes.indiatimes.com/industry/energy/centre-extends-bid-deadline-for-advanced-chemistry-cell-battery-pli-scheme-to-november-10/articleshow/134938625.cms",
-     "themes": [
-      "capex",
-      "ev"
-     ],
-     "polarity": "pos",
-     "event": "scheme/mission",
-     "amount_cr": null,
-     "tier": 1,
-     "hedged": false,
-     "sources": 1,
-     "retellings": 1,
-     "weight": 0.0562
-    }
-   ]
   }
  },
  "events": [
@@ -275,7 +195,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.1451
+   "weight": 0.1314
   },
   {
    "title": "Sembcorp Green Infra IPO: Temasek-backed renewable energy company gets SEBI nod for  ₹3,750 crore public issue",
@@ -292,7 +212,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.1202
+   "weight": 0.1088
   },
   {
    "title": "Mangaluru’s Zupple Labs get DRDO mandate to develop blockchain evaluation standards",
@@ -309,7 +229,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0885
+   "weight": 0.0775
   },
   {
    "title": "Centre bans export of unsorted waste, scrap of lithium-ion batteries",
@@ -326,25 +246,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0637
-  },
-  {
-   "title": "Centre extends bid deadline for advanced chemistry cell battery PLI scheme to November 10",
-   "date": "2026-10-14T15:34:19",
-   "source": "The Economic Times",
-   "link": "https://economictimes.indiatimes.com/industry/energy/centre-extends-bid-deadline-for-advanced-chemistry-cell-battery-pli-scheme-to-november-10/articleshow/134938625.cms",
-   "themes": [
-    "capex",
-    "ev"
-   ],
-   "polarity": "pos",
-   "event": "scheme/mission",
-   "amount_cr": null,
-   "tier": 1,
-   "hedged": false,
-   "sources": 1,
-   "retellings": 1,
-   "weight": 0.0562
+   "weight": 0.0577
   },
   {
    "title": "1,000 extra trains between Delhi, Mumbai, Kolkata and Chennai to ease waiting lists, Railway ministry plans four parallel tracks on 7 major corridors",
@@ -361,7 +263,7 @@
    "hedged": true,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0558
+   "weight": 0.0506
   },
   {
    "title": "Railway Board flags safety concerns, grants conditional approval to RCF-made Vande Bharat chair car",
@@ -378,41 +280,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0539
-  },
-  {
-   "title": "Defence Ministry approves over ₹2,400 crore procurement from startups and MSMEs",
-   "date": "2026-10-15T19:27:46",
-   "source": "BusinessLine",
-   "link": "https://www.thehindubusinessline.com/economy/policy/defence-ministry-approves-over-2400-cr-procurement-from-start-ups-msmes-rajnath/article71588630.ece",
-   "themes": [
-    "defence"
-   ],
-   "polarity": "pos",
-   "event": "approval",
-   "amount_cr": 2400.0,
-   "tier": 1,
-   "hedged": false,
-   "sources": 1,
-   "retellings": 1,
-   "weight": 0.0441
-  },
-  {
-   "title": "Cabinet approves ₹2,010 cr bonus for over 11 lakh railway employees",
-   "date": "2026-10-14T20:10:30",
-   "source": "BusinessLine",
-   "link": "https://www.thehindubusinessline.com/economy/cabinet-approves-2010-cr-bonus-for-over-11-lakh-railway-employees/article71583806.ece",
-   "themes": [
-    "railways"
-   ],
-   "polarity": "pos",
-   "event": "approval",
-   "amount_cr": 2010.0,
-   "tier": 1,
-   "hedged": false,
-   "sources": 2,
-   "retellings": 3,
-   "weight": 0.0434
+   "weight": 0.0472
   },
   {
    "title": "Cancer Drug Price Cut: Govt Caps Trade Margins At 30%, Revises Prices Of 543 Drug Brands",
@@ -429,7 +297,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0415
+   "weight": 0.0363
   },
   {
    "title": "Indian Railways extends optional travel insurance to counter-ticket buyers, mandates digital payment",
@@ -446,7 +314,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0376
+   "weight": 0.034
   },
   {
    "title": "Govt needs to incentivise domestic solar production as China eyes curbs on tech exports: Solex Chairman",
@@ -463,7 +331,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0363
+   "weight": 0.0329
   },
   {
    "title": "Evolve Energy launches Solar Xperience Centre in Chennai",
@@ -480,24 +348,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0318
-  },
-  {
-   "title": "Hillhouse launches data centre platform TeraNova DC, may deploy $12-15 bn in India by 2032",
-   "date": "2026-10-15T06:01:10",
-   "source": "Livemint",
-   "link": "https://www.livemint.com/companies/hillhouse-launches-data-centre-platform-teranova-dc-with-plans-to-deploy-12-15-billion-by-2032-11791954712858.html",
-   "themes": [
-    "datacentre"
-   ],
-   "polarity": "attn",
-   "event": "",
-   "amount_cr": null,
-   "tier": 1,
-   "hedged": true,
-   "sources": 1,
-   "retellings": 1,
-   "weight": 0.0261
+   "weight": 0.0279
   }
  ]
 }

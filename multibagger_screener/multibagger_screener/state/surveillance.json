@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-29 14:19",
+ "generated": "2026-11-30 23:40",
  "n_checked": 1004,
- "n_flagged": 80,
- "asm_total": 159,
+ "n_flagged": 81,
+ "asm_total": 157,
  "syms": {
   "CPPLUS": {
    "flags": [
@@ -424,9 +424,14 @@
      "code": "ASM",
      "detail": "ST Stage I",
      "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
+    },
+    {
+     "code": "BAND 10%",
+     "detail": "10% circuit band",
+     "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
     }
    ],
-   "band": 20.0,
+   "band": 10.0,
    "series": "EQ",
    "worst": "ASM"
   },
@@ -583,22 +588,17 @@
    "flags": [
     {
      "code": "ASM",
-     "detail": "LT Stage IV",
+     "detail": "LT Stage III",
      "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
     },
     {
      "code": "BAND 5%",
      "detail": "5% circuit band",
      "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
-    },
-    {
-     "code": "BE",
-     "detail": "BE settlement series",
-     "why": "trade-to-trade or SME settlement: compulsory delivery, no intraday exit."
     }
    ],
    "band": 5.0,
-   "series": "BE",
+   "series": "EQ",
    "worst": "ASM"
   },
   "SKYGOLD": {
@@ -832,6 +832,18 @@
    "series": "EQ",
    "worst": "ASM"
   },
+  "SGFIN": {
+   "flags": [
+    {
+     "code": "ASM",
+     "detail": "ST Stage I",
+     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
+    }
+   ],
+   "band": 20.0,
+   "series": "EQ",
+   "worst": "ASM"
+  },
   "EMUDHRA": {
    "flags": [
     {
@@ -941,11 +953,6 @@
   "DCAL": {
    "flags": [
     {
-     "code": "ASM",
-     "detail": "ST Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    },
-    {
      "code": "BAND 10%",
      "detail": "10% circuit band",
      "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
@@ -953,7 +960,7 @@
    ],
    "band": 10.0,
    "series": "EQ",
-   "worst": "ASM"
+   "worst": "BAND 10%"
   },
   "FLAIR": {
    "flags": [
