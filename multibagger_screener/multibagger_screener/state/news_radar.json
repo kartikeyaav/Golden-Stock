@@ -1,5 +1,45 @@
 {
- "generated": "2026-11-30T23:34:50",
- "window_start": "2026-11-27T19:38:55",
- "hits": []
+ "generated": "2026-12-01T10:38:41",
+ "window_start": "2026-11-30T23:34:50",
+ "hits": [
+  {
+   "sym": "DABUR",
+   "cls": "pos",
+   "event": "M&A/JV",
+   "subject": "Update on Effective Date of the Scheme of Amalgamation between Sesa Care Private Limited and Dabur India Limited |SUBJECT: Amalgamation/Merger",
+   "date": "2026-12-01T09:48:53",
+   "n": 1,
+   "tag": "ANTICIPATION",
+   "rs": 37.2,
+   "held": false,
+   "confluence": true,
+   "urgent": false
+  },
+  {
+   "sym": "INDIGOPNTS",
+   "cls": "pos",
+   "event": "buyback/bonus",
+   "subject": "INDIGO PAINTS LIMITED has informed the Exchange about Board Meeting to be held on 04-Dec-2026 to consider Buyback. |SUBJECT: Board Meeting Intimation",
+   "date": "2026-12-01T10:10:29",
+   "n": 1,
+   "tag": "BROKEN",
+   "rs": 44.6,
+   "held": false,
+   "confluence": false,
+   "urgent": false
+  },
+  {
+   "sym": "UPL",
+   "cls": "pos",
+   "event": "M&A/JV",
+   "subject": "UPL Limited has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL |SUBJECT: Update-Acquisition (including agreement to acquire)-XBRL",
+   "date": "2026-12-01T10:30:19",
+   "n": 2,
+   "tag": "BROKEN",
+   "rs": 22.8,
+   "held": false,
+   "confluence": false,
+   "urgent": false
+  }
+ ]
 }

@@ -196,3 +196,4 @@ date,symbol,action,lot,shares,price,pnl,reason
 2026-11-25,JSWINFRA,SKIP,entry,0,,,[JSWINFRA@2026-11-24 21:34] slot limit 12 reached (20 open) — the backtested edge was measured with this cap in force
 2026-11-27,IPCALAB,SELL,all,45,1788.0,0.0,stop hit
 2026-11-27,MARKSANS,SELL,core,104,276.3,1310.4,core exit: weekly close < 30-week MA
+2026-12-01,SHYAMMETL,SELL,partial,5,1393.73,1071.63,partial at 2.5R
