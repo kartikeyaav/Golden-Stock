@@ -1,15 +1,15 @@
 {
- "as_of": "2026-11-27",
- "built_at": "2026-11-28 14:00",
+ "as_of": "2026-12-01",
+ "built_at": "2026-12-01 23:52",
  "arms_settled": "re-checked",
  "sessions": 25,
- "eq_securities": 2847,
- "passed_gates": 1329,
- "qualified": 173,
- "price_arm": 120,
- "mcap_arm": 90,
- "mcap_pending": 45,
- "arm_provisional": 15,
- "in_index_universe": 16,
- "excluded": 2674
+ "eq_securities": 2855,
+ "passed_gates": 1330,
+ "qualified": 170,
+ "price_arm": 122,
+ "mcap_arm": 82,
+ "mcap_pending": 56,
+ "arm_provisional": 20,
+ "in_index_universe": 17,
+ "excluded": 2685
 }
