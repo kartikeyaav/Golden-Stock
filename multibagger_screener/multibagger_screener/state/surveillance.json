@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-01 10:40",
+ "generated": "2026-12-02 12:06",
  "n_checked": 1004,
- "n_flagged": 81,
- "asm_total": 157,
+ "n_flagged": 82,
+ "asm_total": 162,
  "syms": {
   "CPPLUS": {
    "flags": [
@@ -961,6 +961,18 @@
    "band": 10.0,
    "series": "EQ",
    "worst": "BAND 10%"
+  },
+  "SPORTKING": {
+   "flags": [
+    {
+     "code": "ASM",
+     "detail": "LT Stage I",
+     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
+    }
+   ],
+   "band": 20.0,
+   "series": "EQ",
+   "worst": "ASM"
   },
   "FLAIR": {
    "flags": [

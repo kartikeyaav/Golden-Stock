@@ -38,3 +38,7 @@ date,symbol,action,shares,price,value,reason
 2026-11-23,NRL,SELL,1168,186.8,218182.4,regime exit or stop / 30-week trail; x1.01 since 2026-11-20
 2026-11-23,KABRAEXTRU,SELL,298,711.1,211907.79,regime exit or stop / 30-week trail; x0.98 since 2026-11-20
 2026-11-23,SPECTRUM,SELL,46,4520.0,207920.0,regime exit or stop / 30-week trail; x0.97 since 2026-11-20
+2026-12-02,CUPID,BUY,487,433.7,211211.91,RS leader: 6m and 12m return in the top 10%
+2026-12-02,KABRAEXTRU,BUY,287,735.0,210945.0,RS leader: 6m and 12m return in the top 10%
+2026-12-02,NRL,BUY,1110,185.0,205350.0,RS leader: 6m and 12m return in the top 10%
+2026-12-02,TBZ,BUY,367,574.0,210658.0,RS leader: 6m and 12m return in the top 10%

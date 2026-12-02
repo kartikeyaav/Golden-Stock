@@ -39,3 +39,8 @@ date,symbol,action,shares,price,value,reason
 2026-11-23,PREMIERPOL,SELL,2205,82.78,182529.9,regime exit or stop / 3xATR trail; x0.98 since 2026-11-20
 2026-11-23,PAISALO,SELL,2499,73.0,182427.0,regime exit or stop / 3xATR trail; x0.98 since 2026-11-20
 2026-11-23,KROSS,SELL,656,276.95,181679.21,regime exit or stop / 3xATR trail; x0.98 since 2026-11-20
+2026-12-02,ARIS,BUY,907,200.51,181862.57,promoter market purchase disclosed in the last 60 sessions + RS leader or trend template
+2026-12-02,DBOL,BUY,1112,163.4,181700.79,promoter market purchase disclosed in the last 60 sessions + RS leader or trend template
+2026-12-02,GANDHAR,BUY,730,248.85,181660.5,promoter market purchase disclosed in the last 60 sessions + RS leader or trend template
+2026-12-02,HEGAM,BUY,561,323.95,181735.96,promoter market purchase disclosed in the last 60 sessions + RS leader or trend template
+2026-12-02,PREMIERPOL,BUY,2216,81.5,180604.0,promoter market purchase disclosed in the last 60 sessions + RS leader or trend template

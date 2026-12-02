@@ -79,3 +79,13 @@ date,symbol,action,shares,price,value,reason
 2026-11-23,BANKINDIA,SELL,614,164.7,101125.8,regime exit or stop / 30-week trail; x1.03 since 2026-11-20
 2026-11-23,PRINCEPIPE,SELL,339,288.35,97750.65,regime exit or stop / 30-week trail; x0.99 since 2026-11-20
 2026-11-23,IOC,SELL,671,150.95,101287.45,regime exit or stop / 30-week trail; x1.03 since 2026-11-20
+2026-12-02,ALEMBICLTD,BUY,914,108.5,99169.0,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-02,BANKINDIA,BUY,603,164.21,99018.63,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-02,DBOL,BUY,607,163.4,99183.8,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-02,DCMSRIND,BUY,1504,65.99,99248.96,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-02,INDIANB,BUY,106,927.25,98288.5,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-02,KIRIINDUS,BUY,204,484.05,98746.2,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-02,PNB,BUY,661,150.0,99150.0,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-02,SBIN,BUY,87,1134.0,98658.0,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-02,TEXRAIL,BUY,792,125.05,99039.6,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-02,UTTAMSUGAR,BUY,249,398.4,99201.6,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
