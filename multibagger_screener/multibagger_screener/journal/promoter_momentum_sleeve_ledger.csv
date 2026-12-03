@@ -44,3 +44,8 @@ date,symbol,action,shares,price,value,reason
 2026-12-02,GANDHAR,BUY,730,248.85,181660.5,promoter market purchase disclosed in the last 60 sessions + RS leader or trend template
 2026-12-02,HEGAM,BUY,561,323.95,181735.96,promoter market purchase disclosed in the last 60 sessions + RS leader or trend template
 2026-12-02,PREMIERPOL,BUY,2216,81.5,180604.0,promoter market purchase disclosed in the last 60 sessions + RS leader or trend template
+2026-12-03,ARIS,SELL,907,207.5,188202.5,regime exit or stop / 3xATR trail; x1.03 since 2026-12-02
+2026-12-03,HEGAM,SELL,561,377.8,211945.79,regime exit or stop / 3xATR trail; x1.17 since 2026-12-02
+2026-12-03,GANDHAR,SELL,730,255.0,186150.0,regime exit or stop / 3xATR trail; x1.02 since 2026-12-02
+2026-12-03,DBOL,SELL,1112,163.87,182223.43,regime exit or stop / 3xATR trail; x1.00 since 2026-12-02
+2026-12-03,PREMIERPOL,SELL,2216,83.14,184238.24,regime exit or stop / 3xATR trail; x1.02 since 2026-12-02

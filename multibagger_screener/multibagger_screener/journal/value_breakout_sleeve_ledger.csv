@@ -89,3 +89,13 @@ date,symbol,action,shares,price,value,reason
 2026-12-02,SBIN,BUY,87,1134.0,98658.0,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
 2026-12-02,TEXRAIL,BUY,792,125.05,99039.6,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
 2026-12-02,UTTAMSUGAR,BUY,249,398.4,99201.6,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-03,DCMSRIND,SELL,1504,64.9,97609.6,regime exit or stop / 30-week trail; x0.98 since 2026-12-02
+2026-12-03,UTTAMSUGAR,SELL,249,401.0,99849.0,regime exit or stop / 30-week trail; x1.01 since 2026-12-02
+2026-12-03,DBOL,SELL,607,163.87,99469.09,regime exit or stop / 30-week trail; x1.00 since 2026-12-02
+2026-12-03,PNB,SELL,661,149.59,98878.99,regime exit or stop / 30-week trail; x1.00 since 2026-12-02
+2026-12-03,ALEMBICLTD,SELL,914,108.5,99169.0,regime exit or stop / 30-week trail; x1.00 since 2026-12-02
+2026-12-03,KIRIINDUS,SELL,204,494.6,100898.4,regime exit or stop / 30-week trail; x1.02 since 2026-12-02
+2026-12-03,TEXRAIL,SELL,792,123.85,98089.2,regime exit or stop / 30-week trail; x0.99 since 2026-12-02
+2026-12-03,BANKINDIA,SELL,603,164.65,99283.95,regime exit or stop / 30-week trail; x1.00 since 2026-12-02
+2026-12-03,SBIN,SELL,87,1134.0,98658.0,regime exit or stop / 30-week trail; x1.00 since 2026-12-02
+2026-12-03,INDIANB,SELL,106,924.9,98039.4,regime exit or stop / 30-week trail; x1.00 since 2026-12-02

@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-02 12:06",
+ "generated": "2026-12-03 12:51",
  "n_checked": 1004,
- "n_flagged": 82,
- "asm_total": 162,
+ "n_flagged": 63,
+ "asm_total": 0,
  "syms": {
   "CPPLUS": {
    "flags": [
@@ -40,18 +40,6 @@
    "series": "EQ",
    "worst": "BAND 10%"
   },
-  "ATHERENERG": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": null,
-   "series": "EQ",
-   "worst": "ASM"
-  },
   "CEMPRO": {
    "flags": [
     {
@@ -63,18 +51,6 @@
    "band": 10.0,
    "series": "EQ",
    "worst": "BAND 10%"
-  },
-  "CUPID": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
   },
   "EMCURE": {
    "flags": [
@@ -89,6 +65,18 @@
    "worst": "BAND 10%"
   },
   "EMMVEE": {
+   "flags": [
+    {
+     "code": "BAND 10%",
+     "detail": "10% circuit band",
+     "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
+    }
+   ],
+   "band": 10.0,
+   "series": "EQ",
+   "worst": "BAND 10%"
+  },
+  "HEGAM": {
    "flags": [
     {
      "code": "BAND 10%",
@@ -120,11 +108,6 @@
   "HFCL": {
    "flags": [
     {
-     "code": "ASM",
-     "detail": "LT Stage IV",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    },
-    {
      "code": "BAND 5%",
      "detail": "5% circuit band",
      "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
@@ -137,7 +120,7 @@
    ],
    "band": 5.0,
    "series": "BE",
-   "worst": "ASM"
+   "worst": "BAND 5%"
   },
   "IGIL": {
    "flags": [
@@ -151,37 +134,8 @@
    "series": "EQ",
    "worst": "BAND 10%"
   },
-  "MTARTECH": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
-  },
-  "RUBICON": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
-  },
   "STLTECH": {
    "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage IV",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    },
     {
      "code": "BAND 5%",
      "detail": "5% circuit band",
@@ -195,7 +149,7 @@
    ],
    "band": 5.0,
    "series": "BE",
-   "worst": "ASM"
+   "worst": "BAND 5%"
   },
   "THANGAMAYL": {
    "flags": [
@@ -220,30 +174,6 @@
    "band": 5.0,
    "series": "EQ",
    "worst": "BAND 5%"
-  },
-  "WELCORP": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
-  },
-  "APLAPOLLO": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "ST Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": null,
-   "series": "EQ",
-   "worst": "ASM"
   },
   "BAJAJHFL": {
    "flags": [
@@ -317,18 +247,6 @@
    "series": "EQ",
    "worst": "BAND 10%"
   },
-  "AVALON": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
-  },
   "CMRGREEN": {
    "flags": [
     {
@@ -368,11 +286,6 @@
   "E2E": {
    "flags": [
     {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    },
-    {
      "code": "BAND 5%",
      "detail": "5% circuit band",
      "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
@@ -380,7 +293,7 @@
    ],
    "band": 5.0,
    "series": "EQ",
-   "worst": "ASM"
+   "worst": "BAND 5%"
   },
   "ELLEN": {
    "flags": [
@@ -406,25 +319,8 @@
    "series": "EQ",
    "worst": "BAND 5%"
   },
-  "EBGNG": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
-  },
   "GREAVESCOT": {
    "flags": [
-    {
-     "code": "ASM",
-     "detail": "ST Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    },
     {
      "code": "BAND 10%",
      "detail": "10% circuit band",
@@ -433,7 +329,7 @@
    ],
    "band": 10.0,
    "series": "EQ",
-   "worst": "ASM"
+   "worst": "BAND 10%"
   },
   "HAPPYFORGE": {
    "flags": [
@@ -470,6 +366,18 @@
    "band": 5.0,
    "series": "EQ",
    "worst": "BAND 5%"
+  },
+  "KITEX": {
+   "flags": [
+    {
+     "code": "BAND 10%",
+     "detail": "10% circuit band",
+     "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
+    }
+   ],
+   "band": 10.0,
+   "series": "EQ",
+   "worst": "BAND 10%"
   },
   "THELEELA": {
    "flags": [
@@ -524,18 +432,6 @@
    "series": "EQ",
    "worst": "BAND 10%"
   },
-  "PAISALO": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
-  },
   "PARKHOSPS": {
    "flags": [
     {
@@ -572,25 +468,8 @@
    "series": "EQ",
    "worst": "BAND 10%"
   },
-  "SGMART": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
-  },
   "SIGMAADV": {
    "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage III",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    },
     {
      "code": "BAND 5%",
      "detail": "5% circuit band",
@@ -599,19 +478,7 @@
    ],
    "band": 5.0,
    "series": "EQ",
-   "worst": "ASM"
-  },
-  "SKYGOLD": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
+   "worst": "BAND 5%"
   },
   "SMLMAH": {
    "flags": [
@@ -637,25 +504,8 @@
    "series": "EQ",
    "worst": "BAND 5%"
   },
-  "SHILPAMED": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
-  },
   "SHREEJISPG": {
    "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    },
     {
      "code": "BAND 10%",
      "detail": "10% circuit band",
@@ -664,7 +514,7 @@
    ],
    "band": 10.0,
    "series": "EQ",
-   "worst": "ASM"
+   "worst": "BAND 10%"
   },
   "SUDEEPPHRM": {
    "flags": [
@@ -693,11 +543,6 @@
   "THOMASCOOK": {
    "flags": [
     {
-     "code": "ASM",
-     "detail": "ST Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    },
-    {
      "code": "BAND 10%",
      "detail": "10% circuit band",
      "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
@@ -705,7 +550,7 @@
    ],
    "band": 10.0,
    "series": "EQ",
-   "worst": "ASM"
+   "worst": "BAND 10%"
   },
   "UNIMECH": {
    "flags": [
@@ -782,11 +627,6 @@
   "SBCL": {
    "flags": [
     {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    },
-    {
      "code": "BAND 10%",
      "detail": "10% circuit band",
      "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
@@ -794,19 +634,7 @@
    ],
    "band": 10.0,
    "series": "EQ",
-   "worst": "ASM"
-  },
-  "SSWL": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
+   "worst": "BAND 10%"
   },
   "JUNIPER": {
    "flags": [
@@ -819,30 +647,6 @@
    "band": 10.0,
    "series": "EQ",
    "worst": "BAND 10%"
-  },
-  "MANINDS": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
-  },
-  "SGFIN": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "ST Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
   },
   "EMUDHRA": {
    "flags": [
@@ -859,11 +663,6 @@
   "RAYMOND": {
    "flags": [
     {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    },
-    {
      "code": "BAND 10%",
      "detail": "10% circuit band",
      "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
@@ -871,19 +670,7 @@
    ],
    "band": 10.0,
    "series": "EQ",
-   "worst": "ASM"
-  },
-  "TFCILTD": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
+   "worst": "BAND 10%"
   },
   "SANATHAN": {
    "flags": [
@@ -896,18 +683,6 @@
    "band": 10.0,
    "series": "EQ",
    "worst": "BAND 10%"
-  },
-  "AGIIL": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "ST Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
   },
   "GOPAL": {
    "flags": [
@@ -924,11 +699,6 @@
   "WHEELS": {
    "flags": [
     {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    },
-    {
      "code": "BAND 10%",
      "detail": "10% circuit band",
      "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
@@ -936,19 +706,7 @@
    ],
    "band": 10.0,
    "series": "EQ",
-   "worst": "ASM"
-  },
-  "ANTELOPUS": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
+   "worst": "BAND 10%"
   },
   "DCAL": {
    "flags": [
@@ -962,18 +720,6 @@
    "series": "EQ",
    "worst": "BAND 10%"
   },
-  "SPORTKING": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
-  },
   "FLAIR": {
    "flags": [
     {
@@ -985,18 +731,6 @@
    "band": 10.0,
    "series": "EQ",
    "worst": "BAND 10%"
-  },
-  "RAMKY": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "ST Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
   },
   "VERANDA": {
    "flags": [
@@ -1042,11 +776,6 @@
   "HINDOILEXP": {
    "flags": [
     {
-     "code": "ASM",
-     "detail": "ST Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    },
-    {
      "code": "BAND 10%",
      "detail": "10% circuit band",
      "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
@@ -1054,19 +783,7 @@
    ],
    "band": 10.0,
    "series": "EQ",
-   "worst": "ASM"
-  },
-  "SHANTIGOLD": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
+   "worst": "BAND 10%"
   }
  },
  "note": "Display only. Surveillance has never been tested as an entry filter here, so it flags and does not gate."
