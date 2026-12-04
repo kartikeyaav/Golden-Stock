@@ -198,3 +198,4 @@ date,symbol,action,lot,shares,price,pnl,reason
 2026-11-27,MARKSANS,SELL,core,104,276.3,1310.4,core exit: weekly close < 30-week MA
 2026-12-01,SHYAMMETL,SELL,partial,5,1393.73,1071.63,partial at 2.5R
 2026-12-03,FEDERALBNK,SELL,all,334,343.0,0.0,stop hit
+2026-12-04,CHENNPETRO,SELL,core,34,1282.4,5157.8,core exit: weekly close < 30-week MA

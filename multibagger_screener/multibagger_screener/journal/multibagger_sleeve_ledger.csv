@@ -46,3 +46,4 @@ date,symbol,action,shares,price,value,reason
 2026-12-03,TBZ,SELL,367,577.0,211759.0,regime exit or stop / 30-week trail; x1.01 since 2026-12-02
 2026-12-03,KABRAEXTRU,SELL,287,775.0,222425.0,regime exit or stop / 30-week trail; x1.05 since 2026-12-02
 2026-12-03,NRL,SELL,1110,177.01,196481.09,regime exit or stop / 30-week trail; x0.96 since 2026-12-02
+2026-12-04,BHAGYANGR,SELL,2549,72.12,183833.89,regime exit or stop / 30-week trail; x0.85 since 2026-11-20
