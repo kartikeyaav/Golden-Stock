@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 11:11",
+ "generated": "2026-12-06 14:22",
  "registered": "2026-07-26",
  "verdict": "ACCRUING",
  "progress_pct": 62.5,
@@ -13,7 +13,7 @@
   "degraded_scans": 1,
   "note": "eligible_weekdays is an upper bound; NSE holidays are not modelled"
  },
- "days_to_deadline": 26,
+ "days_to_deadline": 24,
  "ruler": "plan_followed_R",
  "required": {
   "min_signals": 40,
@@ -171,41 +171,41 @@
   "3m": {
    "bench": {
     "sym": "MIDSMALL",
-    "ret_pct": 1.79,
-    "first": 51.82,
+    "ret_pct": 1.95,
+    "first": 51.74,
     "last": 52.75,
-    "from": "2026-09-04",
+    "from": "2026-09-07",
     "to": "2026-12-04",
-    "sessions": 64
+    "sessions": 63
    },
    "bench2": {
     "sym": "NIFTY50",
-    "ret_pct": 7.54,
-    "first": 23897.7,
+    "ret_pct": 8.07,
+    "first": 23779.15,
     "last": 25698.9,
-    "from": "2026-09-04",
+    "from": "2026-09-07",
     "to": "2026-12-04",
-    "sessions": 62
+    "sessions": 61
    }
   },
   "12m": {
    "bench": {
     "sym": "MIDSMALL",
-    "ret_pct": 8.29,
-    "first": 48.71,
+    "ret_pct": 10.13,
+    "first": 47.9,
     "last": 52.75,
-    "from": "2025-12-04",
+    "from": "2025-12-08",
     "to": "2026-12-04",
-    "sessions": 251
+    "sessions": 249
    },
    "bench2": {
     "sym": "NIFTY50",
-    "ret_pct": -1.29,
-    "first": 26033.75,
+    "ret_pct": -1.01,
+    "first": 25960.55,
     "last": 25698.9,
-    "from": "2025-12-04",
+    "from": "2025-12-08",
     "to": "2026-12-04",
-    "sessions": 247
+    "sessions": 245
    }
   }
  },
