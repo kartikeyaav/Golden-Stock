@@ -1,598 +1,10 @@
 {
- "generated": "2026-12-04T11:05:04",
+ "generated": "2026-12-07T23:56:19",
  "lookback_days": 90,
  "half_life_days": 21.0,
  "syms": {
-  "WABAG": {
-   "p": 0.34,
-   "rp": 0.0,
-   "n_pos": 2,
-   "n_neg": 0,
-   "n_attn": 0,
-   "first": "2026-09-07T08:14:48",
-   "last": "2026-10-27T08:26:07",
-   "primed": false,
-   "events": [
-    [
-     "order win",
-     "pos",
-     "2026-10-27T08:26:07"
-    ],
-    [
-     "order win",
-     "pos",
-     "2026-09-07T08:14:48"
-    ]
-   ],
-   "summary": "2 positive developments over 50d (2x order win); since 2026-09-07"
-  },
-  "NAUKRI": {
-   "p": 0.482,
-   "rp": 0.183,
-   "n_pos": 4,
-   "n_neg": 1,
-   "n_attn": 0,
-   "first": "2026-09-07T09:39:50",
-   "last": "2026-10-28T18:04:58",
-   "primed": false,
-   "events": [
-    [
-     "management exit",
-     "neg",
-     "2026-10-28T18:04:58"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-10-28T17:39:01"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-10-23T15:07:58"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-10-13T13:26:48"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-09-07T09:39:50"
-    ]
-   ],
-   "summary": "4 positive developments over 51d (4x M&A/JV); 1 negative filing; since 2026-09-07"
-  },
-  "JSL": {
-   "p": 0.532,
-   "rp": 0.0,
-   "n_pos": 5,
-   "n_neg": 0,
-   "n_attn": 0,
-   "first": "2026-09-07T11:11:54",
-   "last": "2026-10-28T21:57:43",
-   "primed": false,
-   "events": [
-    [
-     "M&A/JV",
-     "pos",
-     "2026-10-28T21:57:43"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-10-22T15:31:50"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-10-16T19:46:19"
-    ],
-    [
-     "partnership",
-     "pos",
-     "2026-09-23T11:57:08"
-    ],
-    [
-     "partnership",
-     "pos",
-     "2026-09-07T11:11:54"
-    ]
-   ],
-   "summary": "5 positive developments over 51d (3x M&A/JV, 2x partnership); since 2026-09-07"
-  },
-  "NATIONALUM": {
-   "p": 0.028,
-   "rp": 0.0,
-   "n_pos": 1,
-   "n_neg": 0,
-   "n_attn": 0,
-   "first": "2026-09-07T15:08:25",
-   "last": "2026-09-07T15:08:25",
-   "primed": false,
-   "events": [
-    [
-     "partnership",
-     "pos",
-     "2026-09-07T15:08:25"
-    ]
-   ],
-   "summary": "1 positive development (partnership); on 2026-09-07"
-  },
-  "UNIMECH": {
-   "p": 0.298,
-   "rp": 0.034,
-   "n_pos": 3,
-   "n_neg": 1,
-   "n_attn": 0,
-   "first": "2026-09-07T15:33:25",
-   "last": "2026-10-29T18:55:05",
-   "primed": false,
-   "events": [
-    [
-     "M&A/JV",
-     "pos",
-     "2026-10-29T18:55:05"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-10-01T17:55:55"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-09-07T19:19:36"
-    ],
-    [
-     "management exit",
-     "neg",
-     "2026-09-07T15:33:25"
-    ]
-   ],
-   "summary": "3 positive developments over 51d (3x M&A/JV); 1 negative filing; since 2026-09-07"
-  },
-  "SBCL": {
-   "p": 0.192,
-   "rp": 0.034,
-   "n_pos": 1,
-   "n_neg": 1,
-   "n_attn": 0,
-   "first": "2026-09-07T15:47:17",
-   "last": "2026-11-04T18:18:26",
-   "primed": false,
-   "events": [
-    [
-     "buyback/bonus",
-     "pos",
-     "2026-11-04T18:18:26"
-    ],
-    [
-     "management exit",
-     "neg",
-     "2026-09-07T15:47:17"
-    ]
-   ],
-   "summary": "1 positive development (buyback/bonus); 1 negative filing; on 2026-11-04"
-  },
-  "63MOONS": {
-   "p": 0.225,
-   "rp": 0.0,
-   "n_pos": 3,
-   "n_neg": 0,
-   "n_attn": 0,
-   "first": "2026-09-07T16:22:37",
-   "last": "2026-10-16T18:18:42",
-   "primed": false,
-   "events": [
-    [
-     "M&A/JV",
-     "pos",
-     "2026-10-16T18:18:42"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-09-28T16:18:33"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-09-07T16:22:37"
-    ]
-   ],
-   "summary": "3 positive developments over 39d (3x M&A/JV); since 2026-09-07"
-  },
-  "JSFB": {
-   "p": 0.3,
-   "rp": 0.034,
-   "n_pos": 1,
-   "n_neg": 1,
-   "n_attn": 0,
-   "first": "2026-09-07T16:51:30",
-   "last": "2026-11-12T15:09:21",
-   "primed": false,
-   "events": [
-    [
-     "M&A/JV",
-     "pos",
-     "2026-11-12T15:09:21"
-    ],
-    [
-     "management exit",
-     "neg",
-     "2026-09-07T16:51:30"
-    ]
-   ],
-   "summary": "1 positive development (M&A/JV); 1 negative filing; on 2026-11-12"
-  },
-  "GVT&D": {
-   "p": 0.057,
-   "rp": 0.0,
-   "n_pos": 1,
-   "n_neg": 0,
-   "n_attn": 0,
-   "first": "2026-09-07T17:06:18",
-   "last": "2026-09-07T17:06:18",
-   "primed": false,
-   "events": [
-    [
-     "order win",
-     "pos",
-     "2026-09-07T17:06:18"
-    ]
-   ],
-   "summary": "1 positive development (order win); on 2026-09-07"
-  },
-  "MANKIND": {
-   "p": 0.29,
-   "rp": 0.125,
-   "n_pos": 2,
-   "n_neg": 2,
-   "n_attn": 0,
-   "first": "2026-09-07T17:10:50",
-   "last": "2026-10-26T15:15:15",
-   "primed": false,
-   "events": [
-    [
-     "M&A/JV",
-     "pos",
-     "2026-10-26T15:15:15"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-10-15T19:28:15"
-    ],
-    [
-     "management exit",
-     "neg",
-     "2026-09-28T22:24:51"
-    ],
-    [
-     "distress",
-     "neg",
-     "2026-09-07T17:10:50"
-    ]
-   ],
-   "summary": "2 positive developments over 10d (2x M&A/JV); 2 negative filings; since 2026-10-15"
-  },
-  "GULFOILLUB": {
-   "p": 0.0,
-   "rp": 0.08,
-   "n_pos": 0,
-   "n_neg": 2,
-   "n_attn": 0,
-   "first": "2026-09-07T18:04:34",
-   "last": "2026-09-16T17:04:20",
-   "primed": false,
-   "events": [
-    [
-     "management exit",
-     "neg",
-     "2026-09-16T17:04:20"
-    ],
-    [
-     "management exit",
-     "neg",
-     "2026-09-07T18:04:34"
-    ]
-   ],
-   "summary": "2 negative filings"
-  },
-  "ASIANENE": {
-   "p": 0.441,
-   "rp": 0.0,
-   "n_pos": 4,
-   "n_neg": 0,
-   "n_attn": 0,
-   "first": "2026-09-07T18:14:53",
-   "last": "2026-10-30T16:48:16",
-   "primed": false,
-   "events": [
-    [
-     "M&A/JV",
-     "pos",
-     "2026-10-30T16:48:16"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-10-15T18:48:58"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-09-30T10:58:00"
-    ],
-    [
-     "order win",
-     "pos",
-     "2026-09-07T18:14:53"
-    ]
-   ],
-   "summary": "4 positive developments over 52d (3x M&A/JV, order win); since 2026-09-07"
-  },
-  "INDIAGLYCO": {
-   "p": 0.122,
-   "rp": 0.0,
-   "n_pos": 2,
-   "n_neg": 0,
-   "n_attn": 0,
-   "first": "2026-09-07T18:34:45",
-   "last": "2026-10-06T18:06:39",
-   "primed": false,
-   "events": [
-    [
-     "M&A/JV",
-     "pos",
-     "2026-10-06T18:06:39"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-09-07T18:34:45"
-    ]
-   ],
-   "summary": "2 positive developments over 28d (2x M&A/JV); since 2026-09-07"
-  },
-  "BHARATRAS": {
-   "p": 0.034,
-   "rp": 0.0,
-   "n_pos": 1,
-   "n_neg": 0,
-   "n_attn": 0,
-   "first": "2026-09-07T19:04:35",
-   "last": "2026-09-07T19:04:35",
-   "primed": false,
-   "events": [
-    [
-     "M&A/JV",
-     "pos",
-     "2026-09-07T19:04:35"
-    ]
-   ],
-   "summary": "1 positive development (M&A/JV); on 2026-09-07"
-  },
-  "SANGHVIMOV": {
-   "p": 0.134,
-   "rp": 0.034,
-   "n_pos": 2,
-   "n_neg": 1,
-   "n_attn": 0,
-   "first": "2026-09-07T19:19:49",
-   "last": "2026-10-06T12:25:34",
-   "primed": false,
-   "events": [
-    [
-     "M&A/JV",
-     "pos",
-     "2026-10-06T12:25:34"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-09-16T17:59:27"
-    ],
-    [
-     "management exit",
-     "neg",
-     "2026-09-07T19:19:49"
-    ]
-   ],
-   "summary": "2 positive developments over 19d (2x M&A/JV); 1 negative filing; since 2026-09-16"
-  },
-  "ARIS": {
-   "p": 0.786,
-   "rp": 0.0,
-   "n_pos": 6,
-   "n_neg": 0,
-   "n_attn": 0,
-   "first": "2026-09-07T19:47:27",
-   "last": "2026-10-27T18:36:04",
-   "primed": false,
-   "events": [
-    [
-     "order win",
-     "pos",
-     "2026-10-27T18:36:04"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-10-23T20:13:09"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-10-08T22:43:10"
-    ],
-    [
-     "order win",
-     "pos",
-     "2026-09-29T15:59:33"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-09-28T11:26:21"
-    ],
-    [
-     "order win",
-     "pos",
-     "2026-09-07T19:47:27"
-    ]
-   ],
-   "summary": "6 positive developments over 49d (3x order win, 3x M&A/JV); since 2026-09-07"
-  },
-  "MOTILALOFS": {
-   "p": 0.14,
-   "rp": 0.23,
-   "n_pos": 2,
-   "n_neg": 1,
-   "n_attn": 2,
-   "first": "2026-09-07T19:52:35",
-   "last": "2026-11-04T13:19:10",
-   "primed": false,
-   "events": [
-    [
-     "management exit",
-     "neg",
-     "2026-11-04T13:19:10"
-    ],
-    [
-     "approval",
-     "pos",
-     "2026-09-23T18:50:08"
-    ],
-    [
-     "fund raise",
-     "attn",
-     "2026-09-21T18:44:14"
-    ],
-    [
-     "rating upgrade",
-     "pos",
-     "2026-09-16T19:03:41"
-    ],
-    [
-     "fund raise",
-     "attn",
-     "2026-09-07T19:52:35"
-    ]
-   ],
-   "summary": "2 positive developments over 6d (approval, rating upgrade); 1 negative filing; since 2026-09-16"
-  },
-  "GUJTHEM": {
-   "p": 0.047,
-   "rp": 0.0,
-   "n_pos": 1,
-   "n_neg": 0,
-   "n_attn": 1,
-   "first": "2026-09-07T20:04:45",
-   "last": "2026-09-18T10:38:44",
-   "primed": false,
-   "events": [
-    [
-     "M&A/JV",
-     "pos",
-     "2026-09-18T10:38:44"
-    ],
-    [
-     "fund raise",
-     "attn",
-     "2026-09-07T20:04:45"
-    ]
-   ],
-   "summary": "1 positive development (M&A/JV); on 2026-09-18"
-  },
-  "ALEMBICLTD": {
-   "p": 0.713,
-   "rp": 0.0,
-   "n_pos": 4,
-   "n_neg": 0,
-   "n_attn": 0,
-   "first": "2026-09-07T20:43:13",
-   "last": "2026-11-04T21:59:35",
-   "primed": false,
-   "events": [
-    [
-     "approval",
-     "pos",
-     "2026-11-04T21:59:35"
-    ],
-    [
-     "approval",
-     "pos",
-     "2026-10-27T15:29:43"
-    ],
-    [
-     "approval",
-     "pos",
-     "2026-09-16T18:07:26"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-09-07T20:43:13"
-    ]
-   ],
-   "summary": "4 positive developments over 58d (3x approval, M&A/JV); since 2026-09-07"
-  },
-  "PVRINOX": {
-   "p": 0.17,
-   "rp": 0.0,
-   "n_pos": 4,
-   "n_neg": 0,
-   "n_attn": 0,
-   "first": "2026-09-07T21:03:29",
-   "last": "2026-09-28T17:04:21",
-   "primed": false,
-   "events": [
-    [
-     "capex/investment",
-     "pos",
-     "2026-09-28T17:04:21"
-    ],
-    [
-     "buyback/bonus",
-     "pos",
-     "2026-09-28T16:57:09"
-    ],
-    [
-     "capex/investment",
-     "pos",
-     "2026-09-07T21:09:15"
-    ],
-    [
-     "buyback/bonus",
-     "pos",
-     "2026-09-07T21:03:29"
-    ]
-   ],
-   "summary": "4 positive developments over 20d (2x capex/investment, 2x buyback/bonus); since 2026-09-07"
-  },
-  "VISHNU": {
-   "p": 0.034,
-   "rp": 0.0,
-   "n_pos": 1,
-   "n_neg": 0,
-   "n_attn": 0,
-   "first": "2026-09-07T21:08:57",
-   "last": "2026-09-07T21:08:57",
-   "primed": false,
-   "events": [
-    [
-     "M&A/JV",
-     "pos",
-     "2026-09-07T21:08:57"
-    ]
-   ],
-   "summary": "1 positive development (M&A/JV); on 2026-09-07"
-  },
   "GPTINFRA": {
-   "p": 0.771,
+   "p": 0.676,
    "rp": 0.0,
    "n_pos": 6,
    "n_neg": 0,
@@ -635,7 +47,7 @@
    "summary": "6 positive developments over 40d (5x order win, M&A/JV); since 2026-09-12"
   },
   "WAAREERTL": {
-   "p": 0.963,
+   "p": 0.844,
    "rp": 0.0,
    "n_pos": 6,
    "n_neg": 0,
@@ -678,7 +90,7 @@
    "summary": "6 positive developments over 48d (4x order win, 2x M&A/JV); since 2026-09-12"
   },
   "AUROPHARMA": {
-   "p": 1.747,
+   "p": 1.531,
    "rp": 0.0,
    "n_pos": 6,
    "n_neg": 0,
@@ -721,7 +133,7 @@
    "summary": "6 positive developments over 81d (3x approval, 3x M&A/JV); since 2026-09-12"
   },
   "KEC": {
-   "p": 0.485,
+   "p": 0.427,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -749,7 +161,7 @@
    "summary": "3 positive developments over 39d (3x order win); since 2026-09-14"
   },
   "KISSHT": {
-   "p": 0.183,
+   "p": 0.16,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -777,7 +189,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-28"
   },
   "EMAMILTD": {
-   "p": 0.117,
+   "p": 0.103,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -800,7 +212,7 @@
    "summary": "2 positive developments over 25d (2x buyback/bonus); since 2026-09-14"
   },
   "SHAKTIPUMP": {
-   "p": 1.435,
+   "p": 1.257,
    "rp": 0.0,
    "n_pos": 5,
    "n_neg": 0,
@@ -837,39 +249,6 @@
    ],
    "summary": "5 positive developments over 79d (3x M&A/JV, 2x order win); since 2026-09-14"
   },
-  "HEGRAPHITE": {
-   "p": 0.729,
-   "rp": 0.043,
-   "n_pos": 3,
-   "n_neg": 1,
-   "n_attn": 0,
-   "first": "2026-09-14T18:19:30",
-   "last": "2026-12-03T17:53:12",
-   "primed": false,
-   "events": [
-    [
-     "M&A/JV",
-     "pos",
-     "2026-12-03T17:53:12"
-    ],
-    [
-     "order win",
-     "pos",
-     "2026-09-18T17:14:00"
-    ],
-    [
-     "M&A/JV",
-     "pos",
-     "2026-09-17T19:35:03"
-    ],
-    [
-     "management exit",
-     "neg",
-     "2026-09-14T18:19:30"
-    ]
-   ],
-   "summary": "3 positive developments over 76d (2x M&A/JV, order win); 1 negative filing; since 2026-09-17"
-  },
   "YATHARTH": {
    "p": 0.0,
    "rp": 0.0,
@@ -894,7 +273,7 @@
    "summary": ""
   },
   "BHEL": {
-   "p": 0.898,
+   "p": 0.798,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -922,7 +301,7 @@
    "summary": "3 positive developments over 57d (2x order win, M&A/JV); since 2026-09-14"
   },
   "PPLPHARMA": {
-   "p": 1.932,
+   "p": 1.693,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -950,7 +329,7 @@
    "summary": "3 positive developments over 79d (2x approval, expansion); since 2026-09-14"
   },
   "LEMONTREE": {
-   "p": 0.538,
+   "p": 0.471,
    "rp": 0.0,
    "n_pos": 5,
    "n_neg": 0,
@@ -988,7 +367,7 @@
    "summary": "5 positive developments over 52d (4x partnership, M&A/JV); since 2026-09-14"
   },
   "HFCL": {
-   "p": 0.669,
+   "p": 0.601,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -1021,7 +400,7 @@
    "summary": "3 positive developments over 58d (order win, M&A/JV, capex/investment); since 2026-09-14"
   },
   "UNOMINDA": {
-   "p": 0.036,
+   "p": 0.032,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -1054,7 +433,7 @@
    "summary": "1 positive development (capex/investment); on 2026-09-15"
   },
   "ACMESOLAR": {
-   "p": 1.793,
+   "p": 1.607,
    "rp": 0.0,
    "n_pos": 8,
    "n_neg": 0,
@@ -1108,7 +487,7 @@
   },
   "JUBLFOOD": {
    "p": 0.0,
-   "rp": 0.289,
+   "rp": 0.254,
    "n_pos": 0,
    "n_neg": 2,
    "n_attn": 0,
@@ -1130,14 +509,14 @@
    "summary": "2 negative filings"
   },
   "DIACABS": {
-   "p": 1.039,
+   "p": 0.912,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
    "n_attn": 1,
    "first": "2026-09-15T10:58:00",
    "last": "2026-12-02T13:46:37",
-   "primed": true,
+   "primed": false,
    "events": [
     [
      "order win",
@@ -1159,7 +538,7 @@
   },
   "MANAPPURAM": {
    "p": 0.0,
-   "rp": 0.044,
+   "rp": 0.039,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -1176,7 +555,7 @@
    "summary": "1 negative filing"
   },
   "IZMO": {
-   "p": 0.104,
+   "p": 0.091,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -1199,7 +578,7 @@
    "summary": "2 positive developments over 9d (2x M&A/JV); since 2026-09-15"
   },
   "HLEGLAS": {
-   "p": 0.044,
+   "p": 0.039,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -1217,7 +596,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-15"
   },
   "SRF": {
-   "p": 0.104,
+   "p": 0.091,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -1263,7 +642,7 @@
    "summary": ""
   },
   "NBCC": {
-   "p": 0.715,
+   "p": 0.627,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -1291,7 +670,7 @@
    "summary": "3 positive developments over 79d (2x order win, partnership); since 2026-09-15"
   },
   "TITAGARH": {
-   "p": 0.349,
+   "p": 0.306,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -1314,7 +693,7 @@
    "summary": "2 positive developments over 43d (order win, M&A/JV); since 2026-09-15"
   },
   "SONATSOFTW": {
-   "p": 0.037,
+   "p": 0.032,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -1332,7 +711,7 @@
    "summary": "1 positive development (partnership); on 2026-09-15"
   },
   "THERMAX": {
-   "p": 0.117,
+   "p": 0.102,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -1356,7 +735,7 @@
   },
   "ASTRAZEN": {
    "p": 0.0,
-   "rp": 0.044,
+   "rp": 0.039,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -1373,8 +752,8 @@
    "summary": "1 negative filing"
   },
   "SHAREINDIA": {
-   "p": 0.444,
-   "rp": 0.415,
+   "p": 0.389,
+   "rp": 0.364,
    "n_pos": 3,
    "n_neg": 2,
    "n_attn": 3,
@@ -1426,8 +805,8 @@
    "summary": "3 positive developments over 48d (3x M&A/JV); 2 negative filings; since 2026-09-15"
   },
   "PURVA": {
-   "p": 0.287,
-   "rp": 0.044,
+   "p": 0.252,
+   "rp": 0.039,
    "n_pos": 3,
    "n_neg": 1,
    "n_attn": 0,
@@ -1459,7 +838,7 @@
    "summary": "3 positive developments over 32d (2x M&A/JV, order win); 1 negative filing; since 2026-09-17"
   },
   "RRKABEL": {
-   "p": 0.135,
+   "p": 0.119,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -1483,7 +862,7 @@
   },
   "VISL": {
    "p": 0.0,
-   "rp": 0.189,
+   "rp": 0.166,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 1,
@@ -1529,7 +908,7 @@
   },
   "FUSION": {
    "p": 0.0,
-   "rp": 0.046,
+   "rp": 0.04,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -1547,7 +926,7 @@
   },
   "EQUITASBNK": {
    "p": 0.0,
-   "rp": 0.976,
+   "rp": 0.855,
    "n_pos": 0,
    "n_neg": 4,
    "n_attn": 1,
@@ -1585,7 +964,7 @@
   },
   "PSPPROJECT": {
    "p": 0.0,
-   "rp": 0.046,
+   "rp": 0.04,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -1603,7 +982,7 @@
   },
   "MANYAVAR": {
    "p": 0.0,
-   "rp": 0.046,
+   "rp": 0.04,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 1,
@@ -1626,7 +1005,7 @@
   },
   "CHEMPLASTS": {
    "p": 0.0,
-   "rp": 0.046,
+   "rp": 0.04,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -1643,7 +1022,7 @@
    "summary": "1 negative filing"
   },
   "RBA": {
-   "p": 0.235,
+   "p": 0.206,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -1671,7 +1050,7 @@
    "summary": "2 positive developments over 43d (2x M&A/JV); since 2026-09-16"
   },
   "JUNIPER": {
-   "p": 0.046,
+   "p": 0.04,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -1689,7 +1068,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-16"
   },
   "TEXINFRA": {
-   "p": 0.105,
+   "p": 0.092,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -1713,7 +1092,7 @@
   },
   "UTTAMSUGAR": {
    "p": 0.0,
-   "rp": 0.046,
+   "rp": 0.04,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -1729,9 +1108,27 @@
    ],
    "summary": "1 negative filing"
   },
+  "GULFOILLUB": {
+   "p": 0.0,
+   "rp": 0.04,
+   "n_pos": 0,
+   "n_neg": 1,
+   "n_attn": 0,
+   "first": "2026-09-16T17:04:20",
+   "last": "2026-09-16T17:04:20",
+   "primed": false,
+   "events": [
+    [
+     "management exit",
+     "neg",
+     "2026-09-16T17:04:20"
+    ]
+   ],
+   "summary": "1 negative filing"
+  },
   "YESBANK": {
    "p": 0.0,
-   "rp": 0.046,
+   "rp": 0.04,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -1748,7 +1145,7 @@
    "summary": "1 negative filing"
   },
   "KPIL": {
-   "p": 0.617,
+   "p": 0.556,
    "rp": 0.0,
    "n_pos": 5,
    "n_neg": 0,
@@ -1785,8 +1182,59 @@
    ],
    "summary": "5 positive developments over 34d (3x order win, 2x M&A/JV); since 2026-09-16"
   },
+  "SANGHVIMOV": {
+   "p": 0.118,
+   "rp": 0.0,
+   "n_pos": 2,
+   "n_neg": 0,
+   "n_attn": 0,
+   "first": "2026-09-16T17:59:27",
+   "last": "2026-10-06T12:25:34",
+   "primed": false,
+   "events": [
+    [
+     "M&A/JV",
+     "pos",
+     "2026-10-06T12:25:34"
+    ],
+    [
+     "M&A/JV",
+     "pos",
+     "2026-09-16T17:59:27"
+    ]
+   ],
+   "summary": "2 positive developments over 19d (2x M&A/JV); since 2026-09-16"
+  },
+  "ALEMBICLTD": {
+   "p": 0.595,
+   "rp": 0.0,
+   "n_pos": 3,
+   "n_neg": 0,
+   "n_attn": 0,
+   "first": "2026-09-16T18:07:26",
+   "last": "2026-11-04T21:59:35",
+   "primed": false,
+   "events": [
+    [
+     "approval",
+     "pos",
+     "2026-11-04T21:59:35"
+    ],
+    [
+     "approval",
+     "pos",
+     "2026-10-27T15:29:43"
+    ],
+    [
+     "approval",
+     "pos",
+     "2026-09-16T18:07:26"
+    ]
+   ],
+   "summary": "3 positive developments over 49d (3x approval); since 2026-09-16"
+  },
   "FINEORG": {
-   "p": 0.046,
+   "p": 0.04,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -1804,7 +1252,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-16"
   },
   "ABREL": {
-   "p": 0.046,
+   "p": 0.04,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -1821,8 +1269,41 @@
    ],
    "summary": "1 positive development (M&A/JV); on 2026-09-16"
   },
+  "MOTILALOFS": {
+   "p": 0.122,
+   "rp": 0.202,
+   "n_pos": 2,
+   "n_neg": 1,
+   "n_attn": 1,
+   "first": "2026-09-16T19:03:41",
+   "last": "2026-11-04T13:19:10",
+   "primed": false,
+   "events": [
+    [
+     "management exit",
+     "neg",
+     "2026-11-04T13:19:10"
+    ],
+    [
+     "approval",
+     "pos",
+     "2026-09-23T18:50:08"
+    ],
+    [
+     "fund raise",
+     "attn",
+     "2026-09-21T18:44:14"
+    ],
+    [
+     "rating upgrade",
+     "pos",
+     "2026-09-16T19:03:41"
+    ]
+   ],
+   "summary": "2 positive developments over 6d (approval, rating upgrade); 1 negative filing; since 2026-09-16"
+  },
   "APOLLOPIPE": {
-   "p": 0.102,
+   "p": 0.09,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -1850,7 +1331,7 @@
    "summary": "2 positive developments over 1d (M&A/JV, rating upgrade); since 2026-09-16"
   },
   "EMBDL": {
-   "p": 0.342,
+   "p": 0.306,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -1906,7 +1387,7 @@
    "summary": ""
   },
   "RAILTEL": {
-   "p": 0.839,
+   "p": 0.75,
    "rp": 0.0,
    "n_pos": 5,
    "n_neg": 0,
@@ -1944,7 +1425,7 @@
    "summary": "5 positive developments over 40d (5x order win); since 2026-09-17"
   },
   "POLICYBZR": {
-   "p": 0.12,
+   "p": 0.105,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -1967,7 +1448,7 @@
    "summary": "2 positive developments over 13d (2x M&A/JV); since 2026-09-17"
   },
   "ABFRL": {
-   "p": 0.047,
+   "p": 0.041,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -1985,7 +1466,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-17"
   },
   "SIS": {
-   "p": 0.047,
+   "p": 0.041,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -2003,7 +1484,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-17"
   },
   "PTC": {
-   "p": 0.218,
+   "p": 0.191,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -2026,8 +1507,8 @@
    "summary": "2 positive developments over 38d (2x M&A/JV); since 2026-09-17"
   },
   "RESPONIND": {
-   "p": 0.039,
-   "rp": 0.15,
+   "p": 0.035,
+   "rp": 0.131,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -2049,7 +1530,7 @@
    "summary": "1 positive development (buyback/bonus); 1 negative filing; on 2026-09-17"
   },
   "LAOPALA": {
-   "p": 0.047,
+   "p": 0.041,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -2067,8 +1548,8 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-17"
   },
   "SANDUMA": {
-   "p": 0.047,
-   "rp": 0.223,
+   "p": 0.041,
+   "rp": 0.195,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -2113,7 +1594,7 @@
    "summary": ""
   },
   "ARVIND": {
-   "p": 0.139,
+   "p": 0.122,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -2136,7 +1617,7 @@
    "summary": "2 positive developments over 19d (2x M&A/JV); since 2026-09-17"
   },
   "PETRONET": {
-   "p": 0.047,
+   "p": 0.041,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -2154,7 +1635,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-17"
   },
   "TIMETECHNO": {
-   "p": 0.692,
+   "p": 0.607,
    "rp": 0.0,
    "n_pos": 4,
    "n_neg": 0,
@@ -2187,8 +1668,8 @@
    "summary": "4 positive developments over 54d (2x M&A/JV, order win, expansion); since 2026-09-17"
   },
   "SANOFI": {
-   "p": 0.115,
-   "rp": 0.117,
+   "p": 0.101,
+   "rp": 0.103,
    "n_pos": 2,
    "n_neg": 1,
    "n_attn": 0,
@@ -2215,7 +1696,7 @@
    "summary": "2 positive developments over 10d (2x M&A/JV); 1 negative filing; since 2026-09-17"
   },
   "CELLO": {
-   "p": 0.047,
+   "p": 0.041,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -2234,7 +1715,7 @@
   },
   "PARKHOTELS": {
    "p": 0.0,
-   "rp": 0.047,
+   "rp": 0.041,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -2251,7 +1732,7 @@
    "summary": "1 negative filing"
   },
   "SKYGOLD": {
-   "p": 0.139,
+   "p": 0.123,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -2279,7 +1760,7 @@
    "summary": "2 positive developments over 19d (2x M&A/JV); since 2026-09-18"
   },
   "CONCORDBIO": {
-   "p": 0.961,
+   "p": 0.869,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -2306,8 +1787,26 @@
    ],
    "summary": "3 positive developments over 74d (2x approval, buyback/bonus); since 2026-09-18"
   },
+  "GUJTHEM": {
+   "p": 0.043,
+   "rp": 0.0,
+   "n_pos": 1,
+   "n_neg": 0,
+   "n_attn": 0,
+   "first": "2026-09-18T10:38:44",
+   "last": "2026-09-18T10:38:44",
+   "primed": false,
+   "events": [
+    [
+     "M&A/JV",
+     "pos",
+     "2026-09-18T10:38:44"
+    ]
+   ],
+   "summary": "1 positive development (M&A/JV); on 2026-09-18"
+  },
   "HCC": {
-   "p": 0.049,
+   "p": 0.043,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -2325,8 +1824,8 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-18"
   },
   "KNRCON": {
-   "p": 0.397,
-   "rp": 0.446,
+   "p": 0.348,
+   "rp": 0.393,
    "n_pos": 1,
    "n_neg": 4,
    "n_attn": 0,
@@ -2363,14 +1862,14 @@
    "summary": "1 positive development (order win); 4 negative filings; on 2026-11-05"
   },
   "ZAGGLE": {
-   "p": 1.038,
+   "p": 0.909,
    "rp": 0.0,
    "n_pos": 5,
    "n_neg": 0,
    "n_attn": 0,
    "first": "2026-09-18T14:59:23",
    "last": "2026-11-06T11:48:21",
-   "primed": true,
+   "primed": false,
    "events": [
     [
      "order win",
@@ -2402,7 +1901,7 @@
   },
   "KSCL": {
    "p": 0.0,
-   "rp": 0.081,
+   "rp": 0.071,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -2419,7 +1918,7 @@
    "summary": "1 negative filing"
   },
   "AVANTEL": {
-   "p": 0.441,
+   "p": 0.386,
    "rp": 0.0,
    "n_pos": 4,
    "n_neg": 0,
@@ -2452,14 +1951,14 @@
    "summary": "4 positive developments over 37d (2x M&A/JV, 2x order win); since 2026-09-18"
   },
   "BEML": {
-   "p": 1.081,
+   "p": 0.948,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
    "n_attn": 0,
    "first": "2026-09-18T16:17:26",
    "last": "2026-12-03T14:50:16",
-   "primed": true,
+   "primed": false,
    "events": [
     [
      "order win",
@@ -2476,7 +1975,7 @@
   },
   "PFIZER": {
    "p": 0.0,
-   "rp": 0.166,
+   "rp": 0.145,
    "n_pos": 0,
    "n_neg": 2,
    "n_attn": 0,
@@ -2498,8 +1997,8 @@
    "summary": "2 negative filings"
   },
   "AEQUS": {
-   "p": 0.905,
-   "rp": 0.081,
+   "p": 0.793,
+   "rp": 0.071,
    "n_pos": 3,
    "n_neg": 1,
    "n_attn": 1,
@@ -2536,7 +2035,7 @@
    "summary": "3 positive developments over 52d (3x M&A/JV); 1 negative filing; since 2026-10-09"
   },
   "INDOCO": {
-   "p": 1.282,
+   "p": 1.15,
    "rp": 0.0,
    "n_pos": 4,
    "n_neg": 0,
@@ -2570,7 +2069,7 @@
   },
   "ZYDUSWELL": {
    "p": 0.0,
-   "rp": 0.049,
+   "rp": 0.043,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -2588,7 +2087,7 @@
   },
   "ABSLAMC": {
    "p": 0.0,
-   "rp": 0.049,
+   "rp": 0.043,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -2605,8 +2104,8 @@
    "summary": "1 negative filing"
   },
   "5PAISA": {
-   "p": 0.23,
-   "rp": 0.121,
+   "p": 0.202,
+   "rp": 0.106,
    "n_pos": 1,
    "n_neg": 2,
    "n_attn": 1,
@@ -2638,8 +2137,8 @@
    "summary": "1 positive development (M&A/JV); 2 negative filings; on 2026-11-04"
   },
   "SHILPAMED": {
-   "p": 0.073,
-   "rp": 0.397,
+   "p": 0.064,
+   "rp": 0.348,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -2661,7 +2160,7 @@
    "summary": "1 positive development (approval); 1 negative filing; on 2026-09-18"
   },
   "HSCL": {
-   "p": 0.652,
+   "p": 0.573,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -2684,7 +2183,7 @@
    "summary": "2 positive developments over 73d (2x M&A/JV); since 2026-09-21"
   },
   "DBL": {
-   "p": 1.132,
+   "p": 1.011,
    "rp": 0.0,
    "n_pos": 5,
    "n_neg": 0,
@@ -2722,7 +2221,7 @@
    "summary": "5 positive developments over 51d (5x order win); since 2026-09-21"
   },
   "COHANCE": {
-   "p": 0.081,
+   "p": 0.071,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -2740,8 +2239,8 @@
    "summary": "1 positive development (approval); on 2026-09-21"
   },
   "THYROCARE": {
-   "p": 0.054,
-   "rp": 0.246,
+   "p": 0.047,
+   "rp": 0.216,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -2763,7 +2262,7 @@
    "summary": "1 positive development (M&A/JV); 1 negative filing; on 2026-09-21"
   },
   "VINATIORGA": {
-   "p": 0.054,
+   "p": 0.047,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -2781,7 +2280,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-21"
   },
   "GOODLUCK": {
-   "p": 0.444,
+   "p": 0.398,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -2827,7 +2326,7 @@
    "summary": ""
   },
   "EMIL": {
-   "p": 0.09,
+   "p": 0.079,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -2846,7 +2345,7 @@
   },
   "MINDACORP": {
    "p": 0.0,
-   "rp": 0.246,
+   "rp": 0.216,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 1,
@@ -2869,7 +2368,7 @@
   },
   "ISGEC": {
    "p": 0.0,
-   "rp": 0.054,
+   "rp": 0.047,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -2886,7 +2385,7 @@
    "summary": "1 negative filing"
   },
   "ATHERENERG": {
-   "p": 0.054,
+   "p": 0.047,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -2904,7 +2403,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-21"
   },
   "GRSE": {
-   "p": 0.09,
+   "p": 0.079,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -2922,7 +2421,7 @@
    "summary": "1 positive development (expansion); on 2026-09-21"
   },
   "DIXON": {
-   "p": 0.218,
+   "p": 0.191,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -2950,7 +2449,7 @@
    "summary": "3 positive developments over 15d (3x M&A/JV); since 2026-09-21"
   },
   "WAAREEENER": {
-   "p": 0.771,
+   "p": 0.676,
    "rp": 0.0,
    "n_pos": 5,
    "n_neg": 0,
@@ -2993,7 +2492,7 @@
    "summary": "5 positive developments over 38d (2x expansion, 2x M&A/JV, order win); since 2026-09-21"
   },
   "NEWGEN": {
-   "p": 0.563,
+   "p": 0.494,
    "rp": 0.0,
    "n_pos": 4,
    "n_neg": 0,
@@ -3027,7 +2526,7 @@
   },
   "GODREJAGRO": {
    "p": 0.0,
-   "rp": 0.054,
+   "rp": 0.047,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -3044,7 +2543,7 @@
    "summary": "1 negative filing"
   },
   "STYLAMIND": {
-   "p": 0.09,
+   "p": 0.081,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -3062,7 +2561,7 @@
    "summary": "1 positive development (expansion); on 2026-09-22"
   },
   "ENGINERSIN": {
-   "p": 0.093,
+   "p": 0.081,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -3080,7 +2579,7 @@
    "summary": "1 positive development (expansion); on 2026-09-22"
   },
   "BORORENEW": {
-   "p": 0.093,
+   "p": 0.081,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -3099,7 +2598,7 @@
   },
   "SWSOLAR": {
    "p": 0.0,
-   "rp": 0.093,
+   "rp": 0.081,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -3116,7 +2615,7 @@
    "summary": "1 negative filing"
   },
   "CEIGALL": {
-   "p": 1.305,
+   "p": 1.144,
    "rp": 0.0,
    "n_pos": 6,
    "n_neg": 0,
@@ -3164,8 +2663,8 @@
    "summary": "6 positive developments over 71d (3x M&A/JV, 2x order win, expansion); since 2026-09-22"
   },
   "HIKAL": {
-   "p": 0.376,
-   "rp": 0.075,
+   "p": 0.338,
+   "rp": 0.066,
    "n_pos": 2,
    "n_neg": 1,
    "n_attn": 0,
@@ -3192,7 +2691,7 @@
    "summary": "2 positive developments over 37d (approval, expansion); 1 negative filing; since 2026-09-22"
   },
   "RITES": {
-   "p": 0.656,
+   "p": 0.575,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -3220,8 +2719,8 @@
    "summary": "3 positive developments over 43d (2x order win, capex/investment); since 2026-09-22"
   },
   "PDSL": {
-   "p": 0.201,
-   "rp": 0.23,
+   "p": 0.176,
+   "rp": 0.202,
    "n_pos": 2,
    "n_neg": 1,
    "n_attn": 0,
@@ -3248,7 +2747,7 @@
    "summary": "2 positive developments over 29d (2x M&A/JV); 1 negative filing; since 2026-09-22"
   },
   "MAITHANALL": {
-   "p": 0.597,
+   "p": 0.523,
    "rp": 0.0,
    "n_pos": 4,
    "n_neg": 0,
@@ -3281,8 +2780,8 @@
    "summary": "4 positive developments over 50d (4x M&A/JV); since 2026-09-22"
   },
   "TEAMLEASE": {
-   "p": 0.599,
-   "rp": 0.821,
+   "p": 0.541,
+   "rp": 0.719,
    "n_pos": 2,
    "n_neg": 3,
    "n_attn": 0,
@@ -3319,7 +2818,7 @@
    "summary": "2 positive developments over 69d (2x M&A/JV); 3 negative filings; since 2026-09-22"
   },
   "NATCOPHARM": {
-   "p": 0.068,
+   "p": 0.06,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -3347,7 +2846,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-28"
   },
   "SILVERTUC": {
-   "p": 0.245,
+   "p": 0.215,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -3370,7 +2869,7 @@
    "summary": "2 positive developments over 15d (2x order win); since 2026-09-22"
   },
   "NHPC": {
-   "p": 0.298,
+   "p": 0.261,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -3393,7 +2892,7 @@
    "summary": "2 positive developments over 29d (expansion, M&A/JV); since 2026-09-22"
   },
   "EFCIL": {
-   "p": 0.308,
+   "p": 0.27,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -3421,7 +2920,7 @@
    "summary": "3 positive developments over 34d (3x M&A/JV); since 2026-09-22"
   },
   "CPPLUS": {
-   "p": 0.238,
+   "p": 0.209,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -3444,7 +2943,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-11-05"
   },
   "GLENMARK": {
-   "p": 0.761,
+   "p": 0.669,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -3467,8 +2966,8 @@
    "summary": "2 positive developments over 70d (rating upgrade, approval); since 2026-09-23"
   },
   "GRWRHITECH": {
-   "p": 0.046,
-   "rp": 0.562,
+   "p": 0.042,
+   "rp": 0.492,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -3490,7 +2989,7 @@
    "summary": "1 positive development (partnership); 1 negative filing; on 2026-09-23"
   },
   "SKIPPER": {
-   "p": 1.256,
+   "p": 1.132,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -3517,8 +3016,41 @@
    ],
    "summary": "3 positive developments over 70d (2x order win, M&A/JV); since 2026-09-23"
   },
+  "JSL": {
+   "p": 0.442,
+   "rp": 0.0,
+   "n_pos": 4,
+   "n_neg": 0,
+   "n_attn": 0,
+   "first": "2026-09-23T11:57:08",
+   "last": "2026-10-28T21:57:43",
+   "primed": false,
+   "events": [
+    [
+     "M&A/JV",
+     "pos",
+     "2026-10-28T21:57:43"
+    ],
+    [
+     "M&A/JV",
+     "pos",
+     "2026-10-22T15:31:50"
+    ],
+    [
+     "M&A/JV",
+     "pos",
+     "2026-10-16T19:46:19"
+    ],
+    [
+     "partnership",
+     "pos",
+     "2026-09-23T11:57:08"
+    ]
+   ],
+   "summary": "4 positive developments over 35d (3x M&A/JV, partnership); since 2026-09-23"
+  },
   "JSLL": {
-   "p": 0.677,
+   "p": 0.593,
    "rp": 0.0,
    "n_pos": 4,
    "n_neg": 0,
@@ -3551,7 +3083,7 @@
    "summary": "4 positive developments over 49d (3x M&A/JV, approval); since 2026-09-23"
   },
   "INTELLECT": {
-   "p": 0.048,
+   "p": 0.042,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -3569,7 +3101,7 @@
    "summary": "1 positive development (partnership); on 2026-09-23"
   },
   "SAKSOFT": {
-   "p": 0.155,
+   "p": 0.136,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -3592,7 +3124,7 @@
    "summary": "2 positive developments over 16d (2x M&A/JV); since 2026-09-23"
   },
   "CEATLTD": {
-   "p": 0.058,
+   "p": 0.05,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -3610,7 +3142,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-23"
   },
   "ASHOKA": {
-   "p": 0.617,
+   "p": 0.541,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -3638,8 +3170,8 @@
    "summary": "3 positive developments over 43d (2x order win, M&A/JV); since 2026-09-23"
   },
   "FRACTAL": {
-   "p": 0.314,
-   "rp": 0.058,
+   "p": 0.275,
+   "rp": 0.05,
    "n_pos": 2,
    "n_neg": 1,
    "n_attn": 0,
@@ -3666,7 +3198,7 @@
    "summary": "2 positive developments over 26d (2x M&A/JV); 1 negative filing; since 2026-10-07"
   },
   "CUPID": {
-   "p": 0.612,
+   "p": 0.536,
    "rp": 0.0,
    "n_pos": 4,
    "n_neg": 0,
@@ -3699,7 +3231,7 @@
    "summary": "4 positive developments over 49d (4x M&A/JV); since 2026-09-23"
   },
   "PITTIENG": {
-   "p": 0.308,
+   "p": 0.27,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -3722,8 +3254,8 @@
    "summary": "2 positive developments over 29d (expansion, M&A/JV); since 2026-09-23"
   },
   "CLEAN": {
-   "p": 0.058,
-   "rp": 0.121,
+   "p": 0.05,
+   "rp": 0.106,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -3745,7 +3277,7 @@
    "summary": "1 positive development (M&A/JV); 1 negative filing; on 2026-09-23"
   },
   "JAGSNPHARM": {
-   "p": 0.058,
+   "p": 0.05,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -3763,7 +3295,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-23"
   },
   "AEGISLOG": {
-   "p": 0.875,
+   "p": 0.767,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -3806,7 +3338,7 @@
    "summary": "3 positive developments over 47d (2x M&A/JV, expansion); since 2026-10-14"
   },
   "BDL": {
-   "p": 0.294,
+   "p": 0.258,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -3830,7 +3362,7 @@
   },
   "ABCAPITAL": {
    "p": 0.0,
-   "rp": 0.067,
+   "rp": 0.059,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -3847,7 +3379,7 @@
    "summary": "1 negative filing"
   },
   "AXISCADES": {
-   "p": 0.823,
+   "p": 0.725,
    "rp": 0.0,
    "n_pos": 4,
    "n_neg": 0,
@@ -3881,7 +3413,7 @@
   },
   "HNDFDS": {
    "p": 0.0,
-   "rp": 0.058,
+   "rp": 0.05,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 1,
@@ -3903,8 +3435,8 @@
    "summary": "1 negative filing"
   },
   "PNBHOUSING": {
-   "p": 0.107,
-   "rp": 0.058,
+   "p": 0.093,
+   "rp": 0.05,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -3927,7 +3459,7 @@
   },
   "BOROLTD": {
    "p": 0.0,
-   "rp": 0.058,
+   "rp": 0.05,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -3987,7 +3519,7 @@
    "summary": ""
   },
   "RELTD": {
-   "p": 0.25,
+   "p": 0.219,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -4010,8 +3542,8 @@
    "summary": "2 positive developments over 41d (partnership, M&A/JV); since 2026-09-23"
   },
   "PREMIERENE": {
-   "p": 0.222,
-   "rp": 0.295,
+   "p": 0.195,
+   "rp": 0.258,
    "n_pos": 2,
    "n_neg": 1,
    "n_attn": 0,
@@ -4038,7 +3570,7 @@
    "summary": "2 positive developments over 15d (order win, M&A/JV); 1 negative filing; since 2026-09-24"
   },
   "INTERARCH": {
-   "p": 0.778,
+   "p": 0.682,
    "rp": 0.0,
    "n_pos": 4,
    "n_neg": 0,
@@ -4071,7 +3603,7 @@
    "summary": "4 positive developments over 43d (2x expansion, 2x order win); since 2026-09-24"
   },
   "NAVA": {
-   "p": 0.099,
+   "p": 0.087,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -4089,8 +3621,8 @@
    "summary": "1 positive development (expansion); on 2026-09-24"
   },
   "ALKEM": {
-   "p": 0.293,
-   "rp": 0.06,
+   "p": 0.257,
+   "rp": 0.052,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -4112,7 +3644,7 @@
    "summary": "1 positive development (approval); 1 negative filing; on 2026-10-30"
   },
   "BALAMINES": {
-   "p": 0.099,
+   "p": 0.087,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -4130,7 +3662,7 @@
    "summary": "1 positive development (expansion); on 2026-09-24"
   },
   "COCHINSHIP": {
-   "p": 0.889,
+   "p": 0.779,
    "rp": 0.0,
    "n_pos": 4,
    "n_neg": 0,
@@ -4163,7 +3695,7 @@
    "summary": "4 positive developments over 48d (2x order win, 2x M&A/JV); since 2026-09-24"
   },
   "INDOBORAX": {
-   "p": 0.13,
+   "p": 0.114,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -4186,7 +3718,7 @@
    "summary": "2 positive developments over 5d (2x M&A/JV); since 2026-09-24"
   },
   "LTTS": {
-   "p": 0.05,
+   "p": 0.043,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -4204,7 +3736,7 @@
    "summary": "1 positive development (partnership); on 2026-09-24"
   },
   "TCI": {
-   "p": 0.536,
+   "p": 0.47,
    "rp": 0.0,
    "n_pos": 5,
    "n_neg": 0,
@@ -4252,7 +3784,7 @@
    "summary": "5 positive developments over 35d (2x buyback/bonus, 2x capex/investment, M&A/JV); since 2026-09-24"
   },
   "M&MFIN": {
-   "p": 0.246,
+   "p": 0.216,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -4280,7 +3812,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-11-06"
   },
   "NYKAA": {
-   "p": 0.87,
+   "p": 0.763,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -4308,7 +3840,7 @@
    "summary": "3 positive developments over 68d (3x M&A/JV); since 2026-09-24"
   },
   "LALPATHLAB": {
-   "p": 0.476,
+   "p": 0.417,
    "rp": 0.0,
    "n_pos": 4,
    "n_neg": 0,
@@ -4341,7 +3873,7 @@
    "summary": "4 positive developments over 41d (4x M&A/JV); since 2026-09-24"
   },
   "VENTIVE": {
-   "p": 0.06,
+   "p": 0.052,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -4360,7 +3892,7 @@
   },
   "HIRECT": {
    "p": 0.0,
-   "rp": 0.06,
+   "rp": 0.052,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -4377,8 +3909,8 @@
    "summary": "1 negative filing"
   },
   "VESUVIUS": {
-   "p": 0.562,
-   "rp": 0.875,
+   "p": 0.492,
+   "rp": 0.767,
    "n_pos": 1,
    "n_neg": 3,
    "n_attn": 0,
@@ -4429,7 +3961,7 @@
   },
   "BRIGADE": {
    "p": 0.0,
-   "rp": 0.099,
+   "rp": 0.087,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -4447,7 +3979,7 @@
   },
   "WAKEFIT": {
    "p": 0.0,
-   "rp": 0.132,
+   "rp": 0.116,
    "n_pos": 0,
    "n_neg": 2,
    "n_attn": 0,
@@ -4487,7 +4019,7 @@
    "summary": ""
   },
   "ACUTAAS": {
-   "p": 0.06,
+   "p": 0.052,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -4505,7 +4037,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-24"
   },
   "WELCORP": {
-   "p": 0.538,
+   "p": 0.482,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -4533,8 +4065,8 @@
    "summary": "3 positive developments over 34d (2x order win, M&A/JV); since 2026-09-25"
   },
   "DABUR": {
-   "p": 0.605,
-   "rp": 0.648,
+   "p": 0.546,
+   "rp": 0.568,
    "n_pos": 2,
    "n_neg": 2,
    "n_attn": 0,
@@ -4567,7 +4099,7 @@
   },
   "KALPATARU": {
    "p": 0.0,
-   "rp": 1.136,
+   "rp": 0.996,
    "n_pos": 0,
    "n_neg": 2,
    "n_attn": 0,
@@ -4589,7 +4121,7 @@
    "summary": "2 negative filings"
   },
   "CIEINDIA": {
-   "p": 0.062,
+   "p": 0.054,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -4608,7 +4140,7 @@
   },
   "GRINFRA": {
    "p": 0.0,
-   "rp": 0.308,
+   "rp": 0.27,
    "n_pos": 0,
    "n_neg": 2,
    "n_attn": 0,
@@ -4630,7 +4162,7 @@
    "summary": "2 negative filings"
   },
   "ELLEN": {
-   "p": 0.103,
+   "p": 0.09,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -4648,8 +4180,8 @@
    "summary": "1 positive development (expansion); on 2026-09-25"
   },
   "REFEX": {
-   "p": 1.344,
-   "rp": 0.198,
+   "p": 1.208,
+   "rp": 0.174,
    "n_pos": 3,
    "n_neg": 1,
    "n_attn": 0,
@@ -4681,8 +4213,8 @@
    "summary": "3 positive developments over 69d (2x order win, expansion); 1 negative filing; since 2026-09-25"
   },
   "ENDURANCE": {
-   "p": 0.261,
-   "rp": 0.223,
+   "p": 0.229,
+   "rp": 0.195,
    "n_pos": 3,
    "n_neg": 1,
    "n_attn": 0,
@@ -4714,8 +4246,8 @@
    "summary": "3 positive developments over 11d (2x M&A/JV, expansion); 1 negative filing; since 2026-09-25"
   },
   "RANEHOLDIN": {
-   "p": 0.47,
-   "rp": 0.782,
+   "p": 0.412,
+   "rp": 0.685,
    "n_pos": 3,
    "n_neg": 3,
    "n_attn": 0,
@@ -4757,7 +4289,7 @@
    "summary": "3 positive developments over 8d (2x M&A/JV, capex/investment); 3 negative filings; since 2026-10-22"
   },
   "GODREJIND": {
-   "p": 0.062,
+   "p": 0.054,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -4776,7 +4308,7 @@
   },
   "GILLETTE": {
    "p": 0.0,
-   "rp": 0.062,
+   "rp": 0.054,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -4793,7 +4325,7 @@
    "summary": "1 negative filing"
   },
   "BLUESTONE": {
-   "p": 0.062,
+   "p": 0.054,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -4822,7 +4354,7 @@
   },
   "LUMAXTECH": {
    "p": 0.0,
-   "rp": 0.062,
+   "rp": 0.054,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -4839,8 +4371,8 @@
    "summary": "1 negative filing"
   },
   "PAYTM": {
-   "p": 0.233,
-   "rp": 0.285,
+   "p": 0.204,
+   "rp": 0.25,
    "n_pos": 2,
    "n_neg": 1,
    "n_attn": 0,
@@ -4867,7 +4399,7 @@
    "summary": "2 positive developments over 31d (2x M&A/JV); 1 negative filing; since 2026-09-25"
   },
   "SEDEMAC": {
-   "p": 0.17,
+   "p": 0.149,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -4891,7 +4423,7 @@
   },
   "TATACOMM": {
    "p": 0.0,
-   "rp": 0.062,
+   "rp": 0.054,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -4908,7 +4440,7 @@
    "summary": "1 negative filing"
   },
   "KANSAINER": {
-   "p": 0.062,
+   "p": 0.054,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -4926,8 +4458,8 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-25"
   },
   "SAMMAANCAP": {
-   "p": 0.062,
-   "rp": 0.175,
+   "p": 0.054,
+   "rp": 0.153,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -4949,7 +4481,7 @@
    "summary": "1 positive development (M&A/JV); 1 negative filing; on 2026-09-25"
   },
   "BHARATCOAL": {
-   "p": 0.051,
+   "p": 0.045,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -4967,7 +4499,7 @@
    "summary": "1 positive development (partnership); on 2026-09-25"
   },
   "LENSKART": {
-   "p": 0.062,
+   "p": 0.054,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -4985,7 +4517,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-25"
   },
   "LUPIN": {
-   "p": 0.159,
+   "p": 0.144,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -5007,8 +4539,46 @@
    ],
    "summary": "2 positive developments over 3d (buyback/bonus, approval); since 2026-09-28"
   },
+  "ARIS": {
+   "p": 0.639,
+   "rp": 0.0,
+   "n_pos": 5,
+   "n_neg": 0,
+   "n_attn": 0,
+   "first": "2026-09-28T11:26:21",
+   "last": "2026-10-27T18:36:04",
+   "primed": false,
+   "events": [
+    [
+     "order win",
+     "pos",
+     "2026-10-27T18:36:04"
+    ],
+    [
+     "M&A/JV",
+     "pos",
+     "2026-10-23T20:13:09"
+    ],
+    [
+     "M&A/JV",
+     "pos",
+     "2026-10-08T22:43:10"
+    ],
+    [
+     "order win",
+     "pos",
+     "2026-09-29T15:59:33"
+    ],
+    [
+     "M&A/JV",
+     "pos",
+     "2026-09-28T11:26:21"
+    ]
+   ],
+   "summary": "5 positive developments over 29d (3x M&A/JV, 2x order win); since 2026-09-28"
+  },
   "MBAPL": {
-   "p": 0.113,
+   "p": 0.099,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -5026,8 +4596,8 @@
    "summary": "1 positive development (expansion); on 2026-09-28"
   },
   "ARVSMART": {
-   "p": 0.295,
-   "rp": 0.31,
+   "p": 0.258,
+   "rp": 0.272,
    "n_pos": 2,
    "n_neg": 1,
    "n_attn": 0,
@@ -5054,7 +4624,7 @@
    "summary": "2 positive developments over 38d (M&A/JV, capex/investment); 1 negative filing; since 2026-09-28"
   },
   "PARAS": {
-   "p": 0.113,
+   "p": 0.099,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -5072,7 +4642,7 @@
    "summary": "1 positive development (order win); on 2026-09-28"
   },
   "HATSUN": {
-   "p": 0.057,
+   "p": 0.05,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -5090,8 +4660,8 @@
    "summary": "1 positive development (partnership); on 2026-09-28"
   },
   "RATEGAIN": {
-   "p": 0.076,
-   "rp": 0.068,
+   "p": 0.067,
+   "rp": 0.06,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -5113,7 +4683,7 @@
    "summary": "1 positive development (partnership); 1 negative filing; on 2026-10-07"
   },
   "VIKRAMSOLR": {
-   "p": 0.606,
+   "p": 0.531,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -5158,9 +4728,32 @@
    ],
    "summary": ""
   },
+  "63MOONS": {
+   "p": 0.167,
+   "rp": 0.0,
+   "n_pos": 2,
+   "n_neg": 0,
+   "n_attn": 0,
+   "first": "2026-09-28T16:18:33",
+   "last": "2026-10-16T18:18:42",
+   "primed": false,
+   "events": [
+    [
+     "M&A/JV",
+     "pos",
+     "2026-10-16T18:18:42"
+    ],
+    [
+     "M&A/JV",
+     "pos",
+     "2026-09-28T16:18:33"
+    ]
+   ],
+   "summary": "2 positive developments over 18d (2x M&A/JV); since 2026-09-28"
+  },
   "NCC": {
-   "p": 0.271,
-   "rp": 0.581,
+   "p": 0.237,
+   "rp": 0.509,
    "n_pos": 2,
    "n_neg": 1,
    "n_attn": 0,
@@ -5186,8 +4779,31 @@
    ],
    "summary": "2 positive developments over 10d (2x order win); 1 negative filing; since 2026-09-28"
   },
+  "PVRINOX": {
+   "p": 0.099,
+   "rp": 0.0,
+   "n_pos": 2,
+   "n_neg": 0,
+   "n_attn": 0,
+   "first": "2026-09-28T16:57:09",
+   "last": "2026-09-28T17:04:21",
+   "primed": false,
+   "events": [
+    [
+     "capex/investment",
+     "pos",
+     "2026-09-28T17:04:21"
+    ],
+    [
+     "buyback/bonus",
+     "pos",
+     "2026-09-28T16:57:09"
+    ]
+   ],
+   "summary": "2 positive developments (capex/investment, buyback/bonus); on 2026-09-28"
+  },
   "SUDARSCHEM": {
-   "p": 0.068,
+   "p": 0.06,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -5205,7 +4821,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-28"
   },
   "LLOYDSME": {
-   "p": 0.385,
+   "p": 0.338,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -5254,7 +4870,7 @@
   },
   "COLPAL": {
    "p": 0.0,
-   "rp": 0.218,
+   "rp": 0.191,
    "n_pos": 0,
    "n_neg": 2,
    "n_attn": 0,
@@ -5277,7 +4893,7 @@
   },
   "PIRAMALFIN": {
    "p": 0.0,
-   "rp": 0.144,
+   "rp": 0.126,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 1,
@@ -5299,7 +4915,7 @@
    "summary": "1 negative filing"
   },
   "POWERMECH": {
-   "p": 0.75,
+   "p": 0.657,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -5345,7 +4961,7 @@
    "summary": ""
   },
   "MOBIKWIK": {
-   "p": 0.068,
+   "p": 0.06,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -5363,7 +4979,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-28"
   },
   "PENIND": {
-   "p": 0.102,
+   "p": 0.089,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -5381,7 +4997,7 @@
    "summary": "1 positive development (approval); on 2026-09-28"
   },
   "ANURAS": {
-   "p": 0.068,
+   "p": 0.06,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -5400,7 +5016,7 @@
   },
   "TRIDENT": {
    "p": 0.0,
-   "rp": 0.068,
+   "rp": 0.06,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -5416,9 +5032,37 @@
    ],
    "summary": "1 negative filing"
   },
+  "MANKIND": {
+   "p": 0.254,
+   "rp": 0.06,
+   "n_pos": 2,
+   "n_neg": 1,
+   "n_attn": 0,
+   "first": "2026-09-28T22:24:51",
+   "last": "2026-10-26T15:15:15",
+   "primed": false,
+   "events": [
+    [
+     "M&A/JV",
+     "pos",
+     "2026-10-26T15:15:15"
+    ],
+    [
+     "M&A/JV",
+     "pos",
+     "2026-10-15T19:28:15"
+    ],
+    [
+     "management exit",
+     "neg",
+     "2026-09-28T22:24:51"
+    ]
+   ],
+   "summary": "2 positive developments over 10d (2x M&A/JV); 1 negative filing; since 2026-10-15"
+  },
   "UNITDSPR": {
    "p": 0.0,
-   "rp": 0.253,
+   "rp": 0.222,
    "n_pos": 0,
    "n_neg": 2,
    "n_attn": 0,
@@ -5440,7 +5084,7 @@
    "summary": "2 negative filings"
   },
   "MEDANTA": {
-   "p": 0.07,
+   "p": 0.062,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -5459,7 +5103,7 @@
   },
   "HDBFS": {
    "p": 0.0,
-   "rp": 0.07,
+   "rp": 0.062,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 1,
@@ -5481,8 +5125,8 @@
    "summary": "1 negative filing"
   },
   "KPIGREEN": {
-   "p": 0.358,
-   "rp": 0.075,
+   "p": 0.316,
+   "rp": 0.066,
    "n_pos": 3,
    "n_neg": 1,
    "n_attn": 0,
@@ -5514,7 +5158,7 @@
    "summary": "3 positive developments over 27d (2x M&A/JV, order win); 1 negative filing; since 2026-09-29"
   },
   "NAVINFLUOR": {
-   "p": 0.617,
+   "p": 0.541,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -5537,7 +5181,7 @@
    "summary": "2 positive developments over 44d (2x expansion); since 2026-09-29"
   },
   "RAMCOCEM": {
-   "p": 0.679,
+   "p": 0.595,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -5560,7 +5204,7 @@
    "summary": "2 positive developments over 62d (M&A/JV, expansion); since 2026-09-29"
   },
   "NLCINDIA": {
-   "p": 0.195,
+   "p": 0.171,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -5593,7 +5237,7 @@
    "summary": "2 positive developments over 23d (partnership, M&A/JV); since 2026-09-29"
   },
   "COSMOFIRST": {
-   "p": 0.07,
+   "p": 0.062,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -5629,7 +5273,7 @@
    "summary": ""
   },
   "EKC": {
-   "p": 0.117,
+   "p": 0.103,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -5647,7 +5291,7 @@
    "summary": "1 positive development (expansion); on 2026-09-29"
   },
   "JMFINANCIL": {
-   "p": 0.182,
+   "p": 0.159,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -5670,7 +5314,7 @@
    "summary": "2 positive developments over 13d (2x M&A/JV); since 2026-09-29"
   },
   "HEGAM": {
-   "p": 2.005,
+   "p": 1.787,
    "rp": 0.0,
    "n_pos": 8,
    "n_neg": 0,
@@ -5723,7 +5367,7 @@
    "summary": "8 positive developments over 62d (3x M&A/JV, 2x partnership, approval); since 2026-09-29"
   },
   "JSWCEMENT": {
-   "p": 0.218,
+   "p": 0.191,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -5746,7 +5390,7 @@
    "summary": "2 positive developments over 6d (expansion, M&A/JV); since 2026-09-29"
   },
   "KSB": {
-   "p": 0.117,
+   "p": 0.103,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -5764,8 +5408,8 @@
    "summary": "1 positive development (order win); on 2026-09-29"
   },
   "BLS": {
-   "p": 0.07,
-   "rp": 0.073,
+   "p": 0.062,
+   "rp": 0.064,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -5787,8 +5431,8 @@
    "summary": "1 positive development (M&A/JV); 1 negative filing; on 2026-09-29"
   },
   "BLSE": {
-   "p": 0.07,
-   "rp": 0.073,
+   "p": 0.062,
+   "rp": 0.064,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -5809,9 +5453,37 @@
    ],
    "summary": "1 positive development (M&A/JV); 1 negative filing; on 2026-09-29"
   },
+  "ASIANENE": {
+   "p": 0.339,
+   "rp": 0.0,
+   "n_pos": 3,
+   "n_neg": 0,
+   "n_attn": 0,
+   "first": "2026-09-30T10:58:00",
+   "last": "2026-10-30T16:48:16",
+   "primed": false,
+   "events": [
+    [
+     "M&A/JV",
+     "pos",
+     "2026-10-30T16:48:16"
+    ],
+    [
+     "M&A/JV",
+     "pos",
+     "2026-10-15T18:48:58"
+    ],
+    [
+     "M&A/JV",
+     "pos",
+     "2026-09-30T10:58:00"
+    ]
+   ],
+   "summary": "3 positive developments over 30d (3x M&A/JV); since 2026-09-30"
+  },
   "SUNDROP": {
    "p": 0.0,
-   "rp": 0.121,
+   "rp": 0.106,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -5846,8 +5518,8 @@
    "summary": ""
   },
   "TRANSRAILL": {
-   "p": 0.825,
-   "rp": 0.223,
+   "p": 0.734,
+   "rp": 0.195,
    "n_pos": 5,
    "n_neg": 1,
    "n_attn": 0,
@@ -5889,7 +5561,7 @@
    "summary": "5 positive developments over 20d (4x order win, M&A/JV); 1 negative filing; since 2026-09-30"
   },
   "LTFOODS": {
-   "p": 0.073,
+   "p": 0.064,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -5907,7 +5579,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-30"
   },
   "AMBER": {
-   "p": 0.431,
+   "p": 0.378,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -5935,8 +5607,8 @@
    "summary": "3 positive developments over 34d (3x M&A/JV); since 2026-09-30"
   },
   "SHK": {
-   "p": 0.562,
-   "rp": 0.073,
+   "p": 0.492,
+   "rp": 0.064,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -5958,7 +5630,7 @@
    "summary": "1 positive development (M&A/JV); 1 negative filing; on 2026-12-01"
   },
   "TCIEXP": {
-   "p": 0.073,
+   "p": 0.064,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -5976,7 +5648,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-30"
   },
   "TIIL": {
-   "p": 0.073,
+   "p": 0.064,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -5994,8 +5666,8 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-30"
   },
   "RELAXO": {
-   "p": 0.465,
-   "rp": 0.073,
+   "p": 0.408,
+   "rp": 0.064,
    "n_pos": 2,
    "n_neg": 1,
    "n_attn": 0,
@@ -6023,7 +5695,7 @@
   },
   "IXIGO": {
    "p": 0.0,
-   "rp": 0.121,
+   "rp": 0.106,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -6040,7 +5712,7 @@
    "summary": "1 negative filing"
   },
   "TEXRAIL": {
-   "p": 0.784,
+   "p": 0.687,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -6068,7 +5740,7 @@
    "summary": "3 positive developments over 36d (2x order win, M&A/JV); since 2026-09-30"
   },
   "TIPSMUSIC": {
-   "p": 0.06,
+   "p": 0.053,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -6086,7 +5758,7 @@
    "summary": "1 positive development (buyback/bonus); on 2026-09-30"
   },
   "SJS": {
-   "p": 0.073,
+   "p": 0.064,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -6110,7 +5782,7 @@
   },
   "VSSL": {
    "p": 0.0,
-   "rp": 0.073,
+   "rp": 0.064,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -6127,7 +5799,7 @@
    "summary": "1 negative filing"
   },
   "SENCO": {
-   "p": 0.133,
+   "p": 0.117,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -6150,7 +5822,7 @@
    "summary": "2 positive developments (M&A/JV, partnership); on 2026-09-30"
   },
   "ACC": {
-   "p": 0.416,
+   "p": 0.364,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -6173,8 +5845,8 @@
    "summary": "2 positive developments over 26d (2x expansion); since 2026-09-30"
   },
   "IIFL": {
-   "p": 0.119,
-   "rp": 0.073,
+   "p": 0.104,
+   "rp": 0.064,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 1,
@@ -6201,7 +5873,7 @@
    "summary": "1 positive development (M&A/JV); 1 negative filing; on 2026-10-15"
   },
   "RML": {
-   "p": 0.073,
+   "p": 0.064,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -6219,7 +5891,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-09-30"
   },
   "STLTECH": {
-   "p": 0.125,
+   "p": 0.11,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -6242,7 +5914,7 @@
    "summary": "1 positive development (order win); on 2026-10-01"
   },
   "TDPOWERSYS": {
-   "p": 0.125,
+   "p": 0.11,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -6265,7 +5937,7 @@
    "summary": "1 positive development (order win); on 2026-10-01"
   },
   "ZOTA": {
-   "p": 0.075,
+   "p": 0.066,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -6283,8 +5955,8 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-01"
   },
   "PFOCUS": {
-   "p": 0.313,
-   "rp": 0.186,
+   "p": 0.274,
+   "rp": 0.168,
    "n_pos": 2,
    "n_neg": 1,
    "n_attn": 1,
@@ -6316,7 +5988,7 @@
    "summary": "2 positive developments over 35d (2x M&A/JV); 1 negative filing; since 2026-10-01"
   },
   "SFL": {
-   "p": 0.075,
+   "p": 0.066,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -6334,7 +6006,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-01"
   },
   "CARBORUNIV": {
-   "p": 0.075,
+   "p": 0.066,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -6352,8 +6024,8 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-01"
   },
   "GLAND": {
-   "p": 0.642,
-   "rp": 0.075,
+   "p": 0.563,
+   "rp": 0.066,
    "n_pos": 3,
    "n_neg": 1,
    "n_attn": 0,
@@ -6385,7 +6057,7 @@
    "summary": "3 positive developments over 32d (2x approval, M&A/JV); 1 negative filing; since 2026-10-01"
   },
   "SHREEPUSHK": {
-   "p": 0.075,
+   "p": 0.066,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -6409,7 +6081,7 @@
   },
   "PCJEWELLER": {
    "p": 0.0,
-   "rp": 0.075,
+   "rp": 0.066,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -6427,7 +6099,7 @@
   },
   "TECHNOE": {
    "p": 0.0,
-   "rp": 0.075,
+   "rp": 0.066,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -6444,7 +6116,7 @@
    "summary": "1 negative filing"
   },
   "TVSSCS": {
-   "p": 0.163,
+   "p": 0.143,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -6466,8 +6138,31 @@
    ],
    "summary": "2 positive developments over 5d (2x M&A/JV); since 2026-10-01"
   },
+  "UNIMECH": {
+   "p": 0.231,
+   "rp": 0.0,
+   "n_pos": 2,
+   "n_neg": 0,
+   "n_attn": 0,
+   "first": "2026-10-01T17:55:55",
+   "last": "2026-10-29T18:55:05",
+   "primed": false,
+   "events": [
+    [
+     "M&A/JV",
+     "pos",
+     "2026-10-29T18:55:05"
+    ],
+    [
+     "M&A/JV",
+     "pos",
+     "2026-10-01T17:55:55"
+    ]
+   ],
+   "summary": "2 positive developments over 28d (2x M&A/JV); since 2026-10-01"
+  },
   "PNGJL": {
-   "p": 0.075,
+   "p": 0.066,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -6485,7 +6180,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-01"
   },
   "VIYASH": {
-   "p": 0.075,
+   "p": 0.066,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -6504,7 +6199,7 @@
   },
   "LOTUSDEV": {
    "p": 0.0,
-   "rp": 0.075,
+   "rp": 0.066,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -6522,7 +6217,7 @@
   },
   "KPEL": {
    "p": 0.0,
-   "rp": 0.075,
+   "rp": 0.066,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -6539,7 +6234,7 @@
    "summary": "1 negative filing"
   },
   "RVNL": {
-   "p": 0.539,
+   "p": 0.473,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -6568,7 +6263,7 @@
   },
   "EMMVEE": {
    "p": 0.0,
-   "rp": 0.125,
+   "rp": 0.11,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -6586,7 +6281,7 @@
   },
   "TRITURBINE": {
    "p": 0.0,
-   "rp": 0.075,
+   "rp": 0.066,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -6603,7 +6298,7 @@
    "summary": "1 negative filing"
   },
   "POLYPLEX": {
-   "p": 0.075,
+   "p": 0.066,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -6622,7 +6317,7 @@
   },
   "KIRLOSIND": {
    "p": 0.0,
-   "rp": 0.075,
+   "rp": 0.066,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -6639,7 +6334,7 @@
    "summary": "1 negative filing"
   },
   "JUBLINGREA": {
-   "p": 0.075,
+   "p": 0.066,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -6657,7 +6352,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-01"
   },
   "SUNTECK": {
-   "p": 0.313,
+   "p": 0.274,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -6681,7 +6376,7 @@
   },
   "AYMSYNTEX": {
    "p": 0.0,
-   "rp": 0.125,
+   "rp": 0.11,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -6698,7 +6393,7 @@
    "summary": "1 negative filing"
   },
   "PRIVISCL": {
-   "p": 0.088,
+   "p": 0.078,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -6734,7 +6429,7 @@
    "summary": ""
   },
   "RECLTD": {
-   "p": 0.845,
+   "p": 0.741,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -6763,7 +6458,7 @@
   },
   "VEEDOL": {
    "p": 0.0,
-   "rp": 0.477,
+   "rp": 0.418,
    "n_pos": 0,
    "n_neg": 3,
    "n_attn": 0,
@@ -6791,7 +6486,7 @@
   },
   "APOLLOTYRE": {
    "p": 0.0,
-   "rp": 0.088,
+   "rp": 0.078,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -6808,7 +6503,7 @@
    "summary": "1 negative filing"
   },
   "LAURUSLABS": {
-   "p": 0.393,
+   "p": 0.344,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -6835,9 +6530,27 @@
    ],
    "summary": "3 positive developments over 22d (3x M&A/JV); since 2026-10-06"
   },
+  "INDIAGLYCO": {
+   "p": 0.078,
+   "rp": 0.0,
+   "n_pos": 1,
+   "n_neg": 0,
+   "n_attn": 0,
+   "first": "2026-10-06T18:06:39",
+   "last": "2026-10-06T18:06:39",
+   "primed": false,
+   "events": [
+    [
+     "M&A/JV",
+     "pos",
+     "2026-10-06T18:06:39"
+    ]
+   ],
+   "summary": "1 positive development (M&A/JV); on 2026-10-06"
+  },
   "BALMLAWRIE": {
    "p": 0.0,
-   "rp": 0.147,
+   "rp": 0.129,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -6854,7 +6567,7 @@
    "summary": "1 negative filing"
   },
   "CAPACITE": {
-   "p": 0.762,
+   "p": 0.668,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -6883,7 +6596,7 @@
   },
   "IGPL": {
    "p": 0.0,
-   "rp": 0.088,
+   "rp": 0.078,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -6900,7 +6613,7 @@
    "summary": "1 negative filing"
   },
   "TEGA": {
-   "p": 0.133,
+   "p": 0.116,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -6918,7 +6631,7 @@
    "summary": "1 positive development (approval); on 2026-10-06"
   },
   "KIMS": {
-   "p": 0.899,
+   "p": 0.805,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -6946,7 +6659,7 @@
    "summary": "3 positive developments over 57d (3x M&A/JV); since 2026-10-06"
   },
   "EMBASSY": {
-   "p": 0.709,
+   "p": 0.621,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -6969,7 +6682,7 @@
    "summary": "2 positive developments over 58d (2x M&A/JV); since 2026-10-06"
   },
   "GABRIEL": {
-   "p": 0.224,
+   "p": 0.197,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -6992,8 +6705,8 @@
    "summary": "2 positive developments over 12d (2x M&A/JV); since 2026-10-06"
   },
   "MEESHO": {
-   "p": 0.277,
-   "rp": 0.119,
+   "p": 0.243,
+   "rp": 0.104,
    "n_pos": 2,
    "n_neg": 1,
    "n_attn": 0,
@@ -7020,7 +6733,7 @@
    "summary": "2 positive developments over 22d (2x M&A/JV); 1 negative filing; since 2026-10-06"
   },
   "ANANTRAJ": {
-   "p": 0.074,
+   "p": 0.067,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -7038,8 +6751,8 @@
    "summary": "1 positive development (partnership); on 2026-10-07"
   },
   "WELENT": {
-   "p": 0.39,
-   "rp": 0.246,
+   "p": 0.342,
+   "rp": 0.216,
    "n_pos": 2,
    "n_neg": 1,
    "n_attn": 0,
@@ -7084,7 +6797,7 @@
    "summary": ""
   },
   "TINNARUBR": {
-   "p": 0.287,
+   "p": 0.251,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -7108,7 +6821,7 @@
   },
   "SHREECEM": {
    "p": 0.0,
-   "rp": 1.079,
+   "rp": 0.946,
    "n_pos": 0,
    "n_neg": 3,
    "n_attn": 0,
@@ -7135,7 +6848,7 @@
    "summary": "3 negative filings"
   },
   "VOLTAMP": {
-   "p": 0.152,
+   "p": 0.134,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -7153,7 +6866,7 @@
    "summary": "1 positive development (expansion); on 2026-10-07"
   },
   "TORNTPOWER": {
-   "p": 0.152,
+   "p": 0.134,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -7189,7 +6902,7 @@
    "summary": ""
   },
   "EMSLIMITED": {
-   "p": 0.157,
+   "p": 0.138,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -7207,7 +6920,7 @@
    "summary": "1 positive development (order win); on 2026-10-08"
   },
   "VRLLOG": {
-   "p": 0.471,
+   "p": 0.413,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -7235,7 +6948,7 @@
    "summary": "3 positive developments over 34d (3x buyback/bonus); since 2026-10-08"
   },
   "IKIO": {
-   "p": 0.142,
+   "p": 0.124,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -7253,8 +6966,8 @@
    "summary": "1 positive development (approval); on 2026-10-08"
   },
   "RAYMONDREL": {
-   "p": 0.094,
-   "rp": 0.183,
+   "p": 0.083,
+   "rp": 0.16,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 3,
@@ -7291,7 +7004,7 @@
    "summary": "1 positive development (M&A/JV); 1 negative filing; on 2026-10-08"
   },
   "LAXMIDENTL": {
-   "p": 0.24,
+   "p": 0.21,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -7314,7 +7027,7 @@
    "summary": "2 positive developments over 13d (2x M&A/JV); since 2026-10-08"
   },
   "MANINFRA": {
-   "p": 0.438,
+   "p": 0.395,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -7342,7 +7055,7 @@
    "summary": "2 positive developments over 25d (order win, buyback/bonus); since 2026-10-08"
   },
   "GRAVITA": {
-   "p": 0.266,
+   "p": 0.233,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -7365,7 +7078,7 @@
    "summary": "2 positive developments over 17d (2x M&A/JV); since 2026-10-08"
   },
   "JASH": {
-   "p": 0.56,
+   "p": 0.49,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -7389,7 +7102,7 @@
   },
   "TI": {
    "p": 0.0,
-   "rp": 0.098,
+   "rp": 0.086,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -7406,7 +7119,7 @@
    "summary": "1 negative filing"
   },
   "EXPLEOSOL": {
-   "p": 0.098,
+   "p": 0.086,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -7424,7 +7137,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-09"
   },
   "IRCON": {
-   "p": 0.163,
+   "p": 0.143,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -7443,7 +7156,7 @@
   },
   "BATAINDIA": {
    "p": 0.0,
-   "rp": 0.098,
+   "rp": 0.086,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -7460,7 +7173,7 @@
    "summary": "1 negative filing"
   },
   "BEPL": {
-   "p": 0.163,
+   "p": 0.143,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -7478,7 +7191,7 @@
    "summary": "1 positive development (expansion); on 2026-10-09"
   },
   "HUBTOWN": {
-   "p": 0.098,
+   "p": 0.086,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -7496,7 +7209,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-09"
   },
   "BAJEL": {
-   "p": 0.448,
+   "p": 0.393,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -7520,7 +7233,7 @@
   },
   "PCBL": {
    "p": 0.0,
-   "rp": 0.098,
+   "rp": 0.086,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -7537,7 +7250,7 @@
    "summary": "1 negative filing"
   },
   "CLEANMAX": {
-   "p": 0.578,
+   "p": 0.507,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -7570,7 +7283,7 @@
    "summary": "3 positive developments over 33d (2x M&A/JV, capex/investment); since 2026-10-09"
   },
   "JUBLCPL": {
-   "p": 0.098,
+   "p": 0.086,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -7589,7 +7302,7 @@
   },
   "PERSISTENT": {
    "p": 0.0,
-   "rp": 0.098,
+   "rp": 0.086,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 1,
@@ -7611,8 +7324,8 @@
    "summary": "1 negative filing"
   },
   "EPL": {
-   "p": 0.136,
-   "rp": 0.098,
+   "p": 0.119,
+   "rp": 0.086,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -7634,7 +7347,7 @@
    "summary": "1 positive development (M&A/JV); 1 negative filing; on 2026-10-19"
   },
   "NTPCGREEN": {
-   "p": 0.478,
+   "p": 0.419,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -7658,7 +7371,7 @@
   },
   "FEDFINA": {
    "p": 0.0,
-   "rp": 0.098,
+   "rp": 0.086,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -7675,15 +7388,20 @@
    "summary": "1 negative filing"
   },
   "FORTIS": {
-   "p": 0.294,
+   "p": 0.878,
    "rp": 0.0,
-   "n_pos": 2,
+   "n_pos": 3,
    "n_neg": 0,
    "n_attn": 1,
    "first": "2026-10-13T11:53:17",
-   "last": "2026-12-02T16:56:38",
+   "last": "2026-12-08T01:02:58",
    "primed": false,
    "events": [
+    [
+     "M&A/JV",
+     "pos",
+     "2026-12-08T01:02:58"
+    ],
     [
      "fund raise",
      "attn",
@@ -7700,11 +7418,44 @@
      "2026-10-13T11:53:17"
     ]
    ],
-   "summary": "2 positive developments over 15d (2x M&A/JV); since 2026-10-13"
+   "summary": "3 positive developments over 55d (3x M&A/JV); since 2026-10-13"
+  },
+  "NAUKRI": {
+   "p": 0.394,
+   "rp": 0.16,
+   "n_pos": 3,
+   "n_neg": 1,
+   "n_attn": 0,
+   "first": "2026-10-13T13:26:48",
+   "last": "2026-10-28T18:04:58",
+   "primed": false,
+   "events": [
+    [
+     "management exit",
+     "neg",
+     "2026-10-28T18:04:58"
+    ],
+    [
+     "M&A/JV",
+     "pos",
+     "2026-10-28T17:39:01"
+    ],
+    [
+     "M&A/JV",
+     "pos",
+     "2026-10-23T15:07:58"
+    ],
+    [
+     "M&A/JV",
+     "pos",
+     "2026-10-13T13:26:48"
+    ]
+   ],
+   "summary": "3 positive developments over 15d (3x M&A/JV); 1 negative filing; since 2026-10-13"
   },
   "EIMCOELECO": {
    "p": 0.0,
-   "rp": 0.111,
+   "rp": 0.098,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -7757,7 +7508,7 @@
    "summary": ""
   },
   "SIGNPOST": {
-   "p": 0.186,
+   "p": 0.163,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -7775,8 +7526,8 @@
    "summary": "1 positive development (order win); on 2026-10-13"
   },
   "NAZARA": {
-   "p": 0.111,
-   "rp": 0.111,
+   "p": 0.098,
+   "rp": 0.098,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -7799,7 +7550,7 @@
   },
   "JKTYRE": {
    "p": 0.0,
-   "rp": 0.186,
+   "rp": 0.163,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -7817,7 +7568,7 @@
   },
   "HINDOILEXP": {
    "p": 0.0,
-   "rp": 0.111,
+   "rp": 0.098,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -7834,7 +7585,7 @@
    "summary": "1 negative filing"
   },
   "GMRAIRPORT": {
-   "p": 0.111,
+   "p": 0.101,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -7852,7 +7603,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-14"
   },
   "JSWENERGY": {
-   "p": 0.389,
+   "p": 0.341,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -7880,7 +7631,7 @@
    "summary": "2 positive developments over 14d (approval, M&A/JV); since 2026-10-14"
   },
   "OIL": {
-   "p": 0.677,
+   "p": 0.593,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -7903,8 +7654,8 @@
    "summary": "2 positive developments over 47d (2x M&A/JV); since 2026-10-14"
   },
   "PTCIL": {
-   "p": 0.192,
-   "rp": 0.3,
+   "p": 0.168,
+   "rp": 0.263,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -7927,7 +7678,7 @@
   },
   "TTML": {
    "p": 0.0,
-   "rp": 0.115,
+   "rp": 0.101,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -7945,7 +7696,7 @@
   },
   "OFSS": {
    "p": 0.0,
-   "rp": 0.115,
+   "rp": 0.101,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -7962,7 +7713,7 @@
    "summary": "1 negative filing"
   },
   "AEROFLEX": {
-   "p": 0.279,
+   "p": 0.244,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -7985,7 +7736,7 @@
    "summary": "2 positive developments over 14d (M&A/JV, capex/investment); since 2026-10-14"
   },
   "ICIL": {
-   "p": 0.115,
+   "p": 0.101,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8003,7 +7754,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-14"
   },
   "BAJAJHCARE": {
-   "p": 0.115,
+   "p": 0.101,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8021,8 +7772,8 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-14"
   },
   "EIEL": {
-   "p": 0.43,
-   "rp": 0.238,
+   "p": 0.377,
+   "rp": 0.209,
    "n_pos": 2,
    "n_neg": 1,
    "n_attn": 0,
@@ -8050,7 +7801,7 @@
   },
   "BAJAJCON": {
    "p": 0.0,
-   "rp": 0.115,
+   "rp": 0.101,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -8086,7 +7837,7 @@
   },
   "INDIANB": {
    "p": 0.0,
-   "rp": 0.326,
+   "rp": 0.285,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 1,
@@ -8108,8 +7859,8 @@
    "summary": "1 negative filing"
   },
   "INDGN": {
-   "p": 0.171,
-   "rp": 0.308,
+   "p": 0.15,
+   "rp": 0.27,
    "n_pos": 1,
    "n_neg": 2,
    "n_attn": 0,
@@ -8136,7 +7887,7 @@
    "summary": "1 positive development (M&A/JV); 2 negative filings; on 2026-10-26"
   },
   "SURYODAY": {
-   "p": 0.179,
+   "p": 0.156,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8155,7 +7906,7 @@
   },
   "GREENPANEL": {
    "p": 0.0,
-   "rp": 0.119,
+   "rp": 0.104,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -8172,8 +7923,8 @@
    "summary": "1 negative filing"
   },
   "IIFLCAPS": {
-   "p": 0.238,
-   "rp": 0.119,
+   "p": 0.209,
+   "rp": 0.104,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -8196,7 +7947,7 @@
   },
   "DHANUKA": {
    "p": 0.0,
-   "rp": 0.119,
+   "rp": 0.104,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -8213,7 +7964,7 @@
    "summary": "1 negative filing"
   },
   "IRCTC": {
-   "p": 0.099,
+   "p": 0.087,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8232,7 +7983,7 @@
   },
   "MHRIL": {
    "p": 0.0,
-   "rp": 0.119,
+   "rp": 0.104,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -8249,7 +8000,7 @@
    "summary": "1 negative filing"
   },
   "SGFIN": {
-   "p": 0.685,
+   "p": 0.6,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -8273,7 +8024,7 @@
   },
   "CROMPTON": {
    "p": 0.0,
-   "rp": 0.123,
+   "rp": 0.108,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -8290,8 +8041,8 @@
    "summary": "1 negative filing"
   },
   "HINDWAREAP": {
-   "p": 0.369,
-   "rp": 0.23,
+   "p": 0.323,
+   "rp": 0.202,
    "n_pos": 2,
    "n_neg": 1,
    "n_attn": 0,
@@ -8318,7 +8069,7 @@
    "summary": "2 positive developments over 21d (2x M&A/JV); 1 negative filing; since 2026-10-16"
   },
   "BHARATFORG": {
-   "p": 0.556,
+   "p": 0.488,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -8346,7 +8097,7 @@
    "summary": "3 positive developments over 19d (3x M&A/JV); since 2026-10-16"
   },
   "HERITGFOOD": {
-   "p": 0.273,
+   "p": 0.244,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -8369,7 +8120,7 @@
    "summary": "2 positive developments over 6d (2x M&A/JV); since 2026-10-16"
   },
   "SHADOWFAX": {
-   "p": 0.123,
+   "p": 0.108,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8387,7 +8138,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-16"
   },
   "OBEROIRLTY": {
-   "p": 0.123,
+   "p": 0.108,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8405,7 +8156,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-16"
   },
   "ABDL": {
-   "p": 0.219,
+   "p": 0.198,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8423,7 +8174,7 @@
    "summary": "1 positive development (expansion); on 2026-10-19"
   },
   "GENUSPOWER": {
-   "p": 0.442,
+   "p": 0.387,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -8451,7 +8202,7 @@
    "summary": "3 positive developments over 14d (2x buyback/bonus, capex/investment); since 2026-10-19"
   },
   "SOBHA": {
-   "p": 0.136,
+   "p": 0.119,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8474,7 +8225,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-19"
   },
   "PIIND": {
-   "p": 0.136,
+   "p": 0.119,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8492,7 +8243,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-19"
   },
   "GOCLCORP": {
-   "p": 0.136,
+   "p": 0.119,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8510,8 +8261,8 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-19"
   },
   "SIGMAADV": {
-   "p": 0.519,
-   "rp": 0.246,
+   "p": 0.462,
+   "rp": 0.216,
    "n_pos": 2,
    "n_neg": 1,
    "n_attn": 1,
@@ -8543,7 +8294,7 @@
    "summary": "2 positive developments over 5d (2x order win); 1 negative filing; since 2026-10-21"
   },
   "KAJARIACER": {
-   "p": 0.334,
+   "p": 0.293,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -8566,7 +8317,7 @@
    "summary": "2 positive developments over 8d (2x M&A/JV); since 2026-10-21"
   },
   "KIRIINDUS": {
-   "p": 0.674,
+   "p": 0.59,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -8594,7 +8345,7 @@
    "summary": "3 positive developments over 13d (2x M&A/JV, approval); since 2026-10-21"
   },
   "PINELABS": {
-   "p": 0.145,
+   "p": 0.127,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8612,8 +8363,8 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-21"
   },
   "POWERICA": {
-   "p": 0.242,
-   "rp": 0.517,
+   "p": 0.212,
+   "rp": 0.453,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -8635,7 +8386,7 @@
    "summary": "1 positive development (order win); 1 negative filing; on 2026-10-21"
   },
   "FDC": {
-   "p": 1.302,
+   "p": 1.141,
    "rp": 0.0,
    "n_pos": 4,
    "n_neg": 0,
@@ -8668,7 +8419,7 @@
    "summary": "4 positive developments over 43d (3x buyback/bonus, capex/investment); since 2026-10-21"
   },
   "SHYAMMETL": {
-   "p": 0.15,
+   "p": 0.131,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8704,7 +8455,7 @@
    "summary": ""
   },
   "REDINGTON": {
-   "p": 0.383,
+   "p": 0.336,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -8728,7 +8479,7 @@
   },
   "MAHLIFE": {
    "p": 0.0,
-   "rp": 0.15,
+   "rp": 0.131,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -8745,7 +8496,7 @@
    "summary": "1 negative filing"
   },
   "APCOTEXIND": {
-   "p": 0.15,
+   "p": 0.131,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8763,7 +8514,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-22"
   },
   "AVALON": {
-   "p": 0.31,
+   "p": 0.272,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8786,7 +8537,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-11-13"
   },
   "ATUL": {
-   "p": 0.129,
+   "p": 0.113,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8804,7 +8555,7 @@
    "summary": "1 positive development (buyback/bonus); on 2026-10-23"
   },
   "CYIENT": {
-   "p": 1.123,
+   "p": 1.012,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -8827,7 +8578,7 @@
    "summary": "2 positive developments over 40d (order win, M&A/JV); since 2026-10-23"
   },
   "GRAPHITE": {
-   "p": 0.155,
+   "p": 0.136,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8845,7 +8596,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-23"
   },
   "QPOWER": {
-   "p": 0.246,
+   "p": 0.216,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8869,7 +8620,7 @@
   },
   "BAJAJHFL": {
    "p": 0.0,
-   "rp": 0.155,
+   "rp": 0.136,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -8886,7 +8637,7 @@
    "summary": "1 negative filing"
   },
   "WENDT": {
-   "p": 0.155,
+   "p": 0.136,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8904,7 +8655,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-23"
   },
   "MBEL": {
-   "p": 0.285,
+   "p": 0.25,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8922,8 +8673,8 @@
    "summary": "1 positive development (expansion); on 2026-10-26"
   },
   "ASHOKLEY": {
-   "p": 0.238,
-   "rp": 0.171,
+   "p": 0.209,
+   "rp": 0.15,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -8945,7 +8696,7 @@
    "summary": "1 positive development (M&A/JV); 1 negative filing; on 2026-11-05"
   },
   "SUDEEPPHRM": {
-   "p": 0.285,
+   "p": 0.25,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8963,7 +8714,7 @@
    "summary": "1 positive development (expansion); on 2026-10-26"
   },
   "APLAPOLLO": {
-   "p": 0.171,
+   "p": 0.15,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8981,7 +8732,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-26"
   },
   "ITCHOTELS": {
-   "p": 0.171,
+   "p": 0.15,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -8999,7 +8750,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-26"
   },
   "SRM": {
-   "p": 0.285,
+   "p": 0.25,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9046,7 +8797,7 @@
   },
   "DIFFNKG": {
    "p": 0.0,
-   "rp": 0.543,
+   "rp": 0.476,
    "n_pos": 0,
    "n_neg": 2,
    "n_attn": 0,
@@ -9068,7 +8819,7 @@
    "summary": "2 negative filings"
   },
   "SHOPERSTOP": {
-   "p": 0.171,
+   "p": 0.15,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9087,7 +8838,7 @@
   },
   "AAVAS": {
    "p": 0.0,
-   "rp": 0.171,
+   "rp": 0.15,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -9104,7 +8855,7 @@
    "summary": "1 negative filing"
   },
   "WEWORK": {
-   "p": 0.285,
+   "p": 0.25,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9121,8 +8872,26 @@
    ],
    "summary": "1 positive development (expansion); on 2026-10-26"
   },
+  "WABAG": {
+   "p": 0.258,
+   "rp": 0.0,
+   "n_pos": 1,
+   "n_neg": 0,
+   "n_attn": 0,
+   "first": "2026-10-27T08:26:07",
+   "last": "2026-10-27T08:26:07",
+   "primed": false,
+   "events": [
+    [
+     "order win",
+     "pos",
+     "2026-10-27T08:26:07"
+    ]
+   ],
+   "summary": "1 positive development (order win); on 2026-10-27"
+  },
   "COFORGE": {
-   "p": 0.143,
+   "p": 0.129,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9140,7 +8909,7 @@
    "summary": "1 positive development (partnership); on 2026-10-27"
   },
   "SGMART": {
-   "p": 0.177,
+   "p": 0.155,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9158,7 +8927,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-27"
   },
   "MIDHANI": {
-   "p": 0.147,
+   "p": 0.129,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9176,7 +8945,7 @@
    "summary": "1 positive development (partnership); on 2026-10-27"
   },
   "SUBROS": {
-   "p": 0.295,
+   "p": 0.258,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9194,7 +8963,7 @@
    "summary": "1 positive development (order win); on 2026-10-27"
   },
   "EXIDEIND": {
-   "p": 0.561,
+   "p": 0.492,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -9218,7 +8987,7 @@
   },
   "HAVELLS": {
    "p": 0.0,
-   "rp": 0.177,
+   "rp": 0.155,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -9236,7 +9005,7 @@
   },
   "ICICIAMC": {
    "p": 0.0,
-   "rp": 0.177,
+   "rp": 0.155,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -9253,7 +9022,7 @@
    "summary": "1 negative filing"
   },
   "MEDIASSIST": {
-   "p": 0.147,
+   "p": 0.129,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9272,7 +9041,7 @@
   },
   "SYNGENE": {
    "p": 0.0,
-   "rp": 0.177,
+   "rp": 0.155,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -9290,7 +9059,7 @@
   },
   "KSL": {
    "p": 0.0,
-   "rp": 0.183,
+   "rp": 0.16,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -9307,7 +9076,7 @@
    "summary": "1 negative filing"
   },
   "KPITTECH": {
-   "p": 0.183,
+   "p": 0.16,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9343,7 +9112,7 @@
    "summary": ""
   },
   "HONASA": {
-   "p": 0.183,
+   "p": 0.16,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9361,7 +9130,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-28"
   },
   "AIIL": {
-   "p": 0.183,
+   "p": 0.16,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9380,7 +9149,7 @@
   },
   "NILKAMAL": {
    "p": 0.0,
-   "rp": 0.183,
+   "rp": 0.16,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -9397,7 +9166,7 @@
    "summary": "1 negative filing"
   },
   "ECLERX": {
-   "p": 0.473,
+   "p": 0.423,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -9420,8 +9189,8 @@
    "summary": "2 positive developments over 14d (2x M&A/JV); since 2026-10-28"
   },
   "HEROMOTOCO": {
-   "p": 0.335,
-   "rp": 0.315,
+   "p": 0.294,
+   "rp": 0.285,
    "n_pos": 2,
    "n_neg": 1,
    "n_attn": 0,
@@ -9449,7 +9218,7 @@
   },
   "AARTIPHARM": {
    "p": 0.0,
-   "rp": 0.183,
+   "rp": 0.16,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -9466,7 +9235,7 @@
    "summary": "1 negative filing"
   },
   "DODLA": {
-   "p": 0.183,
+   "p": 0.16,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9484,7 +9253,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-28"
   },
   "HEXT": {
-   "p": 0.183,
+   "p": 0.16,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9502,7 +9271,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-28"
   },
   "JWL": {
-   "p": 0.305,
+   "p": 0.276,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9520,7 +9289,7 @@
    "summary": "1 positive development (order win); on 2026-10-29"
   },
   "SENORES": {
-   "p": 0.315,
+   "p": 0.276,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9538,7 +9307,7 @@
    "summary": "1 positive development (expansion); on 2026-10-29"
   },
   "APARINDS": {
-   "p": 0.189,
+   "p": 0.166,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9556,7 +9325,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-29"
   },
   "ICICIGI": {
-   "p": 0.499,
+   "p": 0.437,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -9579,7 +9348,7 @@
    "summary": "2 positive developments over 15d (2x M&A/JV); since 2026-10-29"
   },
   "ASHIANA": {
-   "p": 0.189,
+   "p": 0.166,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9597,7 +9366,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-29"
   },
   "NIITMTS": {
-   "p": 0.189,
+   "p": 0.166,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9615,7 +9384,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-29"
   },
   "ASTRAMICRO": {
-   "p": 0.189,
+   "p": 0.166,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9634,7 +9403,7 @@
   },
   "PRAJIND": {
    "p": 0.0,
-   "rp": 0.189,
+   "rp": 0.166,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -9652,7 +9421,7 @@
   },
   "INDOSTAR": {
    "p": 0.0,
-   "rp": 0.189,
+   "rp": 0.166,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -9670,7 +9439,7 @@
   },
   "VOGL": {
    "p": 0.0,
-   "rp": 0.189,
+   "rp": 0.166,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -9687,7 +9456,7 @@
    "summary": "1 negative filing"
   },
   "RAMRAT": {
-   "p": 0.189,
+   "p": 0.166,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9723,7 +9492,7 @@
    "summary": ""
   },
   "AFCONS": {
-   "p": 0.315,
+   "p": 0.276,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9741,7 +9510,7 @@
    "summary": "1 positive development (order win); on 2026-10-29"
   },
   "GREENPLY": {
-   "p": 0.189,
+   "p": 0.166,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9759,8 +9528,8 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-29"
   },
   "EPACK": {
-   "p": 0.427,
-   "rp": 0.189,
+   "p": 0.374,
+   "rp": 0.166,
    "n_pos": 2,
    "n_neg": 1,
    "n_attn": 0,
@@ -9787,7 +9556,7 @@
    "summary": "2 positive developments over 6d (2x M&A/JV); 1 negative filing; since 2026-10-29"
   },
   "KMEW": {
-   "p": 1.164,
+   "p": 1.02,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -9816,7 +9585,7 @@
   },
   "DIVGIITTS": {
    "p": 0.0,
-   "rp": 0.195,
+   "rp": 0.171,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -9833,7 +9602,7 @@
    "summary": "1 negative filing"
   },
   "ONESOURCE": {
-   "p": 0.293,
+   "p": 0.257,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9851,7 +9620,7 @@
    "summary": "1 positive development (approval); on 2026-10-30"
   },
   "SJVN": {
-   "p": 0.195,
+   "p": 0.171,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9869,7 +9638,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-30"
   },
   "DELHIVERY": {
-   "p": 0.195,
+   "p": 0.171,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9887,7 +9656,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-10-30"
   },
   "MEDPLUS": {
-   "p": 0.618,
+   "p": 0.541,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -9916,7 +9685,7 @@
   },
   "GREENLAM": {
    "p": 0.0,
-   "rp": 0.326,
+   "rp": 0.285,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -9933,7 +9702,7 @@
    "summary": "1 negative filing"
   },
   "VENUSPIPES": {
-   "p": 0.326,
+   "p": 0.285,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9951,7 +9720,7 @@
    "summary": "1 positive development (order win); on 2026-10-30"
   },
   "ADVENZYMES": {
-   "p": 0.163,
+   "p": 0.143,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -9969,7 +9738,7 @@
    "summary": "1 positive development (buyback/bonus); on 2026-10-30"
   },
   "FIRSTCRY": {
-   "p": 0.505,
+   "p": 0.443,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -9992,7 +9761,7 @@
    "summary": "2 positive developments over 14d (2x M&A/JV); since 2026-10-30"
   },
   "VIMTALABS": {
-   "p": 0.195,
+   "p": 0.171,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10011,7 +9780,7 @@
   },
   "KIRLOSENG": {
    "p": 0.0,
-   "rp": 0.195,
+   "rp": 0.171,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -10028,7 +9797,7 @@
    "summary": "1 negative filing"
   },
   "JYOTHYLAB": {
-   "p": 0.696,
+   "p": 0.616,
    "rp": 0.0,
    "n_pos": 3,
    "n_neg": 0,
@@ -10057,7 +9826,7 @@
   },
   "CAMS": {
    "p": 0.0,
-   "rp": 0.371,
+   "rp": 0.326,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -10074,7 +9843,7 @@
    "summary": "1 negative filing"
   },
   "ARKADE": {
-   "p": 0.523,
+   "p": 0.458,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -10098,7 +9867,7 @@
   },
   "ROUTE": {
    "p": 0.0,
-   "rp": 0.371,
+   "rp": 0.326,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -10115,7 +9884,7 @@
    "summary": "1 negative filing"
   },
   "LLOYDSENGG": {
-   "p": 0.223,
+   "p": 0.195,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10133,8 +9902,8 @@
    "summary": "1 positive development (M&A/JV); on 2026-11-03"
   },
   "IRMENERGY": {
-   "p": 0.562,
-   "rp": 0.223,
+   "p": 0.492,
+   "rp": 0.195,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -10175,7 +9944,7 @@
   },
   "ASTRAL": {
    "p": 0.0,
-   "rp": 0.371,
+   "rp": 0.326,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -10193,7 +9962,7 @@
   },
   "TIMKEN": {
    "p": 0.0,
-   "rp": 0.371,
+   "rp": 0.326,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -10210,7 +9979,7 @@
    "summary": "1 negative filing"
   },
   "DALBHARAT": {
-   "p": 0.223,
+   "p": 0.195,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10228,7 +9997,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-11-03"
   },
   "PRESTIGE": {
-   "p": 0.223,
+   "p": 0.195,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10282,7 +10051,7 @@
    "summary": ""
   },
   "PARAGMILK": {
-   "p": 0.223,
+   "p": 0.195,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10300,7 +10069,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-11-03"
   },
   "SPMLINFRA": {
-   "p": 0.371,
+   "p": 0.336,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10319,7 +10088,7 @@
   },
   "SAREGAMA": {
    "p": 0.0,
-   "rp": 0.384,
+   "rp": 0.336,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -10336,7 +10105,7 @@
    "summary": "1 negative filing"
   },
   "JKPAPER": {
-   "p": 0.23,
+   "p": 0.202,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10354,7 +10123,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-11-04"
   },
   "NDRAUTO": {
-   "p": 0.23,
+   "p": 0.202,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10373,7 +10142,7 @@
   },
   "ALLTIME": {
    "p": 0.0,
-   "rp": 0.23,
+   "rp": 0.202,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -10390,7 +10159,7 @@
    "summary": "1 negative filing"
   },
   "SUNDARMFIN": {
-   "p": 0.23,
+   "p": 0.202,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10409,7 +10178,7 @@
   },
   "CASTROLIND": {
    "p": 0.0,
-   "rp": 0.23,
+   "rp": 0.202,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -10426,7 +10195,7 @@
    "summary": "1 negative filing"
   },
   "IMFA": {
-   "p": 0.23,
+   "p": 0.202,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10463,7 +10232,7 @@
   },
   "CARYSIL": {
    "p": 0.0,
-   "rp": 0.23,
+   "rp": 0.202,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -10481,7 +10250,7 @@
   },
   "BIOCON": {
    "p": 0.0,
-   "rp": 0.23,
+   "rp": 0.202,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -10498,7 +10267,7 @@
    "summary": "1 negative filing"
   },
   "SOMANYCERA": {
-   "p": 0.83,
+   "p": 0.728,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -10522,7 +10291,7 @@
   },
   "SMSPHARMA": {
    "p": 0.0,
-   "rp": 0.23,
+   "rp": 0.202,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -10556,8 +10325,26 @@
    ],
    "summary": ""
   },
+  "SBCL": {
+   "p": 0.168,
+   "rp": 0.0,
+   "n_pos": 1,
+   "n_neg": 0,
+   "n_attn": 0,
+   "first": "2026-11-04T18:18:26",
+   "last": "2026-11-04T18:18:26",
+   "primed": false,
+   "events": [
+    [
+     "buyback/bonus",
+     "pos",
+     "2026-11-04T18:18:26"
+    ]
+   ],
+   "summary": "1 positive development (buyback/bonus); on 2026-11-04"
+  },
   "PWL": {
-   "p": 0.811,
+   "p": 0.711,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -10580,7 +10367,7 @@
    "summary": "2 positive developments over 27d (2x M&A/JV); since 2026-11-04"
   },
   "FLUOROCHEM": {
-   "p": 0.54,
+   "p": 0.474,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -10604,7 +10391,7 @@
   },
   "WHIRLPOOL": {
    "p": 0.0,
-   "rp": 0.23,
+   "rp": 0.202,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -10621,8 +10408,8 @@
    "summary": "1 negative filing"
   },
   "MAYURUNIQ": {
-   "p": 0.23,
-   "rp": 0.246,
+   "p": 0.202,
+   "rp": 0.216,
    "n_pos": 1,
    "n_neg": 1,
    "n_attn": 0,
@@ -10644,7 +10431,7 @@
    "summary": "1 positive development (M&A/JV); 1 negative filing; on 2026-11-04"
   },
   "CHOICEIN": {
-   "p": 0.23,
+   "p": 0.202,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10663,7 +10450,7 @@
   },
   "GALAXYSURF": {
    "p": 0.0,
-   "rp": 0.23,
+   "rp": 0.202,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -10680,7 +10467,7 @@
    "summary": "1 negative filing"
   },
   "WEBELSOLAR": {
-   "p": 0.811,
+   "p": 0.711,
    "rp": 0.0,
    "n_pos": 2,
    "n_neg": 0,
@@ -10721,7 +10508,7 @@
    "summary": ""
   },
   "GMRP&UI": {
-   "p": 0.238,
+   "p": 0.209,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10739,7 +10526,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-11-05"
   },
   "JAINREC": {
-   "p": 0.397,
+   "p": 0.348,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10758,7 +10545,7 @@
   },
   "WINDLAS": {
    "p": 0.0,
-   "rp": 0.238,
+   "rp": 0.209,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -10775,7 +10562,7 @@
    "summary": "1 negative filing"
   },
   "INOXINDIA": {
-   "p": 0.238,
+   "p": 0.209,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10793,7 +10580,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-11-05"
   },
   "SAFARI": {
-   "p": 0.397,
+   "p": 0.348,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10811,7 +10598,7 @@
    "summary": "1 positive development (expansion); on 2026-11-05"
   },
   "MANAKCOAT": {
-   "p": 0.484,
+   "p": 0.424,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10834,7 +10621,7 @@
    "summary": "1 positive development (partnership); on 2026-12-02"
   },
   "MUFIN": {
-   "p": 0.246,
+   "p": 0.216,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10852,7 +10639,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-11-06"
   },
   "JINDRILL": {
-   "p": 0.41,
+   "p": 0.359,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10870,7 +10657,7 @@
    "summary": "1 positive development (order win); on 2026-11-06"
   },
   "NUVAMA": {
-   "p": 0.246,
+   "p": 0.216,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10888,7 +10675,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-11-06"
   },
   "WSTCSTPAPR": {
-   "p": 0.41,
+   "p": 0.359,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10924,7 +10711,7 @@
    "summary": ""
   },
   "SHAILY": {
-   "p": 0.246,
+   "p": 0.216,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10943,7 +10730,7 @@
   },
   "BHARTIHEXA": {
    "p": 0.0,
-   "rp": 0.246,
+   "rp": 0.216,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -10960,7 +10747,7 @@
    "summary": "1 negative filing"
   },
   "MARICO": {
-   "p": 0.246,
+   "p": 0.216,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -10979,7 +10766,7 @@
   },
   "ICRA": {
    "p": 0.0,
-   "rp": 0.246,
+   "rp": 0.216,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -11015,7 +10802,7 @@
   },
   "BSOFT": {
    "p": 0.0,
-   "rp": 0.246,
+   "rp": 0.216,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -11032,7 +10819,7 @@
    "summary": "1 negative filing"
   },
   "ASTERDM": {
-   "p": 0.246,
+   "p": 0.216,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11068,7 +10855,7 @@
    "summary": ""
   },
   "BAJAJHIND": {
-   "p": 0.29,
+   "p": 0.254,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11087,7 +10874,7 @@
   },
   "AMAGI": {
    "p": 0.0,
-   "rp": 0.29,
+   "rp": 0.254,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -11105,7 +10892,7 @@
   },
   "HINDCOPPER": {
    "p": 0.0,
-   "rp": 0.484,
+   "rp": 0.424,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -11123,7 +10910,7 @@
   },
   "EDELWEISS": {
    "p": 0.0,
-   "rp": 0.3,
+   "rp": 0.263,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -11139,8 +10926,26 @@
    ],
    "summary": "1 negative filing"
   },
+  "JSFB": {
+   "p": 0.263,
+   "rp": 0.0,
+   "n_pos": 1,
+   "n_neg": 0,
+   "n_attn": 0,
+   "first": "2026-11-12T15:09:21",
+   "last": "2026-11-12T15:09:21",
+   "primed": false,
+   "events": [
+    [
+     "M&A/JV",
+     "pos",
+     "2026-11-12T15:09:21"
+    ]
+   ],
+   "summary": "1 positive development (M&A/JV); on 2026-11-12"
+  },
   "ZEEL": {
-   "p": 0.25,
+   "p": 0.219,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11158,7 +10963,7 @@
    "summary": "1 positive development (buyback/bonus); on 2026-11-12"
   },
   "LANDMARK": {
-   "p": 0.3,
+   "p": 0.263,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11177,7 +10982,7 @@
   },
   "MANORAMA": {
    "p": 0.0,
-   "rp": 0.3,
+   "rp": 0.263,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -11195,7 +11000,7 @@
   },
   "RPOWER": {
    "p": 0.0,
-   "rp": 0.3,
+   "rp": 0.263,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -11212,7 +11017,7 @@
    "summary": "1 negative filing"
   },
   "DCXINDIA": {
-   "p": 0.517,
+   "p": 0.453,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11230,7 +11035,7 @@
    "summary": "1 positive development (order win); on 2026-11-13"
   },
   "JSWINFRA": {
-   "p": 0.517,
+   "p": 0.453,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11249,7 +11054,7 @@
   },
   "PGEL": {
    "p": 0.0,
-   "rp": 0.517,
+   "rp": 0.453,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -11267,7 +11072,7 @@
   },
   "MAHLOG": {
    "p": 0.0,
-   "rp": 0.31,
+   "rp": 0.272,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -11321,7 +11126,7 @@
   },
   "RHIM": {
    "p": 0.0,
-   "rp": 0.31,
+   "rp": 0.272,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -11338,7 +11143,7 @@
    "summary": "1 negative filing"
   },
   "MANINDS": {
-   "p": 0.936,
+   "p": 0.848,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11361,7 +11166,7 @@
    "summary": "1 positive development (order win); on 2026-12-02"
   },
   "BELRISE": {
-   "p": 0.31,
+   "p": 0.272,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11379,7 +11184,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-11-13"
   },
   "LINDEINDIA": {
-   "p": 0.31,
+   "p": 0.272,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11398,7 +11203,7 @@
   },
   "CMSINFO": {
    "p": 0.0,
-   "rp": 0.31,
+   "rp": 0.272,
    "n_pos": 0,
    "n_neg": 1,
    "n_attn": 0,
@@ -11415,7 +11220,7 @@
    "summary": "1 negative filing"
   },
   "UPL": {
-   "p": 0.543,
+   "p": 0.492,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11438,7 +11243,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-12-01"
   },
   "INDIGOPNTS": {
-   "p": 0.453,
+   "p": 0.41,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11456,7 +11261,7 @@
    "summary": "1 positive development (buyback/bonus); on 2026-12-01"
   },
   "FOSECOIND": {
-   "p": 0.562,
+   "p": 0.492,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11474,7 +11279,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-12-01"
   },
   "NETWORK18": {
-   "p": 0.562,
+   "p": 0.492,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11492,7 +11297,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-12-01"
   },
   "NITINSPIN": {
-   "p": 0.936,
+   "p": 0.82,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11510,7 +11315,7 @@
    "summary": "1 positive development (expansion); on 2026-12-01"
   },
   "SAILIFE": {
-   "p": 0.936,
+   "p": 0.82,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11528,7 +11333,7 @@
    "summary": "1 positive development (expansion); on 2026-12-01"
   },
   "SHRIPISTON": {
-   "p": 0.581,
+   "p": 0.509,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11546,7 +11351,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-12-02"
   },
   "SUPRIYA": {
-   "p": 0.484,
+   "p": 0.424,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11564,7 +11369,7 @@
    "summary": "1 positive development (buyback/bonus); on 2026-12-02"
   },
   "SANSTAR": {
-   "p": 0.581,
+   "p": 0.509,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11582,7 +11387,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-12-02"
   },
   "NH": {
-   "p": 0.581,
+   "p": 0.509,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11600,7 +11405,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-12-02"
   },
   "CRAFTSMAN": {
-   "p": 0.968,
+   "p": 0.876,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11618,7 +11423,7 @@
    "summary": "1 positive development (expansion); on 2026-12-03"
   },
   "PANAMAPET": {
-   "p": 0.5,
+   "p": 0.438,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11636,7 +11441,7 @@
    "summary": "1 positive development (buyback/bonus); on 2026-12-03"
   },
   "IPCALAB": {
-   "p": 0.6,
+   "p": 0.526,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11654,7 +11459,7 @@
    "summary": "1 positive development (M&A/JV); on 2026-12-03"
   },
   "GOKEX": {
-   "p": 0.6,
+   "p": 0.526,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,
@@ -11690,7 +11495,7 @@
    "summary": ""
   },
   "QUADFUTURE": {
-   "p": 0.62,
+   "p": 0.543,
    "rp": 0.0,
    "n_pos": 1,
    "n_neg": 0,

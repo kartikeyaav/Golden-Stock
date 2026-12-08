@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-06 14:22",
+ "generated": "2026-12-08 00:25",
  "n_checked": 1003,
  "n_flagged": 71,
- "asm_total": 165,
+ "asm_total": 156,
  "syms": {
   "AEGISVOPAK": {
    "flags": [
@@ -97,22 +97,17 @@
    "flags": [
     {
      "code": "ASM",
-     "detail": "LT Stage IV",
+     "detail": "LT Stage III",
      "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
     },
     {
      "code": "BAND 5%",
      "detail": "5% circuit band",
      "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
-    },
-    {
-     "code": "BE",
-     "detail": "BE settlement series",
-     "why": "trade-to-trade or SME settlement: compulsory delivery, no intraday exit."
     }
    ],
    "band": 5.0,
-   "series": "BE",
+   "series": "EQ",
    "worst": "ASM"
   },
   "IGIL": {
@@ -626,11 +621,6 @@
   "THOMASCOOK": {
    "flags": [
     {
-     "code": "ASM",
-     "detail": "ST Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    },
-    {
      "code": "BAND 10%",
      "detail": "10% circuit band",
      "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
@@ -638,7 +628,7 @@
    ],
    "band": 10.0,
    "series": "EQ",
-   "worst": "ASM"
+   "worst": "BAND 10%"
   },
   "UNIMECH": {
    "flags": [
