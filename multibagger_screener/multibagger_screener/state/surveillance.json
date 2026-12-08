@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-08 00:25",
+ "generated": "2026-12-08 22:13",
  "n_checked": 1003,
- "n_flagged": 71,
- "asm_total": 156,
+ "n_flagged": 73,
+ "asm_total": 166,
  "syms": {
   "AEGISVOPAK": {
    "flags": [
@@ -423,6 +423,18 @@
    "series": "EQ",
    "worst": "BAND 10%"
   },
+  "NEOGEN": {
+   "flags": [
+    {
+     "code": "ASM",
+     "detail": "LT Stage I",
+     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
+    }
+   ],
+   "band": 20.0,
+   "series": "EQ",
+   "worst": "ASM"
+  },
   "OMNI": {
    "flags": [
     {
@@ -516,7 +528,7 @@
    "flags": [
     {
      "code": "ASM",
-     "detail": "LT Stage III",
+     "detail": "LT Stage IV",
      "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
     },
     {
@@ -731,20 +743,13 @@
    "series": "EQ",
    "worst": "ASM"
   },
-  "SGFIN": {
+  "EMUDHRA": {
    "flags": [
     {
      "code": "ASM",
      "detail": "ST Stage I",
      "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
-  },
-  "EMUDHRA": {
-   "flags": [
+    },
     {
      "code": "BAND 5%",
      "detail": "5% circuit band",
@@ -753,13 +758,13 @@
    ],
    "band": 5.0,
    "series": "EQ",
-   "worst": "BAND 5%"
+   "worst": "ASM"
   },
   "RAYMOND": {
    "flags": [
     {
      "code": "ASM",
-     "detail": "LT Stage I",
+     "detail": "LT Stage IV",
      "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
     },
     {
@@ -837,6 +842,18 @@
    "series": "EQ",
    "worst": "ASM"
   },
+  "CARRARO": {
+   "flags": [
+    {
+     "code": "ASM",
+     "detail": "ST Stage I",
+     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
+    }
+   ],
+   "band": 20.0,
+   "series": "EQ",
+   "worst": "ASM"
+  },
   "ANTELOPUS": {
    "flags": [
     {
@@ -901,6 +918,18 @@
    "band": 10.0,
    "series": "EQ",
    "worst": "BAND 10%"
+  },
+  "SAKSOFT": {
+   "flags": [
+    {
+     "code": "ASM",
+     "detail": "ST Stage I",
+     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
+    }
+   ],
+   "band": 20.0,
+   "series": "EQ",
+   "worst": "ASM"
   },
   "HINDOILEXP": {
    "flags": [
