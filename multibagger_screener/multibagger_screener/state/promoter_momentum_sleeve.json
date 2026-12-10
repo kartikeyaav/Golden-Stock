@@ -193,13 +193,23 @@
   [
    "2026-12-08",
    950433.64
+  ],
+  [
+   "2026-12-09",
+   950433.64
   ]
  ],
- "last_session": "2026-12-08",
+ "last_session": "2026-12-09",
  "book": {
   "cash": 950433.6387205893,
   "pos": {},
-  "pending_buys": [],
+  "pending_buys": [
+   "HEGAM",
+   "ARIS",
+   "RKFORGE",
+   "GANDHAR",
+   "DBOL"
+  ],
   "pending_sells": [],
   "last_px": {
    "STLTECH": 909.9000244140625,
@@ -216,8 +226,8 @@
    "DBOL": 162.44000244140625
   }
  },
- "insider_asof": "2026-12-07 22:28",
- "risk_on": false,
- "asof": "2026-12-08",
- "generated": "2026-12-08 22:13"
+ "insider_asof": "2026-12-09 18:26",
+ "risk_on": true,
+ "asof": "2026-12-09",
+ "generated": "2026-12-10 01:11"
 }

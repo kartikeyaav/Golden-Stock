@@ -1,19 +1,5 @@
 {
- "generated": "2026-12-08T22:06:02",
- "window_start": "2026-12-07T23:57:38",
- "hits": [
-  {
-   "sym": "FORTIS",
-   "cls": "pos",
-   "event": "M&A/JV",
-   "subject": "FORTIS HEALTHCARE LIMITED has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisition (including agreement to acquire",
-   "date": "2026-12-08T01:02:58",
-   "n": 1,
-   "tag": "WATCH",
-   "rs": 41.1,
-   "held": false,
-   "confluence": false,
-   "urgent": false
-  }
- ]
+ "generated": "2026-12-10T01:03:45",
+ "window_start": "2026-12-08T22:06:02",
+ "hits": []
 }

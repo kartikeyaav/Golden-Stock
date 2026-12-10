@@ -197,13 +197,23 @@
   [
    "2026-12-08",
    1023450.24
+  ],
+  [
+   "2026-12-09",
+   1023450.24
   ]
  ],
- "last_session": "2026-12-08",
+ "last_session": "2026-12-09",
  "book": {
   "cash": 1023450.2374468425,
   "pos": {},
-  "pending_buys": [],
+  "pending_buys": [
+   "KABRAEXTRU",
+   "CUPID",
+   "TBZ",
+   "RATNAVEER",
+   "NRL"
+  ],
   "pending_sells": [],
   "last_px": {
    "SIGMAADV": 945.75,
@@ -218,7 +228,7 @@
    "CUPID": 431.1499938964844
   }
  },
- "risk_on": false,
- "asof": "2026-12-08",
- "generated": "2026-12-08 22:13"
+ "risk_on": true,
+ "asof": "2026-12-09",
+ "generated": "2026-12-10 01:11"
 }

@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-08 22:13",
+ "generated": "2026-12-10 01:11",
  "n_checked": 1003,
- "n_flagged": 73,
- "asm_total": 166,
+ "n_flagged": 72,
+ "asm_total": 167,
  "syms": {
   "AEGISVOPAK": {
    "flags": [
@@ -801,18 +801,6 @@
    "series": "EQ",
    "worst": "BAND 10%"
   },
-  "AGIIL": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "ST Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
-  },
   "GOPAL": {
    "flags": [
     {
@@ -925,9 +913,14 @@
      "code": "ASM",
      "detail": "ST Stage I",
      "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
+    },
+    {
+     "code": "BAND 10%",
+     "detail": "10% circuit band",
+     "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
     }
    ],
-   "band": 20.0,
+   "band": 10.0,
    "series": "EQ",
    "worst": "ASM"
   },

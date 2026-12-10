@@ -1,15 +1,15 @@
 {
  "ok": true,
- "generated": "2026-12-08T22:04:14",
+ "generated": "2026-12-10T01:02:28",
  "window_days": 45,
  "half_life_days": 21.0,
- "headlines_read": 9099,
- "policy_hits": 9,
- "stories": 9,
+ "headlines_read": 9279,
+ "policy_hits": 8,
+ "stories": 8,
  "themes": {
   "datacentre": {
-   "pressure": 0.127,
-   "pos_flow": 0.1009,
+   "pressure": 0.12,
+   "pos_flow": 0.0945,
    "neg_flow": 0.0,
    "n_scored": 1,
    "n_attn": 0,
@@ -29,15 +29,15 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.1009
+     "weight": 0.0945
     }
    ]
   },
   "renewables": {
-   "pressure": 0.084,
-   "pos_flow": 0.0836,
-   "neg_flow": 0.0253,
-   "n_scored": 2,
+   "pressure": 0.103,
+   "pos_flow": 0.0809,
+   "neg_flow": 0.0,
+   "n_scored": 1,
    "n_attn": 0,
    "top": [
     {
@@ -55,31 +55,14 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.0836
-    },
-    {
-     "title": "Govt needs to incentivise domestic solar production as China eyes curbs on tech exports: Solex Chairman",
-     "date": "2026-10-25T13:56:36",
-     "source": "BusinessLine",
-     "link": "https://www.thehindubusinessline.com/economy/govt-needs-to-incentivise-domestic-solar-production-as-china-eyes-curbs-on-tech-exports-solex-chairman/article71622836.ece",
-     "themes": [
-      "renewables"
-     ],
-     "polarity": "neg",
-     "event": "",
-     "amount_cr": null,
-     "tier": 1,
-     "hedged": false,
-     "sources": 1,
-     "retellings": 1,
-     "weight": 0.0253
+     "weight": 0.0809
     }
    ]
   },
   "ev": {
-   "pressure": -0.04,
+   "pressure": -0.039,
    "pos_flow": 0.0,
-   "neg_flow": 0.0443,
+   "neg_flow": 0.0429,
    "n_scored": 1,
    "n_attn": 0,
    "top": [
@@ -98,7 +81,7 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.0443
+     "weight": 0.0429
     }
    ]
   },
@@ -111,8 +94,8 @@
    "top": []
   },
   "railways": {
-   "pressure": 0.081,
-   "pos_flow": 0.0624,
+   "pressure": 0.078,
+   "pos_flow": 0.0604,
    "neg_flow": 0.0,
    "n_scored": 2,
    "n_attn": 1,
@@ -132,7 +115,7 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.0363
+     "weight": 0.0351
     },
     {
      "title": "Indian Railways extends optional travel insurance to counter-ticket buyers, mandates digital payment",
@@ -149,7 +132,7 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.0261
+     "weight": 0.0253
     }
    ]
   },
@@ -178,7 +161,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.1009
+   "weight": 0.0945
   },
   {
    "title": "Sembcorp Green Infra IPO: Temasek-backed renewable energy company gets SEBI nod for  ₹3,750 crore public issue",
@@ -195,7 +178,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0836
+   "weight": 0.0809
   },
   {
    "title": "Mangaluru’s Zupple Labs get DRDO mandate to develop blockchain evaluation standards",
@@ -212,7 +195,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0595
+   "weight": 0.0576
   },
   {
    "title": "Centre bans export of unsorted waste, scrap of lithium-ion batteries",
@@ -229,7 +212,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0443
+   "weight": 0.0429
   },
   {
    "title": "1,000 extra trains between Delhi, Mumbai, Kolkata and Chennai to ease waiting lists, Railway ministry plans four parallel tracks on 7 major corridors",
@@ -246,7 +229,7 @@
    "hedged": true,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0388
+   "weight": 0.0376
   },
   {
    "title": "Railway Board flags safety concerns, grants conditional approval to RCF-made Vande Bharat chair car",
@@ -263,7 +246,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0363
+   "weight": 0.0351
   },
   {
    "title": "Cancer Drug Price Cut: Govt Caps Trade Margins At 30%, Revises Prices Of 543 Drug Brands",
@@ -280,7 +263,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0279
+   "weight": 0.027
   },
   {
    "title": "Indian Railways extends optional travel insurance to counter-ticket buyers, mandates digital payment",
@@ -291,23 +274,6 @@
     "railways"
    ],
    "polarity": "pos",
-   "event": "",
-   "amount_cr": null,
-   "tier": 1,
-   "hedged": false,
-   "sources": 1,
-   "retellings": 1,
-   "weight": 0.0261
-  },
-  {
-   "title": "Govt needs to incentivise domestic solar production as China eyes curbs on tech exports: Solex Chairman",
-   "date": "2026-10-25T13:56:36",
-   "source": "BusinessLine",
-   "link": "https://www.thehindubusinessline.com/economy/govt-needs-to-incentivise-domestic-solar-production-as-china-eyes-curbs-on-tech-exports-solex-chairman/article71622836.ece",
-   "themes": [
-    "renewables"
-   ],
-   "polarity": "neg",
    "event": "",
    "amount_cr": null,
    "tier": 1,
