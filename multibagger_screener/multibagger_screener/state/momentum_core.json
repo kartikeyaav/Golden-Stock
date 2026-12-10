@@ -396,222 +396,222 @@
   ],
   [
    "2026-12-09",
-   1016528.25
+   1017658.83
+  ],
+  [
+   "2026-12-10",
+   1017253.67
   ]
  ],
  "preview": {
-  "asof": "2026-12-09",
+  "asof": "2026-12-10",
   "exposure": 0.5,
-  "breadth": 45.1,
-  "eligible": 624,
+  "breadth": 44.7,
+  "eligible": 627,
   "targets": [
+   {
+    "sym": "STLTECH",
+    "rank": 6,
+    "score": 3.243,
+    "r6": 1.1,
+    "r12": 540.6,
+    "vol": 63.7,
+    "held": true,
+    "close": 615.65
+   },
    {
     "sym": "CUPID",
     "rank": 1,
-    "score": 5.735,
-    "r6": 193.5,
-    "r12": 499.5,
+    "score": 5.642,
+    "r6": 185.2,
+    "r12": 503.3,
     "vol": 58.2,
     "held": true,
-    "close": 469.5
+    "close": 470.1
    },
    {
     "sym": "WELCORP",
     "rank": 14,
-    "score": 2.637,
-    "r6": 69.3,
-    "r12": 194.2,
-    "vol": 46.0,
+    "score": 2.541,
+    "r6": 66.8,
+    "r12": 187.6,
+    "vol": 46.1,
     "held": true,
-    "close": 2374.3
+    "close": 2300.9
    },
    {
     "sym": "SHILPAMED",
     "rank": 16,
-    "score": 2.425,
-    "r6": 62.9,
-    "r12": 166.8,
+    "score": 2.438,
+    "r6": 64.5,
+    "r12": 164.1,
     "vol": 43.7,
     "held": true,
-    "close": 890.6
+    "close": 876.2
    },
    {
     "sym": "SANSERA",
     "rank": 4,
-    "score": 3.331,
-    "r6": 85.0,
-    "r12": 220.7,
+    "score": 3.345,
+    "r6": 82.4,
+    "r12": 225.8,
     "vol": 43.2,
     "held": true,
-    "close": 5391.8
+    "close": 5363.5
    },
    {
     "sym": "LAURUSLABS",
     "rank": 3,
-    "score": 4.009,
-    "r6": 94.8,
-    "r12": 165.9,
+    "score": 4.127,
+    "r6": 97.3,
+    "r12": 169.0,
     "vol": 32.5,
     "held": true,
-    "close": 2715.5
+    "close": 2740.0
    },
    {
     "sym": "CPPLUS",
-    "rank": 17,
-    "score": 2.383,
-    "r6": 34.1,
-    "r12": 205.3,
+    "rank": 21,
+    "score": 2.268,
+    "r6": 31.3,
+    "r12": 199.9,
     "vol": 42.5,
     "held": true,
-    "close": 4528.5
+    "close": 4418.8
    },
    {
     "sym": "DIACABS",
-    "rank": 9,
-    "score": 2.79,
-    "r6": 95.5,
-    "r12": 178.6,
+    "rank": 8,
+    "score": 2.806,
+    "r6": 88.0,
+    "r12": 191.5,
     "vol": 47.8,
     "held": true,
-    "close": 394.8
+    "close": 404.8
    },
    {
     "sym": "SKYGOLD",
-    "rank": 23,
-    "score": 2.224,
-    "r6": 75.0,
-    "r12": 172.3,
+    "rank": 20,
+    "score": 2.287,
+    "r6": 72.7,
+    "r12": 182.5,
     "vol": 51.9,
     "held": true,
-    "close": 890.55
+    "close": 921.85
    },
    {
     "sym": "SONACOMS",
-    "rank": 13,
-    "score": 2.653,
-    "r6": 65.9,
-    "r12": 105.3,
+    "rank": 11,
+    "score": 2.644,
+    "r6": 63.3,
+    "r12": 106.6,
     "vol": 32.0,
     "held": true,
-    "close": 983.8
+    "close": 974.1
    },
    {
     "sym": "ATHERENERG",
-    "rank": 6,
-    "score": 3.094,
-    "r6": 95.0,
-    "r12": 209.3,
+    "rank": 7,
+    "score": 3.212,
+    "r6": 98.1,
+    "r12": 215.6,
     "vol": 47.1,
     "held": true,
-    "close": 2006.0
+    "close": 2035.0
    },
    {
     "sym": "AKUMS",
-    "rank": 25,
-    "score": 2.111,
-    "r6": 44.8,
-    "r12": 113.9,
+    "rank": 24,
+    "score": 2.168,
+    "r6": 46.8,
+    "r12": 113.6,
     "vol": 34.5,
     "held": true,
-    "close": 901.9
+    "close": 909.95
    },
    {
     "sym": "WELSPUNLIV",
-    "rank": 12,
-    "score": 2.671,
-    "r6": 110.7,
-    "r12": 121.4,
-    "vol": 45.4,
+    "rank": 15,
+    "score": 2.451,
+    "r6": 100.8,
+    "r12": 106.6,
+    "vol": 45.0,
     "held": true,
-    "close": 291.9
+    "close": 290.95
    },
    {
     "sym": "SIGMAADV",
     "rank": 2,
-    "score": 4.672,
-    "r6": 121.1,
-    "r12": 460.7,
-    "vol": 56.9,
+    "score": 4.549,
+    "r6": 117.9,
+    "r12": 454.4,
+    "vol": 57.0,
     "held": true,
-    "close": 1060.3
+    "close": 1007.3
    },
    {
     "sym": "SHREEJISPG",
     "rank": 5,
-    "score": 3.308,
-    "r6": 92.1,
-    "r12": 177.8,
+    "score": 3.289,
+    "r6": 92.9,
+    "r12": 172.6,
     "vol": 39.9,
     "held": true,
-    "close": 927.9
+    "close": 918.3
    },
    {
     "sym": "MBAPL",
     "rank": 10,
-    "score": 2.734,
-    "r6": 71.5,
-    "r12": 142.8,
-    "vol": 37.8,
+    "score": 2.68,
+    "r6": 70.3,
+    "r12": 137.7,
+    "vol": 37.7,
     "held": true,
-    "close": 193.2
+    "close": 192.96
    },
    {
     "sym": "ANANDRATHI",
-    "rank": 7,
-    "score": 2.874,
-    "r6": 38.8,
-    "r12": 70.8,
+    "rank": 9,
+    "score": 2.798,
+    "r6": 36.8,
+    "r12": 69.8,
     "vol": 18.7,
     "held": true,
-    "close": 2449.5
+    "close": 2437.0
    },
    {
     "sym": "RUBICON",
-    "rank": 11,
-    "score": 2.699,
-    "r6": 52.7,
-    "r12": 211.3,
+    "rank": 12,
+    "score": 2.636,
+    "r6": 47.8,
+    "r12": 213.8,
     "vol": 43.3,
     "held": true,
-    "close": 1977.8
+    "close": 1987.2
    },
    {
     "sym": "THELEELA",
     "rank": 19,
-    "score": 2.313,
-    "r6": 64.7,
-    "r12": 80.6,
-    "vol": 31.9,
+    "score": 2.293,
+    "r6": 59.1,
+    "r12": 86.7,
+    "vol": 32.1,
     "held": true,
-    "close": 707.85
+    "close": 729.15
    },
    {
     "sym": "SAILIFE",
-    "rank": 15,
-    "score": 2.502,
-    "r6": 64.5,
-    "r12": 127.4,
+    "rank": 13,
+    "score": 2.619,
+    "r6": 68.2,
+    "r12": 129.4,
     "vol": 36.8,
     "held": true,
-    "close": 2004.2
-   },
-   {
-    "sym": "SUDEEPPHRM",
-    "rank": 8,
-    "score": 2.804,
-    "r6": 115.4,
-    "r12": 140.9,
-    "vol": 47.2,
-    "held": false,
-    "close": 1614.2
+    "close": 2031.9
    }
   ],
-  "adds": [
-   "SUDEEPPHRM"
-  ],
-  "drops": [
-   "STLTECH"
-  ]
+  "adds": [],
+  "drops": []
  },
- "updated": "2026-12-10 01:07"
+ "updated": "2026-12-10 10:27"
 }

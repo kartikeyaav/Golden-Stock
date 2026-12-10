@@ -1,5 +1,19 @@
 {
- "generated": "2026-12-10T01:03:45",
- "window_start": "2026-12-08T22:06:02",
- "hits": []
+ "generated": "2026-12-10T10:24:44",
+ "window_start": "2026-12-10T01:03:45",
+ "hits": [
+  {
+   "sym": "ALKEM",
+   "cls": "pos",
+   "event": "M&A/JV",
+   "subject": "Alkem Laboratories Limited has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisition (including agreement to acquir",
+   "date": "2026-12-10T10:21:19",
+   "n": 1,
+   "tag": "ANTICIPATION",
+   "rs": 43.1,
+   "held": false,
+   "confluence": true,
+   "urgent": false
+  }
+ ]
 }
