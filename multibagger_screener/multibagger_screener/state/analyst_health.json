@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08 21:30",
+ "checked_at": "2026-12-11 21:13",
  "status": "failed",
  "note": "AUTH: run `claude` then `/login` (see scripts/ai_analyst.py header)",
  "last_success_at": "2026-11-24 21:34"
