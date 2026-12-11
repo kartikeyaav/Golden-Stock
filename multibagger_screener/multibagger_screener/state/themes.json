@@ -1,37 +1,16 @@
 {
- "generated": "2026-12-10T10:28:43",
+ "generated": "2026-12-11T11:41:56",
  "themes": [
-  {
-   "key": "defence",
-   "name": "Defence & aerospace",
-   "blurb": "Indigenisation of platforms, electronics and munitions \u2014 a multi-year order-book cycle rather than a quarter's demand.",
-   "n": 15,
-   "breadth": 40.0,
-   "rs_med": 83.3,
-   "ret3m": -1.6,
-   "news": 3.25,
-   "news_per_name": 0.216,
-   "thin": false,
-   "confirmed": [
-    "PARAS",
-    "UNIMECH",
-    "DYNAMATECH",
-    "ASTRAMICRO",
-    "AZAD",
-    "APOLLO"
-   ],
-   "heat": 80.3
-  },
   {
    "key": "defelec",
    "name": "Defence electronics & space",
    "blurb": "Radars, avionics, sensors, satellites and drones \u2014 the highest-margin slice of the defence build.",
    "n": 8,
    "breadth": 62.5,
-   "rs_med": 87.8,
-   "ret3m": 4.3,
-   "news": 0.25,
-   "news_per_name": 0.031,
+   "rs_med": 87.7,
+   "ret3m": 3.1,
+   "news": 0.24,
+   "news_per_name": 0.03,
    "thin": false,
    "confirmed": [
     "PARAS",
@@ -48,10 +27,10 @@
    "blurb": "Bed additions and the shift of diagnostics into organised chains.",
    "n": 14,
    "breadth": 35.7,
-   "rs_med": 59.4,
-   "ret3m": -1.0,
-   "news": 2.76,
-   "news_per_name": 0.197,
+   "rs_med": 60.5,
+   "ret3m": -0.3,
+   "news": 2.67,
+   "news_per_name": 0.191,
    "thin": false,
    "confirmed": [
     "YATHARTH",
@@ -63,20 +42,42 @@
    "heat": 79.7
   },
   {
+   "key": "defence",
+   "name": "Defence & aerospace",
+   "blurb": "Indigenisation of platforms, electronics and munitions \u2014 a multi-year order-book cycle rather than a quarter's demand.",
+   "n": 15,
+   "breadth": 46.7,
+   "rs_med": 83.6,
+   "ret3m": -2.7,
+   "news": 3.13,
+   "news_per_name": 0.208,
+   "thin": false,
+   "confirmed": [
+    "PARAS",
+    "UNIMECH",
+    "DYNAMATECH",
+    "ASTRAMICRO",
+    "PTCIL",
+    "AZAD",
+    "APOLLO"
+   ],
+   "heat": 77.3
+  },
+  {
    "key": "textiles",
    "name": "Textiles & apparel PLI",
    "blurb": "Technical textiles, garmenting and the incentive-led export push.",
    "n": 33,
    "breadth": 24.2,
-   "rs_med": 72.9,
-   "ret3m": 7.4,
-   "news": 1.63,
-   "news_per_name": 0.049,
+   "rs_med": 75.0,
+   "ret3m": 5.9,
+   "news": 1.58,
+   "news_per_name": 0.048,
    "thin": false,
    "confirmed": [
     "RAYMOND",
+    "WELSPUNLIV",
     "SPORTKING",
-    "PGIL",
     "NITINSPIN",
     "SANGAMIND",
     "PDSL",
@@ -91,10 +92,10 @@
    "blurb": "Contract development and manufacturing plus API backward integration \u2014 the supply-chain-relocation trade in pharma.",
    "n": 10,
    "breadth": 20.0,
-   "rs_med": 77.3,
-   "ret3m": 8.4,
-   "news": 0.5,
-   "news_per_name": 0.05,
+   "rs_med": 76.2,
+   "ret3m": 9.2,
+   "news": 0.49,
+   "news_per_name": 0.049,
    "thin": false,
    "confirmed": [
     "EMCURE",
@@ -103,40 +104,55 @@
    "heat": 69.3
   },
   {
-   "key": "chemicals",
-   "name": "Specialty chemicals & China+1",
-   "blurb": "Fluorochemicals, agrochem intermediates and fine chemicals moving supply out of China.",
-   "n": 16,
-   "breadth": 25.0,
-   "rs_med": 55.5,
-   "ret3m": -7.1,
-   "news": 1.5,
-   "news_per_name": 0.094,
-   "thin": false,
-   "confirmed": [
-    "GALAXYSURF",
-    "SUDARSCHEM",
-    "TATACHEM",
-    "DEEPAKNTR"
-   ],
-   "heat": 59.3
-  },
-  {
    "key": "railways",
    "name": "Railways & metro",
    "blurb": "Rolling stock, wagons, signalling and station/metro civil work.",
    "n": 11,
-   "breadth": 18.2,
-   "rs_med": 16.7,
-   "ret3m": -7.5,
-   "news": 3.93,
-   "news_per_name": 0.357,
+   "breadth": 27.3,
+   "rs_med": 15.9,
+   "ret3m": -6.5,
+   "news": 3.8,
+   "news_per_name": 0.346,
    "thin": false,
    "confirmed": [
     "BEML",
+    "TEXRAIL",
     "HBLENGINE"
    ],
-   "heat": 51.7
+   "heat": 68.0
+  },
+  {
+   "key": "chemicals",
+   "name": "Specialty chemicals & China+1",
+   "blurb": "Fluorochemicals, agrochem intermediates and fine chemicals moving supply out of China.",
+   "n": 16,
+   "breadth": 12.5,
+   "rs_med": 57.7,
+   "ret3m": -4.0,
+   "news": 1.45,
+   "news_per_name": 0.09,
+   "thin": false,
+   "confirmed": [
+    "GALAXYSURF",
+    "TATACHEM"
+   ],
+   "heat": 48.7
+  },
+  {
+   "key": "ev",
+   "name": "EV & auto electrification",
+   "blurb": "Powertrain change, batteries and the component makers whose content per vehicle rises with it.",
+   "n": 14,
+   "breadth": 7.1,
+   "rs_med": 68.3,
+   "ret3m": -2.2,
+   "news": 1.57,
+   "news_per_name": 0.112,
+   "thin": false,
+   "confirmed": [
+    "LUMAXTECH"
+   ],
+   "heat": 47.7
   },
   {
    "key": "capex",
@@ -144,10 +160,10 @@
    "blurb": "Process plant, heavy engineering, automation and the order books that turn a capex cycle into revenue.",
    "n": 27,
    "breadth": 25.9,
-   "rs_med": 49.5,
-   "ret3m": -7.9,
-   "news": 2.35,
-   "news_per_name": 0.087,
+   "rs_med": 45.0,
+   "ret3m": -8.8,
+   "news": 2.28,
+   "news_per_name": 0.084,
    "thin": false,
    "confirmed": [
     "JYOTICNC",
@@ -158,7 +174,7 @@
     "ELECON",
     "AJAXENGG"
    ],
-   "heat": 48.0
+   "heat": 45.3
   },
   {
    "key": "ems",
@@ -166,48 +182,16 @@
    "blurb": "Contract manufacturing of electronics \u2014 the assembly layer of the PLI and China+1 shift.",
    "n": 10,
    "breadth": 20.0,
-   "rs_med": 46.6,
-   "ret3m": -7.2,
-   "news": 0.92,
-   "news_per_name": 0.092,
+   "rs_med": 48.7,
+   "ret3m": -7.0,
+   "news": 0.89,
+   "news_per_name": 0.089,
    "thin": false,
    "confirmed": [
     "SYRMA",
     "AVALON"
    ],
-   "heat": 47.3
-  },
-  {
-   "key": "shipbuilding",
-   "name": "Shipbuilding & marine",
-   "blurb": "Yard capacity, ship repair and the maritime-cluster policy push.",
-   "n": 9,
-   "breadth": 11.1,
-   "rs_med": 59.8,
-   "ret3m": -7.8,
-   "news": 1.76,
-   "news_per_name": 0.195,
-   "thin": false,
-   "confirmed": [
-    "GESHIP"
-   ],
-   "heat": 42.0
-  },
-  {
-   "key": "ev",
-   "name": "EV & auto electrification",
-   "blurb": "Powertrain change, batteries and the component makers whose content per vehicle rises with it.",
-   "n": 14,
-   "breadth": 7.1,
-   "rs_med": 66.0,
-   "ret3m": -5.0,
-   "news": 1.62,
-   "news_per_name": 0.116,
-   "thin": false,
-   "confirmed": [
-    "LUMAXTECH"
-   ],
-   "heat": 42.0
+   "heat": 44.3
   },
   {
    "key": "finfra",
@@ -215,10 +199,10 @@
    "blurb": "Exchanges, depositories, registrars and brokers \u2014 the toll booths on rising retail participation.",
    "n": 15,
    "breadth": 0.0,
-   "rs_med": 63.0,
-   "ret3m": 3.2,
-   "news": 0.42,
-   "news_per_name": 0.028,
+   "rs_med": 63.6,
+   "ret3m": 2.3,
+   "news": 0.4,
+   "news_per_name": 0.027,
    "thin": false,
    "confirmed": [],
    "heat": 36.0
@@ -229,15 +213,29 @@
    "blurb": "Solar and wind manufacturing, EPC, IPPs and the battery-storage layer attached to them.",
    "n": 15,
    "breadth": 6.7,
-   "rs_med": 12.9,
-   "ret3m": -9.8,
-   "news": 5.32,
-   "news_per_name": 0.355,
+   "rs_med": 13.7,
+   "ret3m": -9.4,
+   "news": 5.13,
+   "news_per_name": 0.342,
    "thin": false,
    "confirmed": [
-    "IREDA"
+    "JSWENERGY"
    ],
-   "heat": 28.3
+   "heat": 31.0
+  },
+  {
+   "key": "shipbuilding",
+   "name": "Shipbuilding & marine",
+   "blurb": "Yard capacity, ship repair and the maritime-cluster policy push.",
+   "n": 9,
+   "breadth": 0.0,
+   "rs_med": 59.0,
+   "ret3m": -8.4,
+   "news": 1.69,
+   "news_per_name": 0.188,
+   "thin": false,
+   "confirmed": [],
+   "heat": 26.0
   },
   {
    "key": "water",
@@ -245,15 +243,15 @@
    "blurb": "Water treatment, pipes and municipal environmental infrastructure.",
    "n": 12,
    "breadth": 8.3,
-   "rs_med": 48.9,
-   "ret3m": -14.2,
-   "news": 2.08,
-   "news_per_name": 0.173,
+   "rs_med": 47.7,
+   "ret3m": -13.8,
+   "news": 2.01,
+   "news_per_name": 0.167,
    "thin": false,
    "confirmed": [
     "JASH"
    ],
-   "heat": 22.3
+   "heat": 25.0
   },
   {
    "key": "grid",
@@ -261,15 +259,15 @@
    "blurb": "Transformers, conductors, cables, switchgear and EPC feeding the transmission build-out and rising grid density.",
    "n": 13,
    "breadth": 7.7,
-   "rs_med": 63.4,
-   "ret3m": -11.9,
-   "news": 2.1,
-   "news_per_name": 0.162,
+   "rs_med": 64.4,
+   "ret3m": -12.1,
+   "news": 2.0,
+   "news_per_name": 0.154,
    "thin": false,
    "confirmed": [
     "TARIL"
    ],
-   "heat": 21.7
+   "heat": 24.3
   },
   {
    "key": "datacentre",
@@ -277,10 +275,10 @@
    "blurb": "Land, power, cooling and fibre for compute \u2014 the physical layer under the AI build-out.",
    "n": 10,
    "breadth": 0.0,
-   "rs_med": 42.7,
-   "ret3m": -10.0,
-   "news": 1.91,
-   "news_per_name": 0.191,
+   "rs_med": 40.2,
+   "ret3m": -9.8,
+   "news": 1.83,
+   "news_per_name": 0.183,
    "thin": false,
    "confirmed": [],
    "heat": 16.0
@@ -291,8 +289,8 @@
    "blurb": "Fabs, assembly-test-packaging, design services and the materials around them \u2014 the newest and least proven of the capex themes.",
    "n": 3,
    "breadth": 0.0,
-   "rs_med": 17.2,
-   "ret3m": -20.7,
+   "rs_med": 16.1,
+   "ret3m": -22.9,
    "news": 0.0,
    "news_per_name": 0.0,
    "thin": true,
@@ -304,13 +302,15 @@
    "name": "Nuclear & new energy",
    "blurb": "Small modular reactors, nuclear-grade fabrication and the hydrogen chain \u2014 earliest-stage and most speculative of the energy themes.",
    "n": 2,
-   "breadth": 0.0,
-   "rs_med": 89.8,
-   "ret3m": 2.8,
-   "news": 1.19,
-   "news_per_name": 0.596,
+   "breadth": 50.0,
+   "rs_med": 91.0,
+   "ret3m": 4.4,
+   "news": 1.15,
+   "news_per_name": 0.576,
    "thin": true,
-   "confirmed": [],
+   "confirmed": [
+    "PTCIL"
+   ],
    "heat": 0.0
   }
  ]

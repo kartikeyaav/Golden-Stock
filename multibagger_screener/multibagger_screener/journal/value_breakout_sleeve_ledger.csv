@@ -99,3 +99,23 @@ date,symbol,action,shares,price,value,reason
 2026-12-03,BANKINDIA,SELL,603,164.65,99283.95,regime exit or stop / 30-week trail; x1.00 since 2026-12-02
 2026-12-03,SBIN,SELL,87,1134.0,98658.0,regime exit or stop / 30-week trail; x1.00 since 2026-12-02
 2026-12-03,INDIANB,SELL,106,924.9,98039.4,regime exit or stop / 30-week trail; x1.00 since 2026-12-02
+2026-12-10,ALEMBICLTD,BUY,943,104.66,98694.38,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-10,BANKBARODA,BUY,334,294.5,98363.0,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-10,BANKINDIA,BUY,542,182.0,98644.0,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-10,DCMSRIND,BUY,1422,69.5,98829.0,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-10,GESHIP,BUY,57,1715.0,97755.0,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-10,IOC,BUY,658,149.7,98502.6,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-10,KIRIINDUS,BUY,201,489.7,98429.7,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-10,PNB,BUY,642,153.8,98739.6,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-10,SBIN,BUY,87,1130.0,98310.0,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-10,TEXRAIL,BUY,828,119.1,98614.8,cheap (FCF yield and book-to-market top 30%) + a 2-year breakout or stage-2 start
+2026-12-11,DCMSRIND,SELL,1422,73.1,103948.2,regime exit or stop / 30-week trail; x1.05 since 2026-12-10
+2026-12-11,PNB,SELL,642,151.18,97057.56,regime exit or stop / 30-week trail; x0.98 since 2026-12-10
+2026-12-11,BANKINDIA,SELL,542,178.0,96476.0,regime exit or stop / 30-week trail; x0.98 since 2026-12-10
+2026-12-11,ALEMBICLTD,SELL,943,104.02,98090.86,regime exit or stop / 30-week trail; x0.99 since 2026-12-10
+2026-12-11,KIRIINDUS,SELL,201,477.6,95997.6,regime exit or stop / 30-week trail; x0.98 since 2026-12-10
+2026-12-11,GESHIP,SELL,57,1599.9,91194.3,regime exit or stop / 30-week trail; x0.93 since 2026-12-10
+2026-12-11,TEXRAIL,SELL,828,118.05,97745.4,regime exit or stop / 30-week trail; x0.99 since 2026-12-10
+2026-12-11,SBIN,SELL,87,1124.0,97788.0,regime exit or stop / 30-week trail; x0.99 since 2026-12-10
+2026-12-11,IOC,SELL,658,145.47,95719.26,regime exit or stop / 30-week trail; x0.97 since 2026-12-10
+2026-12-11,BANKBARODA,SELL,334,292.1,97561.4,regime exit or stop / 30-week trail; x0.99 since 2026-12-10

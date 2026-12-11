@@ -47,3 +47,13 @@ date,symbol,action,shares,price,value,reason
 2026-12-03,KABRAEXTRU,SELL,287,775.0,222425.0,regime exit or stop / 30-week trail; x1.05 since 2026-12-02
 2026-12-03,NRL,SELL,1110,177.01,196481.09,regime exit or stop / 30-week trail; x0.96 since 2026-12-02
 2026-12-04,BHAGYANGR,SELL,2549,72.12,183833.89,regime exit or stop / 30-week trail; x0.85 since 2026-11-20
+2026-12-10,CUPID,BUY,436,469.0,204484.0,RS leader: 6m and 12m return in the top 10%
+2026-12-10,KABRAEXTRU,BUY,243,842.0,204606.0,RS leader: 6m and 12m return in the top 10%
+2026-12-10,NRL,BUY,1004,202.5,203310.0,RS leader: 6m and 12m return in the top 10%
+2026-12-10,RATNAVEER,BUY,430,475.0,204250.0,RS leader: 6m and 12m return in the top 10%
+2026-12-10,TBZ,BUY,381,536.0,204216.0,RS leader: 6m and 12m return in the top 10%
+2026-12-11,KABRAEXTRU,SELL,243,797.0,193671.0,regime exit or stop / 30-week trail; x0.95 since 2026-12-10
+2026-12-11,CUPID,SELL,436,469.0,204484.0,regime exit or stop / 30-week trail; x1.00 since 2026-12-10
+2026-12-11,TBZ,SELL,381,531.1,202349.09,regime exit or stop / 30-week trail; x0.99 since 2026-12-10
+2026-12-11,RATNAVEER,SELL,430,476.35,204830.5,regime exit or stop / 30-week trail; x1.00 since 2026-12-10
+2026-12-11,NRL,SELL,1004,212.15,212998.59,regime exit or stop / 30-week trail; x1.05 since 2026-12-10

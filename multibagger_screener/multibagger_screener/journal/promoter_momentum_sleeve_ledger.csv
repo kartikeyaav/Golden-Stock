@@ -49,3 +49,13 @@ date,symbol,action,shares,price,value,reason
 2026-12-03,GANDHAR,SELL,730,255.0,186150.0,regime exit or stop / 3xATR trail; x1.02 since 2026-12-02
 2026-12-03,DBOL,SELL,1112,163.87,182223.43,regime exit or stop / 3xATR trail; x1.00 since 2026-12-02
 2026-12-03,PREMIERPOL,SELL,2216,83.14,184238.24,regime exit or stop / 3xATR trail; x1.02 since 2026-12-02
+2026-12-10,ARIS,BUY,954,199.0,189846.0,promoter market purchase disclosed in the last 60 sessions + RS leader or trend template
+2026-12-10,DBOL,BUY,1190,158.5,188615.0,promoter market purchase disclosed in the last 60 sessions + RS leader or trend template
+2026-12-10,GANDHAR,BUY,794,239.04,189797.75,promoter market purchase disclosed in the last 60 sessions + RS leader or trend template
+2026-12-10,HEGAM,BUY,514,369.7,190025.81,promoter market purchase disclosed in the last 60 sessions + RS leader or trend template
+2026-12-10,RKFORGE,BUY,232,817.8,189729.6,promoter market purchase disclosed in the last 60 sessions + RS leader or trend template
+2026-12-11,HEGAM,SELL,514,363.65,186916.1,regime exit or stop / 3xATR trail; x0.98 since 2026-12-10
+2026-12-11,ARIS,SELL,954,207.0,197478.0,regime exit or stop / 3xATR trail; x1.04 since 2026-12-10
+2026-12-11,RKFORGE,SELL,232,825.4,191492.81,regime exit or stop / 3xATR trail; x1.01 since 2026-12-10
+2026-12-11,GANDHAR,SELL,794,238.94,189718.36,regime exit or stop / 3xATR trail; x1.00 since 2026-12-10
+2026-12-11,DBOL,SELL,1190,156.2,185878.0,regime exit or stop / 3xATR trail; x0.99 since 2026-12-10
