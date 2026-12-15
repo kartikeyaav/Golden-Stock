@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 07:55",
+ "generated": "2026-12-15 11:06",
  "registered": "2026-07-26",
  "verdict": "ACCRUING",
  "progress_pct": 72.5,
@@ -7,9 +7,9 @@
  "observation": {
   "window_start": "2026-07-25",
   "eligible_weekdays": 102,
-  "sessions_scanned": 94,
-  "sessions_missed": 8,
-  "observed_pct": 92.2,
+  "sessions_scanned": 95,
+  "sessions_missed": 7,
+  "observed_pct": 93.1,
   "degraded_scans": 1,
   "note": "eligible_weekdays is an upper bound; NSE holidays are not modelled"
  },
@@ -19,8 +19,8 @@
   "min_signals": 40,
   "min_age_days": 30,
   "min_expectancy_fraction": 0.5,
-  "expectancy_r": 0.3395,
-  "age_matched_reference_r": 0.679,
+  "expectancy_r": 0.3405,
+  "age_matched_reference_r": 0.681,
   "superseded_flat_min_expectancy_r": 0.5,
   "expectancy_curve": [
    [
@@ -49,59 +49,59 @@
   "pass_capital_pct": 25.0
  },
  "cohort": {
-  "n": 42,
+  "n": 43,
   "n_qualifying": 29,
   "n_unsized": 3,
-  "expectancy_r": 0.209,
-  "median_age_days": 60,
-  "age_matched_reference_r": 0.679,
-  "required_expectancy_r": 0.3395,
-  "median_r": -0.6,
-  "sum_r": 6.05,
+  "expectancy_r": 0.192,
+  "median_age_days": 61,
+  "age_matched_reference_r": 0.681,
+  "required_expectancy_r": 0.3405,
+  "median_r": -0.665,
+  "sum_r": 5.57,
   "win_rate_pct": 48.3,
   "hit_stop_pct": 62.5,
-  "best_trade_share_pct": 18.9,
-  "best_r": 3.99,
+  "best_trade_share_pct": 17.7,
+  "best_r": 3.67,
   "worst_r": -1.06,
-  "signal_basis_return_pct": 7.56,
+  "signal_basis_return_pct": 6.97,
   "first": "2026-07-29",
   "last": "2026-12-08"
  },
  "cohort_running": {
-  "n": 42,
+  "n": 43,
   "n_qualifying": 36,
   "n_unsized": 3,
-  "expectancy_r": 0.192,
-  "median_age_days": 45,
-  "age_matched_reference_r": 0.65,
-  "required_expectancy_r": 0.325,
-  "median_r": 0.003,
-  "sum_r": 6.93,
+  "expectancy_r": 0.193,
+  "median_age_days": 46,
+  "age_matched_reference_r": 0.653,
+  "required_expectancy_r": 0.3265,
+  "median_r": 0.079,
+  "sum_r": 6.96,
   "win_rate_pct": 50.0,
-  "hit_stop_pct": 51.3,
-  "best_trade_share_pct": 17.4,
-  "best_r": 3.99,
+  "hit_stop_pct": 50.0,
+  "best_trade_share_pct": 15.8,
+  "best_r": 3.67,
   "worst_r": -1.06,
-  "signal_basis_return_pct": 8.66,
+  "signal_basis_return_pct": 8.7,
   "first": "2026-07-29",
-  "last": "2026-12-11"
+  "last": "2026-12-15"
  },
  "legacy": {
-  "n": 1287,
+  "n": 1298,
   "n_qualifying": 1039,
   "n_unsized": 190,
-  "expectancy_r": -0.083,
-  "median_age_days": 82,
-  "age_matched_reference_r": 0.704,
-  "required_expectancy_r": 0.352,
-  "median_r": -0.854,
-  "sum_r": -86.7,
-  "win_rate_pct": 31.1,
-  "hit_stop_pct": 56.4,
+  "expectancy_r": -0.082,
+  "median_age_days": 83,
+  "age_matched_reference_r": 0.706,
+  "required_expectancy_r": 0.353,
+  "median_r": -0.885,
+  "sum_r": -85.39,
+  "win_rate_pct": 31.4,
+  "hit_stop_pct": 56.5,
   "best_trade_share_pct": 2.1,
-  "best_r": 10.71,
+  "best_r": 11.12,
   "worst_r": -6.34,
-  "signal_basis_return_pct": -108.37,
+  "signal_basis_return_pct": -106.73,
   "first": "2026-07-07",
   "last": "2026-12-15"
  },
@@ -109,18 +109,18 @@
   "n": 4,
   "n_qualifying": 4,
   "n_unsized": 0,
-  "expectancy_r": -0.588,
-  "median_age_days": 40,
-  "age_matched_reference_r": 0.634,
-  "required_expectancy_r": 0.317,
-  "median_r": -0.808,
-  "sum_r": -2.35,
+  "expectancy_r": -0.55,
+  "median_age_days": 41,
+  "age_matched_reference_r": 0.635,
+  "required_expectancy_r": 0.3175,
+  "median_r": -0.782,
+  "sum_r": -2.2,
   "win_rate_pct": 25.0,
   "hit_stop_pct": 50.0,
   "best_trade_share_pct": 100.0,
-  "best_r": 0.31,
+  "best_r": 0.41,
   "worst_r": -1.04,
-  "signal_basis_return_pct": -2.94,
+  "signal_basis_return_pct": -2.75,
   "first": "2026-08-24",
   "last": "2026-11-30"
  },
@@ -131,11 +131,11 @@
   },
   "expectancy": {
    "ok": false,
-   "detail": "+0.21R vs +0.34R required \u2014 50% of the +0.68R the backtest reads at the same ages (median 60d)"
+   "detail": "+0.19R vs +0.34R required \u2014 50% of the +0.68R the backtest reads at the same ages (median 61d)"
   },
   "beats_benchmark": {
    "ok": true,
-   "detail": "system +7.6% vs Momentum-quality ETF (MidSmall 400) +3.3% over the same window"
+   "detail": "system +7.0% vs Momentum-quality ETF (MidSmall 400) +3.7% over the same window"
   },
   "hit_stop": {
    "ok": false,
@@ -143,69 +143,69 @@
   },
   "concentration": {
    "ok": true,
-   "detail": "best trade is 18.9% of positive R vs 60.0% ceiling"
+   "detail": "best trade is 17.7% of positive R vs 60.0% ceiling"
   }
  },
  "benchmark": {
   "sym": "MIDSMALL",
-  "ret_pct": 3.27,
+  "ret_pct": 3.68,
   "first": 51.07,
-  "last": 52.74,
+  "last": 52.95,
   "from": "2026-07-29",
-  "to": "2026-12-14",
-  "sessions": 97,
+  "to": "2026-12-15",
+  "sessions": 98,
   "label": "Momentum-quality ETF (MidSmall 400)",
   "note": "Mirae Nifty MidSmallcap400 Momentum Quality 100 ETF (NSE: MIDSMALL) \u2014 the investable alternative to running this system."
  },
  "benchmark2": {
   "sym": "NIFTY50",
-  "ret_pct": 6.93,
+  "ret_pct": 6.81,
   "first": 24250.2,
-  "last": 25931.5,
+  "last": 25900.6,
   "from": "2026-07-29",
-  "to": "2026-12-14",
-  "sessions": 95,
+  "to": "2026-12-15",
+  "sessions": 96,
   "label": "NIFTY 50"
  },
  "benchmark_context": {
   "3m": {
    "bench": {
     "sym": "MIDSMALL",
-    "ret_pct": 4.89,
+    "ret_pct": 5.31,
     "first": 50.28,
-    "last": 52.74,
+    "last": 52.95,
     "from": "2026-09-15",
-    "to": "2026-12-14",
-    "sessions": 63
+    "to": "2026-12-15",
+    "sessions": 64
    },
    "bench2": {
     "sym": "NIFTY50",
-    "ret_pct": 12.17,
+    "ret_pct": 12.03,
     "first": 23118.6,
-    "last": 25931.5,
+    "last": 25900.6,
     "from": "2026-09-15",
-    "to": "2026-12-14",
-    "sessions": 62
+    "to": "2026-12-15",
+    "sessions": 63
    }
   },
   "12m": {
    "bench": {
     "sym": "MIDSMALL",
-    "ret_pct": 9.76,
+    "ret_pct": 10.2,
     "first": 48.05,
-    "last": 52.74,
+    "last": 52.95,
     "from": "2025-12-15",
-    "to": "2026-12-14",
-    "sessions": 250
+    "to": "2026-12-15",
+    "sessions": 251
    },
    "bench2": {
     "sym": "NIFTY50",
-    "ret_pct": -0.37,
+    "ret_pct": -0.49,
     "first": 26027.3,
-    "last": 25931.5,
+    "last": 25900.6,
     "from": "2025-12-15",
-    "to": "2026-12-14",
-    "sessions": 246
+    "to": "2026-12-15",
+    "sessions": 247
    }
   }
  },

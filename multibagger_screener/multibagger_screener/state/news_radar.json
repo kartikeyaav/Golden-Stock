@@ -1,5 +1,58 @@
 {
- "generated": "2026-12-15T07:49:49",
- "window_start": "2026-12-11T11:36:08",
- "hits": []
+ "generated": "2026-12-15T11:00:56",
+ "window_start": "2026-12-15T07:49:49",
+ "hits": [
+  {
+   "sym": "CEIGALL",
+   "cls": "pos",
+   "event": "expansion",
+   "subject": "Ceigall India Limited has informed the Exchange regarding a press release dated December 15, 2026, titled \"\"Ceigall India Commissions 23 MW of Solar Capacity in",
+   "date": "2026-12-15T10:53:13",
+   "n": 1,
+   "tag": "CONFIRMED",
+   "rs": 82.0,
+   "held": false,
+   "confluence": true,
+   "urgent": false
+  },
+  {
+   "sym": "HFCL",
+   "cls": "pos",
+   "event": "M&A/JV",
+   "subject": "HFCL Limited has informed the Exchange regarding 'Disclosures under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+   "date": "2026-12-15T10:43:44",
+   "n": 1,
+   "tag": "BROKEN",
+   "rs": 95.3,
+   "held": false,
+   "confluence": false,
+   "urgent": false
+  },
+  {
+   "sym": "KPIL",
+   "cls": "pos",
+   "event": "order win",
+   "subject": "Kalpataru Projects International Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
+   "date": "2026-12-15T08:46:43",
+   "n": 1,
+   "tag": "BROKEN",
+   "rs": 59.8,
+   "held": false,
+   "confluence": false,
+   "urgent": false
+  },
+  {
+   "sym": "IXIGO",
+   "cls": "pos",
+   "event": "M&A/JV",
+   "subject": "Le Travenues Technology Limited has informed the Exchange regarding 'FAQs - ixigo s proposed acquisition of Yatra'. |SUBJECT: Updates",
+   "date": "2026-12-15T08:57:59",
+   "n": 2,
+   "tag": "WATCH",
+   "rs": 31.4,
+   "held": false,
+   "confluence": false,
+   "urgent": false
+  }
+ ]
 }
