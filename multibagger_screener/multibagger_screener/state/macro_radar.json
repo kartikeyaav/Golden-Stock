@@ -1,15 +1,15 @@
 {
  "ok": true,
- "generated": "2026-12-11T11:34:41",
+ "generated": "2026-12-15T07:48:22",
  "window_days": 45,
  "half_life_days": 21.0,
- "headlines_read": 9294,
- "policy_hits": 6,
- "stories": 6,
+ "headlines_read": 8417,
+ "policy_hits": 5,
+ "stories": 5,
  "themes": {
   "datacentre": {
-   "pressure": 0.116,
-   "pos_flow": 0.0914,
+   "pressure": 0.103,
+   "pos_flow": 0.0801,
    "neg_flow": 0.0,
    "n_scored": 1,
    "n_attn": 0,
@@ -29,13 +29,13 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.0914
+     "weight": 0.0801
     }
    ]
   },
   "renewables": {
-   "pressure": 0.1,
-   "pos_flow": 0.0782,
+   "pressure": 0.088,
+   "pos_flow": 0.0686,
    "neg_flow": 0.0,
    "n_scored": 1,
    "n_attn": 0,
@@ -55,14 +55,14 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.0782
+     "weight": 0.0686
     }
    ]
   },
   "ev": {
-   "pressure": -0.037,
+   "pressure": -0.033,
    "pos_flow": 0.0,
-   "neg_flow": 0.0415,
+   "neg_flow": 0.0363,
    "n_scored": 1,
    "n_attn": 0,
    "top": [
@@ -81,7 +81,7 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.0415
+     "weight": 0.0363
     }
    ]
   },
@@ -94,14 +94,6 @@
    "top": []
   },
   "railways": {
-   "pressure": 0.0,
-   "pos_flow": 0.0,
-   "neg_flow": 0.0,
-   "n_scored": 0,
-   "n_attn": 1,
-   "top": []
-  },
-  "cdmo": {
    "pressure": 0.0,
    "pos_flow": 0.0,
    "neg_flow": 0.0,
@@ -126,7 +118,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0914
+   "weight": 0.0801
   },
   {
    "title": "Sembcorp Green Infra IPO: Temasek-backed renewable energy company gets SEBI nod for  ₹3,750 crore public issue",
@@ -143,7 +135,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0782
+   "weight": 0.0686
   },
   {
    "title": "Mangaluru’s Zupple Labs get DRDO mandate to develop blockchain evaluation standards",
@@ -160,7 +152,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0557
+   "weight": 0.0488
   },
   {
    "title": "Centre bans export of unsorted waste, scrap of lithium-ion batteries",
@@ -177,7 +169,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0415
+   "weight": 0.0363
   },
   {
    "title": "1,000 extra trains between Delhi, Mumbai, Kolkata and Chennai to ease waiting lists, Railway ministry plans four parallel tracks on 7 major corridors",
@@ -194,24 +186,7 @@
    "hedged": true,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0363
-  },
-  {
-   "title": "Cancer Drug Price Cut: Govt Caps Trade Margins At 30%, Revises Prices Of 543 Drug Brands",
-   "date": "2026-10-28T20:46:53",
-   "source": "NDTV Profit",
-   "link": "https://www.ndtvprofit.com/business/cancer-drug-price-cut-govt-caps-trade-margins-at-30-revises-prices-of-543-drug-brands-12249794#publisher=newsstand",
-   "themes": [
-    "cdmo"
-   ],
-   "polarity": "attn",
-   "event": "",
-   "amount_cr": null,
-   "tier": 1,
-   "hedged": false,
-   "sources": 1,
-   "retellings": 1,
-   "weight": 0.0261
+   "weight": 0.0318
   }
  ]
 }
