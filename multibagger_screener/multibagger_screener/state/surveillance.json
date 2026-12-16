@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-15 11:06",
+ "generated": "2026-12-16 20:12",
  "n_checked": 1003,
  "n_flagged": 76,
- "asm_total": 156,
+ "asm_total": 159,
  "syms": {
   "AEGISVOPAK": {
    "flags": [
@@ -754,7 +754,7 @@
    "flags": [
     {
      "code": "ASM",
-     "detail": "ST Stage I",
+     "detail": "ST Stage II",
      "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
     },
     {

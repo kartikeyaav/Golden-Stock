@@ -1,49 +1,56 @@
-# Daily scan — 2026-12-15 11:00
+# Daily scan — 2026-12-16 20:03
 
 !! HEALTH: PRICE UPDATE FAILED for 1/1006 symbols (0%) — tonight's tags are computed on STALE prices for those names [BAGMANE]
 !! HEALTH: AI analyst last run FAILED (AUTH: run `claude` then `/login` (see scripts/ai_analyst.py header)) — verdicts missing, review cards manually
-!! HEALTH: AI analyst has not produced a verdict in 20d — it is running but never succeeding
+!! HEALTH: AI analyst has not produced a verdict in 21d — it is running but never succeeding
 !! HEALTH: screener parser degraded: 0/76 pages parsed empty, 136 failures — page layout may have changed
 
 Book: 11/12 slots (+5 pre-cap running off) · heat 20.0% of capital at risk · Healthcare 38% (over the 25% intent)
 
-22 alert(s):
+30 alert(s):
 
-- **RE-ENTRY WINDOW** [NO VCP BASE]: ACE  (EXTENDED -> CONFIRMED)  · conv 64
-- **RE-ENTRY WINDOW** [VALIDATED]: ANANDRATHI  (EXTENDED -> CONFIRMED)  · conv 55
-- **RE-ENTRY WINDOW** [NO VCP BASE]: CRAFTSMAN  (EXTENDED -> CONFIRMED)  · conv 63
-- **RE-ENTRY WINDOW** [NO VCP BASE]: CUPID  (EXTENDED -> CONFIRMED)  · conv 66
-- **RE-ENTRY WINDOW** [NO VCP BASE]: HEGAM  (EXTENDED -> CONFIRMED)  · conv 62
-- **WATCH CLOSELY**: FACT  (BROKEN -> ANTICIPATION)
-- **RE-ENTRY WINDOW** [NO VCP BASE]: INDHOTEL  (EXTENDED -> CONFIRMED)  · conv 54
-- **RE-ENTRY WINDOW** [NO VCP BASE]: MCX  (EXTENDED -> CONFIRMED)  · conv 80
-- **RE-ENTRY WINDOW** [NO VCP BASE]: PETRONET  (EXTENDED -> CONFIRMED)  · conv 65
-- **BUY CANDIDATE** [AWAITING TRIGGER]: BLUESTONE  (BROKEN -> CONFIRMED)  · conv 25 · VETOED
-- **BUY CANDIDATE** [NO VCP BASE]: LOTUSDEV  (WATCH -> CONFIRMED)  · conv 66
-- **BUY CANDIDATE** [NO VCP BASE]: SOUTHBANK  (WATCH -> CONFIRMED)  · conv 69
-- **RE-ENTRY WINDOW** [NO VCP BASE]: SUDEEPPHRM  (EXTENDED -> CONFIRMED)  · conv 56
-- **WATCH CLOSELY**: TVSSCS  (BROKEN -> ANTICIPATION)
-- **WATCH CLOSELY**: SANOFI  (WATCH -> ANTICIPATION)
-- **WATCH CLOSELY**: GREENLAM  (WATCH -> ANTICIPATION)
-- **WATCH CLOSELY**: SIS  (WATCH -> ANTICIPATION)
-- **WATCH CLOSELY**: PRINCEPIPE  (WATCH -> ANTICIPATION)
-- **BUY CANDIDATE** [NO VCP BASE]: PROTEAN  (WATCH -> CONFIRMED)  · conv 45
-- **RE-ENTRY WINDOW** [NO VCP BASE]: RACLGEAR  (EXTENDED -> CONFIRMED)  · conv 65
-- **WATCH CLOSELY**: GPTINFRA  (WATCH -> ANTICIPATION)
-- **BUY CANDIDATE** [NO VCP BASE]: QUADFUTURE  (WATCH -> CONFIRMED)  · conv 57
+- **WATCH CLOSELY**: AARTIIND  (WATCH -> ANTICIPATION)
+- **RE-ENTRY WINDOW** [NO VCP BASE]: AEGISVOPAK  (EXTENDED -> CONFIRMED)  · conv 46
+- **RE-ENTRY WINDOW** [NO VCP BASE]: INOXINDIA  (EXTENDED -> CONFIRMED)  · conv 59
+- **WATCH CLOSELY**: NETWEB  (BROKEN -> ANTICIPATION)
+- **RE-ENTRY WINDOW** [NO VCP BASE]: NEULANDLAB  (EXTENDED -> CONFIRMED)  · conv 57
+- **RE-ENTRY WINDOW** [NO VCP BASE]: SONACOMS  (EXTENDED -> CONFIRMED)  · conv 58
+- **WATCH CLOSELY**: USHAMART  (WATCH -> ANTICIPATION)
+- **RE-ENTRY WINDOW** [NO VCP BASE]: WELSPUNLIV  (EXTENDED -> CONFIRMED)  · conv 68
+- **WATCH CLOSELY**: WHIRLPOOL  (BROKEN -> ANTICIPATION)
+- **RE-ENTRY WINDOW** [NO VCP BASE]: 360ONE  (EXTENDED -> CONFIRMED)  · conv 56
+- **RE-ENTRY WINDOW** [NO VCP BASE]: MAHABANK  (EXTENDED -> CONFIRMED)  · conv 72
+- **WATCH CLOSELY**: BLUESTARCO  (WATCH -> ANTICIPATION)
+- **WATCH CLOSELY**: COROMANDEL  (WATCH -> ANTICIPATION)
+- **RE-ENTRY WINDOW** [NO VCP BASE]: MOTILALOFS  (EXTENDED -> CONFIRMED)  · conv 70
+- **WATCH CLOSELY**: SRF  (WATCH -> ANTICIPATION)
+- **RE-ENTRY WINDOW** [NO VCP BASE]: AARTIPHARM  (EXTENDED -> CONFIRMED)  · conv 56
+- **RE-ENTRY WINDOW** [NO VCP BASE]: AKUMS  (EXTENDED -> CONFIRMED)  · conv 67
+- **RE-ENTRY WINDOW** [NO VCP BASE]: BANCOINDIA  (EXTENDED -> CONFIRMED)  · conv 55
+- **RE-ENTRY WINDOW** [NO VCP BASE]: INDGN  (EXTENDED -> CONFIRMED)  · conv 69
+- **WATCH CLOSELY**: JAIBALAJI  (BROKEN -> ANTICIPATION)
+- **RE-ENTRY WINDOW** [NO VCP BASE]: LUMAXTECH  (EXTENDED -> CONFIRMED)  · conv 62
+- **RE-ENTRY WINDOW** [NO VCP BASE]: LMW  (EXTENDED -> CONFIRMED)  · conv 61
+- **RE-ENTRY WINDOW** [NO VCP BASE]: FINEORG  (EXTENDED -> CONFIRMED)  · conv 57
+- **RE-ENTRY WINDOW** [NO VCP BASE]: MMFL  (EXTENDED -> CONFIRMED)  · conv 55
+- **BUY CANDIDATE** [AWAITING TRIGGER]: PANAMAPET  (WATCH -> CONFIRMED)  · conv 66
+- **WATCH CLOSELY**: VEEDOL  (WATCH -> ANTICIPATION)
+- **WATCH CLOSELY**: 5PAISA  (WATCH -> ANTICIPATION)
+- **WATCH CLOSELY**: CLSEL  (BROKEN -> ANTICIPATION)
+- **RE-ENTRY WINDOW** [AWAITING TRIGGER]: DIFFNKG  (EXTENDED -> CONFIRMED)  · conv 70
+- **RE-ENTRY WINDOW** [NO VCP BASE]: GALAPREC  (EXTENDED -> CONFIRMED)  · conv 67
 
-Minor shifts: ACMESOLAR CONFIRMED->WATCH, AEGISVOPAK CONFIRMED->EXTENDED, AVANTIFEED BROKEN->WATCH, BLS WATCH->BROKEN, BALRAMCHIN CONFIRMED->WATCH, CARBORUNIV BROKEN->WATCH, DEEPAKFERT WATCH->BROKEN, GRAPHITE CONFIRMED->WATCH, HBLENGINE ANTICIPATION->WATCH, JINDALSAW WATCH->BROKEN, KARURVYSYA WATCH->BROKEN, NETWEB WATCH->BROKEN, PGEL BROKEN->WATCH, PINELABS WATCH->BROKEN, POLYMED BROKEN->WATCH, TATATECH BROKEN->WATCH, WHIRLPOOL WATCH->BROKEN, BHARATFORG BROKEN->WATCH, GODREJIND WATCH->BROKEN, ICICIGI ANTICIPATION->BROKEN, LLOYDSME WATCH->BROKEN, RADICO CONFIRMED->WATCH, SRF ANTICIPATION->WATCH, AXISCADES WATCH->BROKEN, AKUMS CONFIRMED->EXTENDED, BALAMINES BROKEN->WATCH, BLUEJET BROKEN->WATCH, ENTERO CONFIRMED->WATCH, GOKULAGRO ANTICIPATION->WATCH, GOLDIAM WATCH->BROKEN, KANSAINER BROKEN->WATCH, IXIGO BROKEN->WATCH, LUMAXTECH CONFIRMED->EXTENDED, POWERMECH BROKEN->WATCH, PURVA WATCH->BROKEN, SJS BROKEN->WATCH, SAREGAMA CONFIRMED->WATCH, TMB BROKEN->WATCH, THOMASCOOK CONFIRMED->EXTENDED, THYROCARE BROKEN->WATCH, MANYAVAR CONFIRMED->WATCH, DODLA WATCH->BROKEN, SOTL WATCH->BROKEN, RAMRAT BROKEN->WATCH, RAYMOND CONFIRMED->WATCH, MANINFRA WATCH->BROKEN, KSL BROKEN->WATCH, APCOTEXIND BROKEN->WATCH, EFCIL BROKEN->WATCH, DIAMONDYD ANTICIPATION->WATCH, XPROINDIA BROKEN->WATCH, TASTYBITE CONFIRMED->WATCH, PANACEABIO BROKEN->WATCH, SUNDROP ANTICIPATION->WATCH, SHK BROKEN->WATCH, VINCOFE BROKEN->WATCH, HPL WATCH->BROKEN, YATRA BROKEN->WATCH, AURUM WATCH->BROKEN, CLSEL WATCH->BROKEN, MBEL BROKEN->WATCH, IGPL BROKEN->WATCH, AMRUTANJAN ANTICIPATION->WATCH, DIFFNKG CONFIRMED->EXTENDED, GALAPREC CONFIRMED->EXTENDED, INDOBORAX BROKEN->WATCH, APEX BROKEN->WATCH, FAZE3Q WATCH->EXTENDED, BAJAJHCARE WATCH->EXTENDED, MATRIMONY CONFIRMED->WATCH, DAMCAPITAL WATCH->BROKEN
-
-1 episodic pivot(s) — gap + volume event:
-
-- **EPISODIC PIVOT** [EP EVENT]: HLEGLAS  (gap +8.1% on 9.3x vol)
+Minor shifts: ACE CONFIRMED->EXTENDED, AVANTIFEED WATCH->BROKEN, BLS BROKEN->WATCH, CARBORUNIV WATCH->BROKEN, CAMS WATCH->BROKEN, CRAFTSMAN CONFIRMED->EXTENDED, DATAPATTNS WATCH->EXTENDED, DEEPAKNTR BROKEN->WATCH, JKTYRE WATCH->BROKEN, JINDALSAW BROKEN->WATCH, MTARTECH WATCH->BROKEN, TATACHEM ANTICIPATION->WATCH, TATAELXSI WATCH->BROKEN, ALKEM ANTICIPATION->WATCH, BANKINDIA EXTENDED->WATCH, BHARATFORG WATCH->BROKEN, FEDERALBNK CONFIRMED->WATCH, FACT ANTICIPATION->BROKEN, IDFCFIRSTB WATCH->BROKEN, IREDA ANTICIPATION->BROKEN, LLOYDSME BROKEN->WATCH, NAM-INDIA BROKEN->WATCH, AXISCADES BROKEN->WATCH, CEIGALL CONFIRMED->WATCH, DCBBANK CONFIRMED->WATCH, HAPPYFORGE WATCH->BROKEN, KTKBANK WATCH->BROKEN, MANORAMA WATCH->BROKEN, NIVABUPA ANTICIPATION->WATCH, PGIL CONFIRMED->EXTENDED, POWERMECH WATCH->BROKEN, SJS WATCH->BROKEN, SENORES BROKEN->WATCH, SOUTHBANK CONFIRMED->WATCH, SUDEEPPHRM CONFIRMED->EXTENDED, SUNDRMFAST CONFIRMED->BROKEN, TARC BROKEN->WATCH, THYROCARE WATCH->BROKEN, TIPSMUSIC CONFIRMED->WATCH, INGERRAND BROKEN->WATCH, GALAXYSURF WATCH->BROKEN, GARFIBRES WATCH->BROKEN, SIS ANTICIPATION->WATCH, SOTL BROKEN->WATCH, RUSTOMJEE BROKEN->WATCH, HARSHA BROKEN->WATCH, MANINFRA BROKEN->WATCH, BEPL BROKEN->WATCH, MANGLMCEM WATCH->BROKEN, EFCIL WATCH->BROKEN, XPROINDIA WATCH->BROKEN, TALBROAUTO WATCH->BROKEN, SHK WATCH->BROKEN, HLEGLAS CONFIRMED->EXTENDED, HPL BROKEN->WATCH, TINNARUBR BROKEN->WATCH, TARSONS BROKEN->WATCH, AYMSYNTEX BROKEN->WATCH, GPTINFRA ANTICIPATION->WATCH, APEX WATCH->BROKEN, FAZE3Q EXTENDED->WATCH
 
 ## News radar — material filings since last scan
 
-- + **CEIGALL** [CONFIRMED] RS 82 (expansion, CONFLUENCE): Ceigall India Limited has informed the Exchange regarding a press release dated December 15, 2026, t
-- + **HFCL** [BROKEN] RS 95 (M&A/JV, pos): HFCL Limited has informed the Exchange regarding 'Disclosures under Regulation 29(2) of SEBI (Substa
-- + **KPIL** [BROKEN] RS 60 (order win, pos): Kalpataru Projects International Limited has informed the Exchange about Bagging/Receiving of orders
-- + **IXIGO** [WATCH] RS 31 (M&A/JV x2, pos): Le Travenues Technology Limited has informed the Exchange regarding 'FAQs - ixigo s proposed acquisi
+- + **LTTS** [CONFIRMED] RS 74 (order win x2, CONFLUENCE): L&T TECHNOLOGY SERVICES LIMITED has informed the Exchange about Bagging/Receiving of orders/contract
+- + **GPTINFRA** [WATCH] RS 58 (order win x2, pos): GPT INFRAPROJECTS LIMITED has informed the Exchange about Bagging/Receiving of orders/contracts  (Su
+- + **KPIL** [BROKEN] RS 56 (order win, pos): KALPATARU PROJECTS INTERNATIONAL LIMITED has informed the Exchange about Bagging/Receiving of orders
+- + **BLACKBUCK** [BROKEN] RS 37 (M&A/JV, pos): BLACKBUCK LIMITED has informed the Exchange regarding 'Disclosure under Regulation 31(1) and 31(2) o
+- + **TATAELXSI** [BROKEN] RS 24 (partnership, pos): Tata Elxsi Limited has informed the Exchange regarding a press release dated December 15, 2026, titl
+- + **YATRA** [WATCH] RS 23 (M&A/JV, pos): Motilal Oswal Investment Advisors Limited (Manager to the Offer) has submitted to the Exchange a cop
+- ...and 6 more on the dashboard radar panel
 
 _News moves attention, never entries — trades stay technical._
 
@@ -51,7 +58,7 @@ _News moves attention, never entries — trades stay technical._
 
 - + **datacentre** (+0.10 from 1 event(s)): SpaceX Receives Government Approval to Launch Space Data Centers
   -> ANANTRAJ, HFCL, NETWEB, RAILTEL, STLTECH, BHARTIHEXA +3 more
-- + **renewables** (+0.09 from 1 event(s)) Rs3,750 Cr: Sembcorp Green Infra IPO: Temasek-backed renewable energy company gets SEBI nod for  ₹3,750 cro
+- + **renewables** (+0.08 from 1 event(s)) Rs3,750 Cr: Sembcorp Green Infra IPO: Temasek-backed renewable energy company gets SEBI nod for  ₹3,750 cro
   -> ACMESOLAR, EMMVEE, INOXWIND, IREDA, JSWENERGY, NTPCGREEN +9 more
 - ! **ev** (-0.03 from 1 event(s)): Centre bans export of unsorted waste, scrap of lithium-ion batteries
   -> BELRISE, JBMA, OLECTRA, SONACOMS, ENDURANCE, EXIDEIND +6 more
@@ -62,587 +69,712 @@ _Policy moves the catalyst dimension by at most 0.12 and moves nothing else. Ent
 
 ```
 ========================================================================
-ACE  [CONFIRMED]   as of 2026-12-15
+AEGISVOPAK  [CONFIRMED]   as of 2026-12-16
 ========================================================================
   >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
-  Conviction: 64/100 (coverage 100%)
+  Conviction: 46/100 (coverage 100%)
+  Archetype: (no archetype — see the Sectors tab for its theme)
+    [  15] earnings_inflection        0.394  qtr PAT YoY -4%; decelerating (TTM 19% < 3y 1472%); latest quarter did not beat its year-ago quarter; sales +17% YoY, 6 quarters rising — earnings confirmed by the top line
+    [  25] rs_and_stage               0.782  RS percentile 83; TT 8/8, stage 2, VCP none
+    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
+    [  10] smart_money                0.478  FII 6.03->5.09% (-0.94pp); DII 4.98->5.27% (+0.29pp); domestic accumulation into foreign distribution (legs disagree — domestic weighted higher); delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.452  equity capital +110700% over 3y — check bonus/split vs genuine dilution
+    [  15] catalyst                   0.09  lead: news; 6 scoreable of 10 read across 5 distinct stories; events: none; sentiment negative (0+/1-); 4 filtered (2 listicle, 2 procedural) (news-based v0)
+    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
+    [   5] valuation_sanity           0.05  froth: P/E 113 on established earnings
+
+  Stage      : Stage 2 (advancing)  (30wMA slope 9.41% over 8w, price 14.51% vs 30wMA, pos-in-52w-range 0.927)
+  Base       : depth 31.97%, 60d since 52w high, price 3.69% below base high (320.95)
+  RS vs bench: 3m 0.922 / 6m 1.22 / 12m 1.288  blend 1.247  improving: False
+  Trend tmpl : 8/8 checks  [PASS]
+  vs 50-DMA  : +12.07% (3.2 ATRs)
+  VCP        : none detected
+
+  Read:
+    - Stage 2 + full 8-point trend template
+
+  News (30d)  : 10 headlines | catalyst 0.09 | themes: none
+    [NSE 15-Dec] Record Date Updates |SUBJECT: Record Date Updates
+    [NSE 15-Dec] Disclosure Under Regulation 51 |SUBJECT: Disclosure Under Regulation 51
+    [19-Nov] Aegis Vopak Terminals IPO GMP Today with Trend - IPO Watch (IPO Watch)
+    [18-Nov] Aegis Vopak Share Price Target 2027: Broker Views - Univest (Univest)
+    [20-Nov] Aegis Vopak Terminals Q2 Results FY27: Revenue Rs 177.90 Cr - Univest (Univest)
+    [02-Dec] Aegis Vopak seeks shareholder nod for ₹3,000 crore related party loans - scanx.trade (scanx.trade)
+
+  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
+    entry ~309.1  stop 283.13 (2.5 x ATR(14))  risk/share 25.97
+    size: 240 sh (~74,184 INR, 6,233 INR at risk)
+    trading lot 120 sh: partial 33% at 374.02 (2.5R), then trail daily close below 50-DMA
+    core lot    120 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
+
+========================================================================
+INOXINDIA  [CONFIRMED]   as of 2026-12-16
+========================================================================
+  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
+  Conviction: 59/100 (coverage 100%)
   Archetype: Quality
-    [  15] earnings_inflection        0.601  qtr PAT YoY +82%; decelerating (TTM 13% < 3y 38%); 2 consecutive quarter(s) above their year-ago level; sales +19% YoY, 3 quarters rising — earnings confirmed by the top line
-    [  25] rs_and_stage               0.803  RS percentile 88; TT 8/8, stage 2, VCP none
-    [   5] theme_tailwind             0.532  Industrial capex & machinery ranks 40/100 on heat across the 18 themes (theme map, price-derived)
-    [  10] smart_money                0.494  FII 10.4->8.46% (-1.94pp); DII 1.76->3.05% (+1.29pp); domestic accumulation into foreign distribution (legs disagree — domestic weighted higher); delivery % unavailable for this symbol; bulk/block deals not yet wired in
-    [  20] financial_strength_trend   0.601  debt rising fast (+3675% over 3y)
-    [  15] catalyst                   0.44  lead: news (Rs19,934 Cr); 20 scoreable of 25 read across 11 distinct stories; events: capex/investment; sentiment positive (7+/0-); 5 filtered (3 price_move, 2 procedural) (news-based v0)
+    [  15] earnings_inflection        0.406  qtr PAT YoY +10%; decelerating (TTM 11% < 3y 19%); 1 consecutive quarter(s) above their year-ago level; sales +27% YoY, 9 quarters rising — earnings confirmed by the top line
+    [  25] rs_and_stage               0.826  RS percentile 94; TT 8/8, stage 2, VCP none
+    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
+    [  10] smart_money                0.472  FII 7.14->6.63% (-0.51pp); DII 7.27->7.44% (+0.17pp); little institutional movement either way; delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.615  debt rising fast (+62% over 3y)
+    [  15] catalyst                   0.578  lead: partnership (Rs500 Cr); 22 scoreable of 32 read across 10 distinct stories; events: M&A/JV, partnership, rating upgrade; sentiment positive (13+/0-); 10 filtered (1 listicle, 4 low relevance, 2 price_move, 3 procedural) (news-based v0)
     [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
-    [   5] valuation_sanity           0.95  P/E 34 cheaper than growth (PEG 0.88)
+    [   5] valuation_sanity           0.25  P/E 80 — expensive
 
-  Stage      : Stage 2 (advancing)  (30wMA slope 8.68% over 8w, price 19.7% vs 30wMA, pos-in-52w-range 0.938)
-  Base       : depth 4.47%, 10d since 52w high, price 2.84% below base high (1368.0)
-  RS vs bench: 3m 1.064 / 6m 1.318 / 12m 1.397  blend 1.349  improving: False
+  Stage      : Stage 2 (advancing)  (30wMA slope 10.29% over 8w, price 18.86% vs 30wMA, pos-in-52w-range 0.981)
+  Base       : depth 3.32%, 0d since 52w high, price 1.07% below base high (2410.0)
+  RS vs bench: 3m 1.078 / 6m 1.211 / 12m 2.139  blend 1.582  improving: False
   Trend tmpl : 8/8 checks  [PASS]
-  vs 50-DMA  : +11.63% (3.45 ATRs)
+  vs 50-DMA  : +14.86% (3.49 ATRs)
   VCP        : none detected
 
   Read:
     - Stage 2 + full 8-point trend template
 
-  News (30d)  : 25 headlines | catalyst 0.44 | themes: Industrial capex & machinery
-    [NSE 10-Dec] Action Construction Equipment Limited has informed the Exchange about Schedule of meet |SU
-    [25-Nov] Cabinet Clears ₹19,934 Crore Infra Push; ₹11,000 Crore Construction Equipment Scheme Approved - (Business Today)
-    [17-Nov] ACE plans conditional Rs 400 crore tower-crane expansion - Multibagg AI (Multibagg AI)
-    [26-Nov] ACE Share Price Jumps 8% on Rs 11,000 Cr CIE Scheme Approval - Univest (Univest)
-    [27-Nov] Wipro, MCX, Action Construction: 3 stock recommendations by Anand James - Business Standard (Business Standard)
+  News (30d)  : 32 headlines | catalyst 0.578 | themes: none
+    [NSE 15-Dec] INOX India Limited has informed the Exchange about Credit Rating- Revision |SUBJECT: Credi
+    [03-Dec] INOX India signs ₹500 crore MoU with Gujarat to expand cryogenic manufacturing for space sector (BusinessLine)
+    [15-Dec] INOX India (NSE:INOXINDIA) Credit Rating Upgraded to IND AA - Kalkine India (Kalkine India)
+    [23-Nov] INOX India: Record order book, space opportunity strengthen growth visibility - Moneycontrol.co (Moneycontrol.com)
+    [09-Dec] Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi In (Moneycontrol.com)
 
   Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
-    entry ~1329.2  stop 1228.91 (2.5 x ATR(14))  risk/share 100.29
-    size: 62 sh (~82,410 INR, 6,218 INR at risk)
-    trading lot 31 sh: partial 33% at 1579.94 (2.5R), then trail daily close below 50-DMA
-    core lot    31 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
+    entry ~2384.3  stop 2163.3 (2.5 x ATR(14))  risk/share 221.0
+    size: 28 sh (~66,760 INR, 6,188 INR at risk)
+    trading lot 14 sh: partial 33% at 2936.80 (2.5R), then trail daily close below 50-DMA
+    core lot    14 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
 
 ========================================================================
-ANANDRATHI  [CONFIRMED]   as of 2026-12-15
-========================================================================
-  >> VALIDATED ENTRY: fresh breakout over pivot 2169.9 on 1.51x avg volume — matches the backtested trigger
-  Conviction: 55/100 (coverage 100%)
-  Archetype: Quality
-    [  15] earnings_inflection        0.453  qtr PAT YoY -11%; decelerating (TTM 32% < 3y 33%); latest quarter did not beat its year-ago quarter; sales +16% YoY, 9 quarters rising — earnings confirmed by the top line
-    [  25] rs_and_stage               0.964  RS percentile 91; TT 8/8, stage 2, VCP live
-    [   5] theme_tailwind             0.523  Financial market infrastructure ranks 39/100 on heat across the 18 themes (theme map, price-derived)
-    [  10] smart_money                0.565  FII 6.66->6.64% (-0.02pp); DII 9.45->10.25% (+0.80pp); little institutional movement either way; delivery % unavailable for this symbol; bulk/block deals not yet wired in
-    [  20] financial_strength_trend   0.5  financing margin 46.0->34.0%; ROE 47.3%; book value +91% over 3y; share capital +295% over 3y — dilution; asset quality (GNPA, provisions, CASA) is NOT published on the free source and is NOT in this score
-    [  15] catalyst                   0.171  lead: news; 16 scoreable of 25 read across 9 distinct stories; events: M&A/JV, buyback/bonus; sentiment positive (8+/2-); 9 filtered (1 datapage, 6 listicle, 1 low relevance, 1 price_move) (news-based v0)
-    [   5] governance                 0.4  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); promoter stake 43.11->40.95% (check WHY: lockup expiry / PSU divestment / genuine exit); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
-    [   5] valuation_sanity           0.25  P/E 88 — expensive
-
-  Stage      : Stage 2 (advancing)  (30wMA slope 8.17% over 8w, price 12.23% vs 30wMA, pos-in-52w-range 0.943)
-  Base       : depth 3.28%, 10d since 52w high, price 2.58% below base high (2478.4)
-  RS vs bench: 3m 0.986 / 6m 1.248 / 12m 1.685  blend 1.423  improving: False
-  Trend tmpl : 8/8 checks  [PASS]
-  vs 50-DMA  : +4.57% (3.31 ATRs)
-  VCP        : live valid base
-
-  Read:
-    - Stage 2 + full 8-point trend template
-    - live VCP base — watch the pivot for a fresh trigger
-
-  News (30d)  : 25 headlines | catalyst 0.171 | themes: Financial market infrastructure
-    [15-Dec] Shalimar Paints shares: Anand Rathi, Centrum, Lakshmishree see over 20% gains | Target price, s (Livemint)
-    [20-Nov] Anand Rathi Wealth Q2 Results FY27: PAT Falls 10.74% - Univest (Univest)
-    [11-Dec] November MF Data Decoded: Why Large & Midcap Funds May Do Better | Feroze Azeez, Anand Rathi -  (Moneycontrol.com)
-    [25-Nov] Anand Rathi Wealth shareholders approve MoA change and ₹1,200 crore RPT - scanx.trade (scanx.trade)
-
-  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
-    entry ~2414.4  stop 2334.83 (2.5 x ATR(14))  risk/share 79.57
-    size: 62 sh (~149,693 INR, 4,933 INR at risk)
-    trading lot 31 sh: partial 33% at 2613.33 (2.5R), then trail daily close below 50-DMA
-    core lot    31 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
-
-========================================================================
-CRAFTSMAN  [CONFIRMED]   as of 2026-12-15
-========================================================================
-  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
-  Conviction: 63/100 (coverage 100%)
-  Archetype: Hyper-growth
-    [  15] earnings_inflection        0.936  qtr PAT YoY +68%; accelerating (TTM 104% > 3y 16%); 6 consecutive quarter(s) above their year-ago level; sales +47% YoY, 9 quarters rising — earnings confirmed by the top line
-    [  25] rs_and_stage               0.819  RS percentile 92; TT 8/8, stage 2, VCP none
-    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
-    [  10] smart_money                0.83  FII 16.02->16.46% (+0.44pp); DII 25.25->33.63% (+8.38pp); both FII and DII accumulating; delivery % unavailable for this symbol; bulk/block deals not yet wired in
-    [  20] financial_strength_trend   0.431  debt rising fast (+122% over 3y)
-    [  15] catalyst                   0.471  lead: M&A/JV (Rs150 Cr); 32 scoreable of 39 read across 14 distinct stories; events: M&A/JV, expansion; sentiment positive (18+/0-); 7 filtered (1 datapage, 3 listicle, 1 low relevance, 2 price_move) (news-based v0)
-    [   5] governance                 0.4  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); promoter stake 48.7->42.41% (check WHY: lockup expiry / PSU divestment / genuine exit); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
-    [   5] valuation_sanity           0.25  P/E 62 — expensive
-
-  Stage      : Stage 2 (advancing)  (30wMA slope 10.84% over 8w, price 22.85% vs 30wMA, pos-in-52w-range 0.882)
-  Base       : depth 7.77%, 1d since 52w high, price 6.31% below base high (13830.0)
-  RS vs bench: 3m 1.003 / 6m 1.278 / 12m 1.844  blend 1.505  improving: False
-  Trend tmpl : 8/8 checks  [PASS]
-  vs 50-DMA  : +14.66% (3.47 ATRs)
-  VCP        : none detected
-
-  Read:
-    - Stage 2 + full 8-point trend template
-
-  News (30d)  : 39 headlines | catalyst 0.471 | themes: none
-    [28-Nov] Craftsman Automation to acquire 100% stake in EATA for ₹150 cr; invest ₹110 cr in German arm -  (CNBC TV18)
-    [11-Dec] Craftsman Automation Ltd. Share Price Today - Craftsman Automation Ltd. Stock Price Live NSE/BS (CNBC TV18)
-    [04-Dec] Coimbatore’s Craftsman Automation steps up capacity to tap AI-driven data centre, power demand  (Moneycontrol.com)
-    [14-Dec] Craftsman Automation Analyst Meet December 2026 Outcomes - Kalkine India (Kalkine India)
-
-  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
-    entry ~12957.0  stop 11765.04 (2.5 x ATR(14))  risk/share 1191.96
-    size: 5 sh (~64,785 INR, 5,960 INR at risk)
-    trading lot 2 sh: partial 33% at 15936.91 (2.5R), then trail daily close below 50-DMA
-    core lot    3 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
-
-========================================================================
-CUPID  [CONFIRMED]   as of 2026-12-15
-========================================================================
-  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
-  Conviction: 66/100 (coverage 100%)
-  Archetype: (no archetype — see the Sectors tab for its theme)
-    [  15] earnings_inflection        0.775  qtr PAT YoY +133%; growth horizons incomplete; 6 consecutive quarter(s) above their year-ago level; sales +124% YoY, 6 quarters rising — earnings confirmed by the top line
-    [  25] rs_and_stage               0.85  RS percentile 100; TT 8/8, stage 2, VCP none
-    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
-    [  10] smart_money                0.993  FII 1.48->4.69% (+3.21pp); DII 0.3->1.19% (+0.89pp); both FII and DII accumulating; promoter stake 45.56->47.69% — insider buying; delivery % unavailable for this symbol; bulk/block deals not yet wired in
-    [  20] financial_strength_trend   0.507  debt rising fast (+850% over 3y); equity capital +931% over 3y — check bonus/split vs genuine dilution
-    [  15] catalyst                   0.381  lead: news (Rs20,500 Cr); 23 scoreable of 37 read across 16 distinct stories; events: M&A/JV; sentiment positive (4+/0-); 14 filtered (5 listicle, 8 price_move, 1 procedural) (news-based v0)
-    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
-    [   5] valuation_sanity           0.5  P/E 369 distorted by recovering earnings base (turnaround) — trailing P/E not yet meaningful
-
-  Stage      : Stage 2 (advancing)  (30wMA slope 35.71% over 8w, price 55.01% vs 30wMA, pos-in-52w-range 0.92)
-  Base       : depth 13.98%, 3d since 52w high, price 6.89% below base high (475.0)
-  RS vs bench: 3m 1.427 / 6m 2.471 / 12m 6.123  blend 3.932  improving: False
-  Trend tmpl : 8/8 checks  [PASS]
-  vs 50-DMA  : +19.44% (3.35 ATRs)
-  VCP        : none detected
-
-  Read:
-    - Stage 2 + full 8-point trend template
-
-  News (30d)  : 37 headlines | catalyst 0.381 | themes: none
-    [07-Dec] Rs 2.85 To Rs 439.9/Share: Meet The 32-Year-Old Whose Cupid Stake Is Now Worth Rs 20,500 Crore  (NDTV Profit)
-    [11-Dec] Cupid gets 9-acre land in West Bengal on 99-year lease for healthcare manufacturing unit - CNBC (CNBC TV18)
-    [04-Dec] Cupid's near 90-fold rally turns Aditya Halwasiya into a $2-billion man in three years - CNBC T (CNBC TV18)
-    [07-Dec] Cupid Shares Hit Fresh 52-Week High of ₹451, Rally 380% in 2026 as Company Raises FY27 Revenue  (Kotak Neo)
-
-  Entry plan : SKIP — ATR stop would be 12.2% wide — beyond the 12.0% hard cap; setup is untradeably volatile (Design Law #7: skip, don't clamp)
-
-NEWS-PRIMED — 8 positive developments over 62d (3x M&A/JV, 2x partnership, approval); since 2026-09-29. The story was building before this trigger; unproven as an edge, tracked in the forward record.
-========================================================================
-HEGAM  [CONFIRMED]   as of 2026-12-15
-========================================================================
-  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
-  Conviction: 62/100 (coverage 100%)
-  Archetype: (no archetype — see the Sectors tab for its theme)
-    [  15] earnings_inflection        0.767  qtr PAT YoY +59%; accelerating (TTM 115% > 3y -14%); 2 consecutive quarter(s) above their year-ago level; sales +144% YoY — earnings confirmed by the top line
-    [  25] rs_and_stage               0.829  RS percentile 95; TT 8/8, stage 2, VCP none
-    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
-    [  10] smart_money                0.542  FII 8.52->3.61% (-4.91pp); DII 12.15->12.96% (+0.81pp); domestic accumulation into foreign distribution (legs disagree — domestic weighted higher); promoter stake 56.13->60.72% — insider buying; delivery % unavailable for this symbol; bulk/block deals not yet wired in
-    [  20] financial_strength_trend   0.44  debt rising fast (+82% over 3y); equity capital +69% over 3y — check bonus/split vs genuine dilution
-    [  15] catalyst                   0.512  lead: news; 18 scoreable of 25 read across 11 distinct stories; events: M&A/JV, partnership; sentiment positive (11+/0-); 7 filtered (2 listicle, 4 price_move, 1 procedural) (news-based v0)
-    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
-    [   5] valuation_sanity           0.55  P/E 31, growth context missing
-
-  Stage      : Stage 2 (advancing)  (30wMA slope 8.8% over 8w, price 35.21% vs 30wMA, pos-in-52w-range 0.768)
-  Base       : depth 14.34%, 5d since 52w high, price 12.55% below base high (384.9)
-  RS vs bench: 3m 1.282 / 6m 1.523 / 12m 1.744  blend 1.611  improving: False
-  Trend tmpl : 8/8 checks  [PASS]
-  vs 50-DMA  : +22.31% (2.32 ATRs)
-  VCP        : none detected
-
-  Read:
-    - Stage 2 + full 8-point trend template
-
-  News (30d)  : 25 headlines | catalyst 0.512 | themes: none
-    [04-Dec] HEG Advanced Materials share price surges 25% in a week: What is fueling the small-cap stock ra (Livemint)
-    [04-Dec] HEG Advanced Materials (NSEI:HEGAM) Stock May Be 36% Undervalued On Cash Flow - Simply Wall St (Simply Wall St)
-    [25-Nov] HEG Advanced Materials promoter group entities acquire shares on November 25, 2026 - scanx.trad (scanx.trade)
-    [26-Nov] HEG, formerly known as HEG Graphite, made a strong debut on Dalal Street, listing at ₹587 on th (LinkedIn)
-
-  Entry plan : SKIP — ATR stop would be 19.7% wide — beyond the 12.0% hard cap; setup is untradeably volatile (Design Law #7: skip, don't clamp)
-
-========================================================================
-INDHOTEL  [CONFIRMED]   as of 2026-12-15
-========================================================================
-  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
-  Conviction: 54/100 (coverage 100%)
-  Archetype: (no archetype — see the Sectors tab for its theme)
-    [  15] earnings_inflection        0.591  qtr PAT YoY +19%; decelerating (TTM 19% < 3y 25%); 4 consecutive quarter(s) above their year-ago level; sales +22% YoY, 9 quarters rising — earnings confirmed by the top line
-    [  25] rs_and_stage               0.781  RS percentile 83; TT 8/8, stage 2, VCP none
-    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
-    [  10] smart_money                0.551  FII 25.09->22.12% (-2.97pp); DII 20.66->24.46% (+3.80pp); domestic accumulation into foreign distribution (legs disagree — domestic weighted higher); delivery % unavailable for this symbol; bulk/block deals not yet wired in
-    [  20] financial_strength_trend   0.693  clean balance sheet
-    [  15] catalyst                   0.0  lead: news; 3 scoreable of 5 read across 3 distinct stories; events: none; sentiment neutral (0+/0-); 2 filtered (2 datapage) (news-based v0)
-    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
-    [   5] valuation_sanity           0.25  P/E 64 — expensive
-
-  Stage      : Stage 2 (advancing)  (30wMA slope 9.47% over 8w, price 18.83% vs 30wMA, pos-in-52w-range 0.938)
-  Base       : depth 4.68%, 4d since 52w high, price 2.43% below base high (934.1)
-  RS vs bench: 3m 1.146 / 6m 1.217 / 12m 1.261  blend 1.234  improving: False
-  Trend tmpl : 8/8 checks  [PASS]
-  vs 50-DMA  : +8.30% (3.25 ATRs)
-  VCP        : none detected
-
-  Read:
-    - Stage 2 + full 8-point trend template
-
-  News (30d)  : 5 headlines | catalyst 0.0 | themes: none
-    [14-Dec] Tata Sons Seeks Nod From Indian Hotels’ Shareholders To Remove Mistry - NDTV Profit (NDTV Profit)
-    [01-Dec] Indian Hotels Co Ltd confirms Rohit Khosla's cessation as SMP on Dec 1, 2026 - scanx.trade (scanx.trade)
-    [04-Dec] INDHOTEL Outlook for the Week - Equitypandit (Equitypandit)
-    [22-Nov] Indian Hotels Co Ltd is Rated Hold by MarketsMOJO - MarketsMojo (MarketsMojo)
-
-  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
-    entry ~911.4  stop 857.63 (2.5 x ATR(14))  risk/share 53.77
-    size: 116 sh (~105,722 INR, 6,237 INR at risk)
-    trading lot 58 sh: partial 33% at 1045.82 (2.5R), then trail daily close below 50-DMA
-    core lot    58 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
-
-========================================================================
-MCX  [CONFIRMED]   as of 2026-12-15
-========================================================================
-  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
-  Conviction: 80/100 (coverage 100%)
-  Archetype: Quality + Hyper-growth
-    [  15] earnings_inflection        1.0  qtr PAT YoY +131%; accelerating (TTM 158% > 3y 108%); 9 consecutive quarter(s) above their year-ago level; sales +114% YoY, 9 quarters rising — earnings confirmed by the top line
-    [  25] rs_and_stage               0.824  RS percentile 94; TT 8/8, stage 2, VCP none
-    [   5] theme_tailwind             0.523  Financial market infrastructure ranks 39/100 on heat across the 18 themes (theme map, price-derived)
-    [  10] smart_money                0.45  FII 20.64->27.06% (+6.42pp); DII 59.16->55.16% (-4.00pp); foreign accumulation into domestic distribution (legs disagree — domestic weighted higher); delivery % unavailable for this symbol; bulk/block deals not yet wired in
-    [  20] financial_strength_trend   1.0  financing margin 65.0->76.0%, up 6 quarters running; ROE 56.3%; book value +161% over 3y; asset quality (GNPA, provisions, CASA) is NOT published on the free source and is NOT in this score
-    [  15] catalyst                   0.572  lead: regulatory action; 31 scoreable of 39 read across 25 distinct stories; events: regulatory action; sentiment positive (8+/1-); 8 filtered (2 listicle, 5 price_move, 1 procedural) (news-based v0)
-    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
-    [   5] valuation_sanity           0.95  P/E 56 cheaper than growth (PEG 0.52)
-
-  Stage      : Stage 2 (advancing)  (30wMA slope 7.38% over 8w, price 23.9% vs 30wMA, pos-in-52w-range 0.901)
-  Base       : depth 5.24%, 4d since 52w high, price 5.17% below base high (4178.9)
-  RS vs bench: 3m 1.093 / 6m 1.26 / 12m 1.937  blend 1.531  improving: False
-  Trend tmpl : 8/8 checks  [PASS]
-  vs 50-DMA  : +11.31% (2.74 ATRs)
-  VCP        : none detected
-
-  Read:
-    - Stage 2 + full 8-point trend template
-
-  News (30d)  : 39 headlines | catalyst 0.572 | themes: Financial market infrastructure
-    !! RED FLAG: 'regulatory action': MCX penalty exposes need for statutory safeguards over exchanges - Business Standard
-    [19-Nov] MCX penalty exposes need for statutory safeguards over exchanges - Business Standard (Business Standard)
-    [15-Dec] Gold, Silver Rates Today, December 15 Live: MCX Gold, Silver Prices Gain; Check City-wise Rates (NDTV Profit)
-    [15-Dec] MCX stock: Massive 80% rally in 2026; JM Financial initiates buy coverage - check target price, (Livemint)
-    [14-Dec] MCX to launch Natural Gas Lite futures on Dec 21, expand energy offerings - Business Standard (Business Standard)
-
-  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
-    entry ~3963.0  stop 3595.11 (2.5 x ATR(14))  risk/share 367.89
-    size: 16 sh (~63,408 INR, 5,886 INR at risk)
-    trading lot 8 sh: partial 33% at 4882.73 (2.5R), then trail daily close below 50-DMA
-    core lot    8 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
-
-NEWS RISK — 1 negative filing(s) in the last 90d. Read them before acting.
-========================================================================
-PETRONET  [CONFIRMED]   as of 2026-12-15
-========================================================================
-  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
-  Conviction: 65/100 (coverage 100%)
-  Archetype: (no archetype — see the Sectors tab for its theme)
-    [  15] earnings_inflection        0.552  qtr PAT YoY +53%; accelerating (TTM 27% > 3y 5%); 3 consecutive quarter(s) above their year-ago level; sales -35% YoY while profit rose — MARGIN-LED, check whether this is cost cutting rather than growth
-    [  25] rs_and_stage               0.746  RS percentile 74; TT 8/8, stage 2, VCP none
-    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
-    [  10] smart_money                0.531  FII 26.3->25.97% (-0.33pp); DII 13.45->14.21% (+0.76pp); domestic accumulation into foreign distribution (legs disagree — domestic weighted higher); delivery % unavailable for this symbol; bulk/block deals not yet wired in
-    [  20] financial_strength_trend   0.936  deleveraging: debt 3008 -> 2113 Cr
-    [  15] catalyst                   0.444  lead: M&A/JV; 34 scoreable of 44 read across 12 distinct stories; events: M&A/JV, regulatory action; sentiment neutral (2+/4-); 10 filtered (6 listicle, 4 price_move) (news-based v0)
-    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
-    [   5] valuation_sanity           0.45  full price (PEG 2.28)
-
-  Stage      : Stage 2 (advancing)  (30wMA slope 5.17% over 8w, price 12.4% vs 30wMA, pos-in-52w-range 0.809)
-  Base       : depth 6.61%, 3d since 52w high, price 6.37% below base high (353.4)
-  RS vs bench: 3m 1.041 / 6m 1.066 / 12m 1.217  blend 1.127  improving: False
-  Trend tmpl : 8/8 checks  [PASS]
-  vs 50-DMA  : +5.20% (1.86 ATRs)
-  VCP        : none detected
-
-  Read:
-    - Stage 2 + full 8-point trend template
-
-  News (30d)  : 44 headlines | catalyst 0.444 | themes: none
-    !! RED FLAG: 'regulatory action' [single low-tier source]: Petronet LNG pays ₹5.42 lakh penalty to BSE and NSE for compliance breach - scanx.tra
-    !! RED FLAG: [NSE FILING] 'regulatory action': Petronet LNG Limited has informed the Exchange about General Updates. Details of penalty p
-    [NSE 10-Dec] Petronet LNG Limited has informed the Exchange about General Updates. Details of penalty p
-    [15-Dec] Buzzing Stocks: ixigo, Yatra Online gain 2% each on stake acquisition deal; Petronet LNG shares (Moneycontrol.com)
-    [14-Dec] Petronet LNG says force majeure continues as Qatar cuts 2027 gas supplies by one-third - CNBC T (LinkedIn)
-    [14-Dec] Petronet LNG Ltd Says QatarEnergy Cuts 2027 Volumes by One-Third - Multibagg AI (Multibagg AI)
-    [14-Dec] Petronet LNG Force Majeure Update: Strait of Hormuz Impact - Kalkine India (Kalkine India)
-
-  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
-    entry ~330.9  stop 308.94 (2.5 x ATR(14))  risk/share 21.96
-    size: 284 sh (~93,976 INR, 6,238 INR at risk)
-    trading lot 142 sh: partial 33% at 385.81 (2.5R), then trail daily close below 50-DMA
-    core lot    142 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
-
-========================================================================
-BLUESTONE  [CONFIRMED]   as of 2026-12-15
-========================================================================
-  >> CONFIRMED, AWAITING TRIGGER: Stage 2 + trend template, VCP base live — watch the pivot 749.0 for a volume breakout (not yet a backtested entry)
-  Conviction: 25/100 (coverage 100%) -- VETOED: promoter_pledge: 37.2% of promoter holding pledged
-  Archetype: (no archetype — see the Sectors tab for its theme)
-    [  15] earnings_inflection        0.495  still loss-making; growth horizons incomplete; 6 consecutive quarter(s) above their year-ago level; sales +45% YoY, 6 quarters rising — earnings confirmed by the top line
-    [  25] rs_and_stage               0.953  RS percentile 88; TT 8/8, stage 2, VCP live
-    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
-    [  10] smart_money                0.434  FII 34.94->34.18% (-0.76pp); DII 32.52->32.49% (-0.03pp); little institutional movement either way; delivery % unavailable for this symbol; bulk/block deals not yet wired in
-    [  20] financial_strength_trend   0.323  D/E 1.04; negative operating cash flow; equity capital +650% over 3y — check bonus/split vs genuine dilution
-    [  15] catalyst                   0.09  lead: news; 6 scoreable of 6 read across 5 distinct stories; events: none; sentiment neutral (0+/0-) (news-based v0)
-    [   5] governance                 0.05  pledge 37.2% — veto territory; adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
-    [   5] valuation_sanity           0.5  P/E 103 distorted by recovering earnings base (turnaround) — trailing P/E not yet meaningful
-
-  Stage      : Stage 2 (advancing)  (30wMA slope 8.53% over 8w, price 4.39% vs 30wMA, pos-in-52w-range 0.603)
-  Base       : depth 34.12%, 57d since 52w high, price 23.35% below base high (969.9)
-  RS vs bench: 3m 0.754 / 6m 1.298 / 12m 1.424  blend 1.348  improving: False
-  Trend tmpl : 8/8 checks  [PASS]
-  vs 50-DMA  : +2.54% (0.63 ATRs)
-  VCP        : live valid base
-
-  Read:
-    - Stage 2 + full 8-point trend template
-    - live VCP base — watch the pivot for a fresh trigger
-
-  News (30d)  : 6 headlines | catalyst 0.09 | themes: none
-    [14-Dec] Bluestone Jewellery and Lifestyle Ltd (BLUESTONE) Financials: Income Statement, Balance Sheet a (TechGraph)
-    [10-Dec] BlueStone Jewellery and Lifestyle Limited (BLUESTONE.NS) Seasonal Returns Chart - Yahoo Finance (Yahoo! Finance Canada)
-    [23-Nov] BlueStone Jewellery and Lifestyle Share Price Target 2026 - Univest (Univest)
-    [03-Dec] BlueStone Jewellery schedules analyst meetings for Dec 10 - scanx.trade (scanx.trade)
-
-  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
-    entry ~743.4  stop 670.35 (2.5 x ATR(14))  risk/share 73.05
-    size: 85 sh (~63,189 INR, 6,210 INR at risk)
-    trading lot 42 sh: partial 33% at 926.03 (2.5R), then trail daily close below 50-DMA
-    core lot    43 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
-
-NEWS RISK — 1 negative filing(s) in the last 90d. Read them before acting.
-========================================================================
-LOTUSDEV  [CONFIRMED]   as of 2026-12-15
-========================================================================
-  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
-  Conviction: 66/100 (coverage 100%)
-  Archetype: Turnaround + Quality + Hyper-growth
-    [  15] earnings_inflection        0.812  qtr PAT YoY +93%; decelerating (TTM 40% < 3y 124%); 4 consecutive quarter(s) above their year-ago level; sales +53% YoY, 5 quarters rising — earnings confirmed by the top line
-    [  25] rs_and_stage               0.822  RS percentile 93; TT 8/8, stage 2, VCP none
-    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
-    [  10] smart_money                0.486  FII 1.76->4.18% (+2.42pp); DII 2.84->0.88% (-1.96pp); foreign accumulation into domestic distribution (legs disagree — domestic weighted higher); delivery % unavailable for this symbol; bulk/block deals not yet wired in
-    [  20] financial_strength_trend   0.784  deleveraging: debt 429 -> 131 Cr; negative operating cash flow; equity capital +145% over 3y — check bonus/split vs genuine dilution
-    [  15] catalyst                   0.218  lead: news; 4 scoreable of 5 read across 2 distinct stories; events: none; sentiment positive (1+/0-); 1 filtered (1 procedural) (news-based v0)
-    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
-    [   5] valuation_sanity           0.95  P/E 39 cheaper than growth (PEG 0.32)
-
-  Stage      : Stage 2 (advancing)  (30wMA slope 14.93% over 8w, price 19.81% vs 30wMA, pos-in-52w-range 0.881)
-  Base       : depth 15.73%, 30d since 52w high, price 7.09% below base high (252.4)
-  RS vs bench: 3m 1.012 / 6m 1.511 / 12m 1.539  blend 1.522  improving: False
-  Trend tmpl : 8/8 checks  [PASS]
-  vs 50-DMA  : +0.21% (0.05 ATRs)
-  VCP        : none detected
-
-  Read:
-    - Stage 2 + full 8-point trend template
-
-  News (30d)  : 5 headlines | catalyst 0.218 | themes: none
-    [15-Dec] Sri Lotus Developers targets 50-55% profit growth as Mumbai luxury home demand stays strong - C (CNBC TV18)
-    [08-Dec] Sri Lotus Developers And Realty Says Tax Officials Inspect Company Tax Records In Mumbai On Dec (TradingView)
-    [04-Dec] Sri Lotus Developers LOTUSDEV Centrum Broking Investor Meet - Kalkine India (Kalkine India)
-
-  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
-    entry ~234.51  stop 211.98 (2.5 x ATR(14))  risk/share 22.53
-    size: 277 sh (~64,959 INR, 6,242 INR at risk)
-    trading lot 138 sh: partial 33% at 290.84 (2.5R), then trail daily close below 50-DMA
-    core lot    139 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
-
-========================================================================
-SOUTHBANK  [CONFIRMED]   as of 2026-12-15
-========================================================================
-  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
-  Conviction: 69/100 (coverage 100%)
-  Archetype: (no archetype — see the Sectors tab for its theme)
-    [  15] earnings_inflection        0.58  qtr PAT YoY +21%; decelerating (TTM 17% < 3y 23%); 9 consecutive quarter(s) above their year-ago level
-    [  25] rs_and_stage               0.783  RS percentile 83; TT 8/8, stage 2, VCP none
-    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
-    [  10] smart_money                1.0  FII 20.94->25.57% (+4.63pp); DII 13.79->16.78% (+2.99pp); both FII and DII accumulating; delivery % unavailable for this symbol; bulk/block deals not yet wired in
-    [  20] financial_strength_trend   0.846  financing margin -2.0->4.0%, up 3 quarters running; ROE 13.5%; book value +38% over 3y; asset quality (GNPA, provisions, CASA) is NOT published on the free source and is NOT in this score
-    [  15] catalyst                   0.297  lead: news (Rs7,200 Cr); 25 scoreable of 36 read across 18 distinct stories; events: M&A/JV; sentiment positive (7+/0-); 11 filtered (10 listicle, 1 price_move) (news-based v0)
-    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
-    [   5] valuation_sanity           0.95  P/E 9 cheaper than growth (PEG 0.41)
-
-  Stage      : Stage 2 (advancing)  (30wMA slope 10.93% over 8w, price 13.76% vs 30wMA, pos-in-52w-range 0.789)
-  Base       : depth 13.41%, 21d since 52w high, price 9.86% below base high (62.57)
-  RS vs bench: 3m 1.103 / 6m 1.107 / 12m 1.436  blend 1.239  improving: False
-  Trend tmpl : 8/8 checks  [PASS]
-  vs 50-DMA  : +1.70% (0.51 ATRs)
-  VCP        : none detected
-
-  Read:
-    - Stage 2 + full 8-point trend template
-
-  News (30d)  : 36 headlines | catalyst 0.297 | themes: none
-    [03-Dec] DCB Bank, South Indian Bank, peers shares see sharp fall; Wipe out ₹7,200 crore investor wealth (CNBC TV18)
-    [09-Dec] South Indian Bank hikes FD rates: Check latest interest rates for senior citizens, general publ (CNBC TV18)
-    [06-Dec] south indian bank q2 fy24 earnings - bfsi.economictimes.indiatimes.com (bfsi.economictimes.indiatimes.com)
-    [18-Nov] South Indian Bank loan rates set to rise as MCLR increased across tenors - CNBC TV18 (CNBC TV18)
-
-  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
-    entry ~56.4  stop 51.78 (2.5 x ATR(14))  risk/share 4.62
-    size: 1352 sh (~76,253 INR, 6,248 INR at risk)
-    trading lot 676 sh: partial 33% at 67.95 (2.5R), then trail daily close below 50-DMA
-    core lot    676 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
-
-========================================================================
-SUDEEPPHRM  [CONFIRMED]   as of 2026-12-15
-========================================================================
-  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
-  Conviction: 56/100 (coverage 100%)
-  Archetype: Quality
-    [  15] earnings_inflection        0.62  qtr PAT YoY +11%; decelerating (TTM 26% < 3y 40%); 4 consecutive quarter(s) above their year-ago level; sales +21% YoY, 5 quarters rising — earnings confirmed by the top line
-    [  25] rs_and_stage               0.841  RS percentile 98; TT 8/8, stage 2, VCP none
-    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
-    [  10] smart_money                0.378  FII 1.67->2.93% (+1.26pp); DII 17.59->14.06% (-3.53pp); foreign accumulation into domestic distribution (legs disagree — domestic weighted higher); delivery % unavailable for this symbol; bulk/block deals not yet wired in
-    [  20] financial_strength_trend   0.507  debt rising fast (+142% over 3y); equity capital +1000% over 3y — check bonus/split vs genuine dilution
-    [  15] catalyst                   0.345  lead: news; 11 scoreable of 16 read across 10 distinct stories; events: none; sentiment positive (2+/0-); 5 filtered (2 datapage, 1 listicle, 2 price_move) (news-based v0)
-    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
-    [   5] valuation_sanity           0.25  P/E 89 — expensive
-
-  Stage      : Stage 2 (advancing)  (30wMA slope 19.3% over 8w, price 38.59% vs 30wMA, pos-in-52w-range 0.846)
-  Base       : depth 12.42%, 4d since 52w high, price 10.5% below base high (1650.0)
-  RS vs bench: 3m 1.109 / 6m 1.653 / 12m 2.251  blend 1.892  improving: False
-  Trend tmpl : 8/8 checks  [PASS]
-  vs 50-DMA  : +22.38% (3.43 ATRs)
-  VCP        : none detected
-
-  Read:
-    - Stage 2 + full 8-point trend template
-
-  News (30d)  : 16 headlines | catalyst 0.345 | themes: none
-    [09-Dec] Battery chemicals sector set to boom, says 360 ONE; initiates 'Buy' on Himadri, Acutaas and Sud (The Economic Times)
-    [07-Dec] Sudeep Pharma Limited (NSE:SUDEEPPHRM) Poicha Unit Closure Directions Revoked - Kalkine India (Kalkine India)
-    [23-Nov] Sudeep Pharma Share Price Target 2027, 2028 and 2030 - Univest (Univest)
-    [22-Nov] Sudeep Pharma’s Subsidiary Receives GPCB Closure Direction for Vadodara Unit - EquityBulls (EquityBulls)
-
-  Entry plan : SKIP — ATR stop would be 13.3% wide — beyond the 12.0% hard cap; setup is untradeably volatile (Design Law #7: skip, don't clamp)
-
-========================================================================
-PROTEAN  [CONFIRMED]   as of 2026-12-15
-========================================================================
-  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
-  Conviction: 45/100 (coverage 100%)
-  Archetype: (no archetype — see the Sectors tab for its theme)
-    [  15] earnings_inflection        0.208  qtr PAT YoY -33%; decelerating (TTM -14% < 3y -1%); latest quarter did not beat its year-ago quarter; sales +8% YoY, 6 quarters rising — earnings confirmed by the top line
-    [  25] rs_and_stage               0.661  RS percentile 53; TT 8/8, stage 2, VCP none
-    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
-    [  10] smart_money                0.267  FII 7.54->4.71% (-2.83pp); DII 21.45->21.49% (+0.04pp); little institutional movement either way; delivery % unavailable for this symbol; bulk/block deals not yet wired in
-    [  20] financial_strength_trend   0.588  debt rising fast (+510% over 3y)
-    [  15] catalyst                   0.23  lead: regulatory action (Rs6 Cr); 11 scoreable of 13 read across 9 distinct stories; events: partnership, regulatory action; sentiment positive (4+/2-); 2 filtered (2 procedural) (news-based v0)
-    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
-    [   5] valuation_sanity           0.55  P/E 35, growth context missing
-
-  Stage      : Stage 2 (advancing)  (30wMA slope 5.8% over 8w, price 9.63% vs 30wMA, pos-in-52w-range 0.62)
-  Base       : depth 45.04%, 251d since 52w high, price 17.12% below base high (807.9)
-  RS vs bench: 3m 1.229 / 6m 0.99 / 12m 0.868  blend 0.942  improving: True
-  Trend tmpl : 8/8 checks  [PASS]
-  vs 50-DMA  : +1.28% (0.33 ATRs)
-  VCP        : none detected
-
-  Read:
-    - Stage 2 + full 8-point trend template
-
-  News (30d)  : 13 headlines | catalyst 0.23 | themes: none
-    !! RED FLAG: 'regulatory action' [single low-tier source]: Protean eGov GST appeal rejected; penalty of ₹5.65 crore upheld - scanx.trade
-    [17-Nov] Protean eGov GST appeal rejected; penalty of ₹5.65 crore upheld - scanx.trade (scanx.trade)
-    [02-Dec] Protean eGov Technologies IPO GMP Today with Trend - IPO Watch (IPO Watch)
-    [23-Nov] Protean eGov Technologies: Corporate Transaction and What Happen - Kalkine India (Kalkine India)
-    [23-Nov] Protean eGov Technologies Partners with UP Police for Digital Modernization; Strengthening Data (ThePrint)
-
-  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
-    entry ~669.6  stop 606.21 (2.5 x ATR(14))  risk/share 63.39
-    size: 98 sh (~65,621 INR, 6,212 INR at risk)
-    trading lot 49 sh: partial 33% at 828.08 (2.5R), then trail daily close below 50-DMA
-    core lot    49 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
-
-========================================================================
-RACLGEAR  [CONFIRMED]   as of 2026-12-15
-========================================================================
-  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
-  Conviction: 65/100 (coverage 100%)
-  Archetype: (no archetype — see the Sectors tab for its theme)
-    [  15] earnings_inflection        0.9  qtr PAT YoY +50%; accelerating (TTM 66% > 3y 10%); 6 consecutive quarter(s) above their year-ago level; sales +14% YoY, 5 quarters rising — earnings confirmed by the top line
-    [  25] rs_and_stage               0.822  RS percentile 93; TT 8/8, stage 2, VCP none
-    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
-    [  10] smart_money                0.562  FII 8.96->9.02% (+0.06pp); DII 2.74->3.42% (+0.68pp); little institutional movement either way; delivery % unavailable for this symbol; bulk/block deals not yet wired in
-    [  20] financial_strength_trend   0.568  clean balance sheet
-    [  15] catalyst                   0.43  lead: rating upgrade; 18 scoreable of 19 read across 11 distinct stories; events: rating upgrade; sentiment positive (6+/0-); 1 filtered (1 listicle) (news-based v0)
-    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
-    [   5] valuation_sanity           0.45  full price (PEG 4.00)
-
-  Stage      : Stage 2 (advancing)  (30wMA slope 6.41% over 8w, price 27.12% vs 30wMA, pos-in-52w-range 0.88)
-  Base       : depth 7.68%, 5d since 52w high, price 6.54% below base high (2025.5)
-  RS vs bench: 3m 0.974 / 6m 1.314 / 12m 1.837  blend 1.523  improving: False
-  Trend tmpl : 8/8 checks  [PASS]
-  vs 50-DMA  : +20.26% (3.31 ATRs)
-  VCP        : none detected
-
-  Read:
-    - Stage 2 + full 8-point trend template
-
-  News (30d)  : 19 headlines | catalyst 0.43 | themes: none
-    [26-Nov] RACL Geartech Credit Rating Upgrade CARE A Stable FY27 - Kalkine India (Kalkine India)
-    [11-Dec] RACL Geartech Limited (RACLGEAR.BO) Stock Price, News, Quote & History - Yahoo! Finance Canada (Yahoo! Finance Canada)
-    [04-Dec] RACL Geartech prioritises automotive growth over aerospace push - Multibagg AI (Multibagg AI)
-    [30-Nov] RACL Geartech H1 PBT rises 43% as EBITDA margin holds | Market News & Analysis - Multibagg AI (Multibagg AI)
-
-  Entry plan : SKIP — ATR stop would be 12.7% wide — beyond the 12.0% hard cap; setup is untradeably volatile (Design Law #7: skip, don't clamp)
-
-========================================================================
-QUADFUTURE  [CONFIRMED]   as of 2026-12-15
+NEULANDLAB  [CONFIRMED]   as of 2026-12-16
 ========================================================================
   >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
   Conviction: 57/100 (coverage 100%)
-  Archetype: Turnaround
-    [  15] earnings_inflection        0.336  still loss-making; growth horizons incomplete; 2 consecutive quarter(s) above their year-ago level; sales +8% YoY — earnings improving on roughly flat sales, so the gain is margin-led
-    [  25] rs_and_stage               0.793  RS percentile 86; TT 8/8, stage 2, VCP none
-    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
-    [  10] smart_money                0.632  FII 0.02->0.81% (+0.79pp); DII 3.08->3.67% (+0.59pp); both FII and DII accumulating; delivery % unavailable for this symbol; bulk/block deals not yet wired in
-    [  20] financial_strength_trend   0.776  deleveraging: debt 82 -> 21 Cr; negative operating cash flow; equity capital +300% over 3y — check bonus/split vs genuine dilution
-    [  15] catalyst                   0.229  lead: news; 15 scoreable of 18 read across 10 distinct stories; events: none; sentiment neutral (2+/1-); 3 filtered (1 datapage, 1 listicle, 1 price_move) (news-based v0)
+  Archetype: Quality
+    [  15] earnings_inflection        0.362  qtr PAT YoY -46%; accelerating (TTM 131% > 3y 30%); latest quarter did not beat its year-ago quarter; sales -12% YoY while profit rose — MARGIN-LED, check whether this is cost cutting rather than growth
+    [  25] rs_and_stage               0.8  RS percentile 88; TT 8/8, stage 2, VCP none
+    [   5] theme_tailwind             0.81  Pharma CDMO & API ranks 80/100 on heat across the 18 themes (theme map, price-derived)
+    [  10] smart_money                0.745  FII 20.9->21.93% (+1.03pp); DII 14.72->16.25% (+1.53pp); both FII and DII accumulating; delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.575  debt rising fast (+260% over 3y)
+    [  15] catalyst                   0.232  lead: news; 9 scoreable of 11 read across 4 distinct stories; events: none; sentiment neutral (1+/0-); 2 filtered (1 datapage, 1 price_move) (news-based v0)
     [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
-    [   5] valuation_sanity           0.35  no P/E (loss-making TTM or data missing) — cautious neutral
+    [   5] valuation_sanity           0.25  P/E 65 — expensive
 
-  Stage      : Stage 2 (advancing)  (30wMA slope 7.6% over 8w, price 7.49% vs 30wMA, pos-in-52w-range 0.633)
-  Base       : depth 32.73%, 52d since 52w high, price 20.59% below base high (567.2)
-  RS vs bench: 3m 0.85 / 6m 1.092 / 12m 1.584  blend 1.289  improving: False
+  Stage      : Stage 2 (advancing)  (30wMA slope 8.13% over 8w, price 11.53% vs 30wMA, pos-in-52w-range 0.892)
+  Base       : depth 25.2%, 67d since 52w high, price 5.68% below base high (24225.0)
+  RS vs bench: 3m 0.911 / 6m 1.277 / 12m 1.437  blend 1.341  improving: False
   Trend tmpl : 8/8 checks  [PASS]
-  vs 50-DMA  : +4.36% (0.82 ATRs)
+  vs 50-DMA  : +10.25% (3.09 ATRs)
   VCP        : none detected
 
   Read:
     - Stage 2 + full 8-point trend template
 
-  News (30d)  : 18 headlines | catalyst 0.229 | themes: none
-    [11-Dec] QUADRANT FUTURE TEK LTD Share Price - Live NSE: QUADFUTURE Stock Price & Chart - Upstox (Upstox)
-    [23-Nov] Quadrant Future Tek Q1 FY27 Results Preview - Univest (Univest)
-    [21-Nov] QUADRANT FUTURE TEK LTD Share Price, Valuation, Sector View - Univest (Univest)
-    [20-Nov] QUADRANT FUTURE TEK LTD 52 Week High Streak Analysis - Univest (Univest)
+  News (30d)  : 11 headlines | catalyst 0.232 | themes: Pharma CDMO & API
+    [10-Dec] Neuland Laboratories Stock Price Forecast. Should You Buy NEULANDLAB.NS? - StockInvest.us (StockInvest.us)
+    [20-Nov] Neuland Laboratories Share Price Today: Pharma Stock Slides - Univest (Univest)
+    [04-Dec] Neuland Laboratories gets ₹149 crore Andhra Pradesh subsidy for proposed Kakinada facility - CN (CNBC TV18)
+    [15-Dec] Neuland Laboratories net profit surges 960% in Q1FY27 on revenue growth - scanx.trade (scanx.trade)
+
+  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
+    entry ~22850.0  stop 21131.79 (2.5 x ATR(14))  risk/share 1718.21
+    size: 3 sh (~68,550 INR, 5,155 INR at risk)
+    trading lot 1 sh: partial 33% at 27145.54 (2.5R), then trail daily close below 50-DMA
+    core lot    2 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
+
+========================================================================
+SONACOMS  [CONFIRMED]   as of 2026-12-16
+========================================================================
+  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
+  Conviction: 58/100 (coverage 100%)
+  Archetype: (no archetype — see the Sectors tab for its theme)
+    [  15] earnings_inflection        0.785  qtr PAT YoY +31%; accelerating (TTM 24% > 3y 18%); 3 consecutive quarter(s) above their year-ago level; sales +35% YoY, 5 quarters rising — earnings confirmed by the top line
+    [  25] rs_and_stage               0.835  RS percentile 96; TT 8/8, stage 2, VCP none
+    [   5] theme_tailwind             0.488  EV & auto electrification ranks 34/100 on heat across the 18 themes (theme map, price-derived)
+    [  10] smart_money                0.537  FII 23.89->23.86% (-0.03pp); DII 40.74->41.21% (+0.47pp); little institutional movement either way; delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.593  debt rising fast (+61% over 3y)
+    [  15] catalyst                   0.065  lead: news; 3 scoreable of 9 read across 3 distinct stories; events: none; sentiment positive (1+/0-); 6 filtered (2 datapage, 1 listicle, 1 low relevance, 2 procedural); -0.004 from policy headwind on ev (pressure -0.03 from 1 government/regulatory event(s)): Centre bans export of unsorted waste, scrap of lithium-ion batteries (news-based v0)
+    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
+    [   5] valuation_sanity           0.25  P/E 79 — expensive
+
+  Stage      : Stage 2 (advancing)  (30wMA slope 13.71% over 8w, price 24.95% vs 30wMA, pos-in-52w-range 0.944)
+  Base       : depth 4.07%, 1d since 52w high, price 3.2% below base high (1013.4)
+  RS vs bench: 3m 1.118 / 6m 1.532 / 12m 2.04  blend 1.735  improving: False
+  Trend tmpl : 8/8 checks  [PASS]
+  vs 50-DMA  : +10.76% (3.49 ATRs)
+  VCP        : none detected
+
+  Read:
+    - Stage 2 + full 8-point trend template
+
+  News (30d)  : 9 headlines | catalyst 0.065 | themes: EV & auto electrification
+    [02-Dec] Sona BLW (NSE:SONACOMS) ESOP 2023 Share Allotment Dec 2026 - Kalkine India (Kalkine India)
+    [20-Nov] Sona BLW Precision Forgings Share Price Target 2027 - Univest (Univest)
+    [07-Dec] Ather Energy, Sona BLW, Sansera: Nomura Raises Targets On 3 EV-Linked Stocks - شبكة تواصل الإخب (شبكة تواصل الإخبارية)
+    [02-Dec] Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC H (Moneycontrol.com)
+
+  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
+    entry ~981.0  stop 912.77 (2.5 x ATR(14))  risk/share 68.23
+    size: 91 sh (~89,271 INR, 6,209 INR at risk)
+    trading lot 45 sh: partial 33% at 1151.58 (2.5R), then trail daily close below 50-DMA
+    core lot    46 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
+
+========================================================================
+WELSPUNLIV  [CONFIRMED]   as of 2026-12-16
+========================================================================
+  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
+  Conviction: 68/100 (coverage 100%)
+  Archetype: (no archetype — see the Sectors tab for its theme)
+    [  15] earnings_inflection        0.814  qtr PAT YoY +200%; accelerating (TTM 24% > 3y 4%); 2 consecutive quarter(s) above their year-ago level; sales +16% YoY — growing, below the 25% bar
+    [  25] rs_and_stage               0.843  RS percentile 98; TT 8/8, stage 2, VCP none
+    [   5] theme_tailwind             0.763  Textiles & apparel PLI ranks 73/100 on heat across the 18 themes (theme map, price-derived)
+    [  10] smart_money                0.947  FII 5.03->9.07% (+4.04pp); DII 10.43->12.09% (+1.66pp); both FII and DII accumulating; delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.635  clean balance sheet
+    [  15] catalyst                   0.363  lead: news (Rs15,000 Cr); 27 scoreable of 37 read across 13 distinct stories; events: capex/investment, expansion; sentiment positive (12+/0-); 10 filtered (5 listicle, 1 low relevance, 3 price_move, 1 procedural) (news-based v0)
+    [   5] governance                 0.4  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); promoter stake 66.24->63.77% (check WHY: lockup expiry / PSU divestment / genuine exit); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
+    [   5] valuation_sanity           0.25  P/E 61 — expensive
+
+  Stage      : Stage 2 (advancing)  (30wMA slope 21.35% over 8w, price 39.78% vs 30wMA, pos-in-52w-range 0.915)
+  Base       : depth 6.52%, 1d since 52w high, price 5.5% below base high (302.85)
+  RS vs bench: 3m 1.279 / 6m 1.835 / 12m 2.192  blend 1.978  improving: False
+  Trend tmpl : 8/8 checks  [PASS]
+  vs 50-DMA  : +13.44% (3.48 ATRs)
+  VCP        : none detected
+
+  Read:
+    - Stage 2 + full 8-point trend template
+
+  News (30d)  : 37 headlines | catalyst 0.363 | themes: Textiles & apparel PLI
+    [08-Dec] Can Welspun Living's ₹3,200 Cr Capex Propel Revenue to ₹15,000 Cr and Boost Margins? - FlipItMo (FlipItMoney)
+    [21-Nov] Welspun Living Limited Approves ₹3,200 Crore Towel Expansion - Multibagg AI (Multibagg AI)
+    [25-Nov] Welspun Living is not throwing in the towel yet - Livemint (Livemint)
+    [23-Nov] Welspun Living moved from ₹1,534 crore debt to net cash - Multibagg AI (Multibagg AI)
+
+  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
+    entry ~286.2  stop 261.84 (2.5 x ATR(14))  risk/share 24.36
+    size: 256 sh (~73,267 INR, 6,235 INR at risk)
+    trading lot 128 sh: partial 33% at 347.09 (2.5R), then trail daily close below 50-DMA
+    core lot    128 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
+
+========================================================================
+360ONE  [CONFIRMED]   as of 2026-12-16
+========================================================================
+  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
+  Conviction: 56/100 (coverage 100%)
+  Archetype: (no archetype — see the Sectors tab for its theme)
+    [  15] earnings_inflection        0.339  qtr PAT YoY -5%; decelerating (TTM 11% < 3y 23%); latest quarter did not beat its year-ago quarter; sales +4% YoY, 9 quarters rising — earnings confirmed by the top line
+    [  25] rs_and_stage               0.716  RS percentile 66; TT 8/8, stage 2, VCP none
+    [   5] theme_tailwind             0.593  Financial market infrastructure ranks 49/100 on heat across the 18 themes (theme map, price-derived)
+    [  10] smart_money                0.55  FII 63.33->56.0% (-7.33pp); DII 12.75->22.69% (+9.94pp); domestic accumulation into foreign distribution (legs disagree — domestic weighted higher); delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.548  financing margin 63.0->59.0%; ROE 14.4%; book value +202% over 3y; share capital +14% over 3y — dilution; asset quality (GNPA, provisions, CASA) is NOT published on the free source and is NOT in this score
+    [  15] catalyst                   0.447  lead: news (Rs2,490 Cr); 21 scoreable of 31 read across 14 distinct stories; events: none; sentiment positive (9+/1-); 10 filtered (2 datapage, 1 fluff, 5 listicle, 1 low relevance, 1 price_move) (news-based v0)
+    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
+    [   5] valuation_sanity           0.7  reasonable for growth (PEG 1.88)
+
+  Stage      : Stage 2 (advancing)  (30wMA slope 3.07% over 8w, price 10.21% vs 30wMA, pos-in-52w-range 0.863)
+  Base       : depth 4.68%, 1d since 52w high, price 4.13% below base high (1296.9)
+  RS vs bench: 3m 1.064 / 6m 1.025 / 12m 1.115  blend 1.061  improving: True
+  Trend tmpl : 8/8 checks  [PASS]
+  vs 50-DMA  : +9.26% (3.34 ATRs)
+  VCP        : none detected
+
+  Read:
+    - Stage 2 + full 8-point trend template
+
+  News (30d)  : 31 headlines | catalyst 0.447 | themes: Financial market infrastructure
+    [23-Nov] Adani Airports to raise $300 million from 360 ONE Asset (BusinessLine)
+    [25-Nov] Why 360 One could see steeper upgrades in estimates if markets stay buoyant - Livemint (Livemint)
+    [25-Nov] 360 ONE WAM LIMITED completes Murarka warrant conversion | Market News & Analysis - Multibagg A (Multibagg AI)
+    [23-Nov] 360 One Wam Share Price Falls; Finance Valuation in Focus - Univest (Univest)
+
+  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
+    entry ~1243.4  stop 1164.49 (2.5 x ATR(14))  risk/share 78.91
+    size: 79 sh (~98,229 INR, 6,234 INR at risk)
+    trading lot 39 sh: partial 33% at 1440.68 (2.5R), then trail daily close below 50-DMA
+    core lot    40 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
+
+========================================================================
+MAHABANK  [CONFIRMED]   as of 2026-12-16
+========================================================================
+  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
+  Conviction: 72/100 (coverage 100%)
+  Archetype: (no archetype — see the Sectors tab for its theme)
+    [  15] earnings_inflection        0.681  qtr PAT YoY +28%; decelerating (TTM 31% < 3y 39%); 9 consecutive quarter(s) above their year-ago level
+    [  25] rs_and_stage               0.79  RS percentile 85; TT 8/8, stage 2, VCP none
+    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
+    [  10] smart_money                0.676  FII 4.92->6.5% (+1.58pp); DII 13.5->13.76% (+0.26pp); both FII and DII accumulating; delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.968  financing margin 14.0->18.0%, up 9 quarters running; ROE 22.6%; book value +132% over 3y; asset quality (GNPA, provisions, CASA) is NOT published on the free source and is NOT in this score
+    [  15] catalyst                   0.422  lead: approval (Rs5,000 Cr); 30 scoreable of 46 read across 19 distinct stories; events: approval; sentiment neutral (4+/1-); 16 filtered (1 datapage, 2 listicle, 1 low relevance, 12 price_move) (news-based v0)
+    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
+    [   5] valuation_sanity           0.95  P/E 9 cheaper than growth (PEG 0.23)
+
+  Stage      : Stage 2 (advancing)  (30wMA slope 6.26% over 8w, price 10.52% vs 30wMA, pos-in-52w-range 0.753)
+  Base       : depth 15.12%, 2d since 52w high, price 11.82% below base high (107.56)
+  RS vs bench: 3m 1.074 / 6m 1.005 / 12m 1.706  blend 1.286  improving: True
+  Trend tmpl : 8/8 checks  [PASS]
+  vs 50-DMA  : +5.51% (1.11 ATRs)
+  VCP        : none detected
+
+  Read:
+    - Stage 2 + full 8-point trend template
+
+  News (30d)  : 46 headlines | catalyst 0.422 | themes: none
+    [NSE 10-Dec] Bank of Maharashtra has informed the Exchange about Review of MCLR rates |SUBJECT: General
+    [04-Dec] Bank Of Maharashtra Receives Approval To Raise Rs 5,000 Crore Equity Capital - NDTV Profit (NDTV Profit)
+    [02-Dec] Video | Bank Of Maharashtra Eyes 1,000 New Branches, Gold Loan Book At Rs 34,000 Crore - NDTV P (NDTV Profit)
+    [20-Nov] Bank of Maharashtra may issue $175 million in MTNs under RBI swap window - BusinessLine (BusinessLine)
+    [16-Dec] Maharashtra farm relief package, pension liabilities hit PSU bank stocks - Business Standard (Business Standard)
+
+  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
+    entry ~94.85  stop 83.69 (2.5 x ATR(14))  risk/share 11.16
+    size: 560 sh (~53,116 INR, 6,249 INR at risk)
+    trading lot 280 sh: partial 33% at 122.75 (2.5R), then trail daily close below 50-DMA
+    core lot    280 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
+
+NEWS RISK — 1 negative filing(s) in the last 90d. Read them before acting.
+========================================================================
+MOTILALOFS  [CONFIRMED]   as of 2026-12-16
+========================================================================
+  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
+  Conviction: 70/100 (coverage 100%)
+  Archetype: Hyper-growth
+    [  15] earnings_inflection        0.925  qtr PAT YoY +198%; accelerating (TTM 33% > 3y 26%); 2 consecutive quarter(s) above their year-ago level; sales +64% YoY, 4 quarters rising — earnings confirmed by the top line
+    [  25] rs_and_stage               0.802  RS percentile 88; TT 8/8, stage 2, VCP none
+    [   5] theme_tailwind             0.593  Financial market infrastructure ranks 49/100 on heat across the 18 themes (theme map, price-derived)
+    [  10] smart_money                0.54  FII 6.93->6.71% (-0.22pp); DII 6.42->7.27% (+0.85pp); domestic accumulation into foreign distribution (legs disagree — domestic weighted higher); delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.815  financing margin 45.0->60.0%; ROE 15.5%; book value +78% over 3y; share capital +300% over 3y — dilution; asset quality (GNPA, provisions, CASA) is NOT published on the free source and is NOT in this score
+    [  15] catalyst                   0.287  lead: news (Rs30,000,000 Cr); 46 scoreable of 65 read across 13 distinct stories; events: none; sentiment positive (23+/0-); 19 filtered (12 listicle, 4 low relevance, 3 price_move) (news-based v0)
+    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
+    [   5] valuation_sanity           0.7  reasonable for growth (PEG 1.08)
+
+  Stage      : Stage 2 (advancing)  (30wMA slope 11.09% over 8w, price 23.45% vs 30wMA, pos-in-52w-range 0.898)
+  Base       : depth 5.83%, 1d since 52w high, price 5.48% below base high (1330.0)
+  RS vs bench: 3m 1.143 / 6m 1.244 / 12m 1.505  blend 1.348  improving: False
+  Trend tmpl : 8/8 checks  [PASS]
+  vs 50-DMA  : +11.09% (3.04 ATRs)
+  VCP        : none detected
+
+  Read:
+    - Stage 2 + full 8-point trend template
+
+  News (30d)  : 65 headlines | catalyst 0.287 | themes: Financial market infrastructure
+    [10-Dec] Rs 300 lakh crore wealth and a PSU comeback: Motilal Oswal Wealth Creation study sees market sh (The Economic Times)
+    [10-Dec] Motilal Oswal Wealth Creation Study: Raamdeo Agrawal spots opportunities in unpopular sectors - (CNBC TV18)
+    [16-Dec] India-US trade deal to boost exports, manufacturing, and long-term growth: Motilal Oswal - Fort (Fortune India)
+    [01-Dec] Indian markets have 8-10% upside potential as FPI inflows return: Prateek Agrawal, MD and CEO,  (BusinessLine)
+
+  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
+    entry ~1257.1  stop 1153.85 (2.5 x ATR(14))  risk/share 103.25
+    size: 60 sh (~75,426 INR, 6,195 INR at risk)
+    trading lot 30 sh: partial 33% at 1515.23 (2.5R), then trail daily close below 50-DMA
+    core lot    30 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
+
+NEWS RISK — 1 negative filing(s) in the last 90d. Read them before acting.
+========================================================================
+AARTIPHARM  [CONFIRMED]   as of 2026-12-16
+========================================================================
+  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
+  Conviction: 56/100 (coverage 100%)
+  Archetype: (no archetype — see the Sectors tab for its theme)
+    [  15] earnings_inflection        0.71  qtr PAT YoY +154%; accelerating (TTM 9% > 3y -3%); 2 consecutive quarter(s) above their year-ago level; sales +46% YoY, 3 quarters rising — earnings confirmed by the top line
+    [  25] rs_and_stage               0.831  RS percentile 95; TT 8/8, stage 2, VCP none
+    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
+    [  10] smart_money                0.616  FII 7.69->8.16% (+0.47pp); DII 7.66->8.4% (+0.74pp); both FII and DII accumulating; delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.513  debt rising fast (+215% over 3y)
+    [  15] catalyst                   0.15  lead: news (Rs610 Cr); 8 scoreable of 14 read across 5 distinct stories; events: none; sentiment neutral (0+/0-); 6 filtered (2 datapage, 4 price_move) (news-based v0)
+    [   5] governance                 0.4  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); promoter stake 43.1->39.66% (check WHY: lockup expiry / PSU divestment / genuine exit); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
+    [   5] valuation_sanity           0.55  P/E 38, growth context missing
+
+  Stage      : Stage 2 (advancing)  (30wMA slope 11.49% over 8w, price 35.85% vs 30wMA, pos-in-52w-range 0.855)
+  Base       : depth 8.37%, 2d since 52w high, price 7.64% below base high (1233.5)
+  RS vs bench: 3m 1.3 / 6m 1.665 / 12m 1.653  blend 1.66  improving: False
+  Trend tmpl : 8/8 checks  [PASS]
+  vs 50-DMA  : +16.79% (3.22 ATRs)
+  VCP        : none detected
+
+  Read:
+    - Stage 2 + full 8-point trend template
+
+  News (30d)  : 14 headlines | catalyst 0.15 | themes: none
+    [20-Nov] Aarti Pharmalabs Q2 Results FY27: Revenue Rs 610.45 Cr - Univest (Univest)
+    [25-Nov] Aarti Pharmalabs Files Revision Application Under Gujarat Stamp Act: Key Details and Investor I (Kalkine Media)
+    [25-Nov] Aarti Pharmalabs (NSEI:AARTIPHARM) Stock Price - Simply Wall St (Simply Wall St)
+    [23-Nov] Aarti Pharmalabs Share Price Target 2027, 2028 and 2030 - Univest (Univest)
+
+  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
+    entry ~1139.2  stop 1012.24 (2.5 x ATR(14))  risk/share 126.96
+    size: 49 sh (~55,821 INR, 6,221 INR at risk)
+    trading lot 24 sh: partial 33% at 1456.61 (2.5R), then trail daily close below 50-DMA
+    core lot    25 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
+
+========================================================================
+AKUMS  [CONFIRMED]   as of 2026-12-16
+========================================================================
+  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
+  Conviction: 67/100 (coverage 100%)
+  Archetype: Turnaround
+    [  15] earnings_inflection        0.703  qtr PAT YoY +167%; decelerating (TTM 23% < 3y 29%); 2 consecutive quarter(s) above their year-ago level; sales +32% YoY, 4 quarters rising — earnings confirmed by the top line
+    [  25] rs_and_stage               0.833  RS percentile 96; TT 8/8, stage 2, VCP none
+    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
+    [  10] smart_money                0.45  FII 1.14->4.5% (+3.36pp); DII 14.41->11.09% (-3.32pp); foreign accumulation into domestic distribution (legs disagree — domestic weighted higher); delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.952  deleveraging: debt 565 -> 117 Cr
+    [  15] catalyst                   0.217  lead: regulatory action (Rs73 Cr); 12 scoreable of 15 read across 4 distinct stories; events: regulatory action; sentiment neutral (1+/0-); 3 filtered (1 datapage, 2 low relevance) (news-based v0)
+    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
+    [   5] valuation_sanity           0.7  reasonable for growth (PEG 1.27)
+
+  Stage      : Stage 2 (advancing)  (30wMA slope 10.67% over 8w, price 23.33% vs 30wMA, pos-in-52w-range 0.942)
+  Base       : depth 6.42%, 4d since 52w high, price 3.21% below base high (918.0)
+  RS vs bench: 3m 1.045 / 6m 1.391 / 12m 2.148  blend 1.694  improving: False
+  Trend tmpl : 8/8 checks  [PASS]
+  vs 50-DMA  : +15.59% (3.45 ATRs)
+  VCP        : none detected
+
+  Read:
+    - Stage 2 + full 8-point trend template
+
+  News (30d)  : 15 headlines | catalyst 0.217 | themes: none
+    [28-Nov] Akums Drugs secures High Court order quashing ₹73.44 Cr tax demand - scanx.trade (scanx.trade)
+    [20-Nov] Akums Drugs & Pharmaceuticals Q2 Results FY27 - Univest (Univest)
+    [18-Nov] Akums Drugs Share Price Target 2027: Analyst Calls - Univest (Univest)
+    [15-Dec] Akums Drugs Q1FY27 net profit surges 56%; concall flags API turnaround - scanx.trade (scanx.trade)
+
+  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
+    entry ~888.5  stop 801.54 (2.5 x ATR(14))  risk/share 86.96
+    size: 71 sh (~63,084 INR, 6,174 INR at risk)
+    trading lot 35 sh: partial 33% at 1105.91 (2.5R), then trail daily close below 50-DMA
+    core lot    36 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
+
+========================================================================
+BANCOINDIA  [CONFIRMED]   as of 2026-12-16
+========================================================================
+  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
+  Conviction: 55/100 (coverage 100%)
+  Archetype: Quality
+    [  15] earnings_inflection        0.501  qtr PAT YoY +19%; decelerating (TTM 17% < 3y 24%); 2 consecutive quarter(s) above their year-ago level; sales +22% YoY, 9 quarters rising — earnings confirmed by the top line
+    [  25] rs_and_stage               0.706  RS percentile 64; TT 8/8, stage 2, VCP none
+    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
+    [  10] smart_money                0.503  FII 4.0->3.97% (-0.03pp); DII 0.22->0.28% (+0.06pp); little institutional movement either way; delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.625  equity capital +107% over 3y — check bonus/split vs genuine dilution
+    [  15] catalyst                   0.15  lead: news; 9 scoreable of 14 read across 4 distinct stories; events: none; sentiment neutral (0+/0-); 5 filtered (2 datapage, 2 listicle, 1 price_move) (news-based v0)
+    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
+    [   5] valuation_sanity           0.95  P/E 20 cheaper than growth (PEG 0.81)
+
+  Stage      : Stage 2 (advancing)  (30wMA slope 3.52% over 8w, price 13.53% vs 30wMA, pos-in-52w-range 0.702)
+  Base       : depth 17.37%, 3d since 52w high, price 11.88% below base high (834.0)
+  RS vs bench: 3m 1.126 / 6m 1.016 / 12m 1.053  blend 1.031  improving: True
+  Trend tmpl : 8/8 checks  [PASS]
+  vs 50-DMA  : +12.71% (2.49 ATRs)
+  VCP        : none detected
+
+  Read:
+    - Stage 2 + full 8-point trend template
+
+  News (30d)  : 14 headlines | catalyst 0.15 | themes: none
+    [13-Dec] Banco Products (India) Ltd (BANCOINDIA) Financials: Income Statement, Balance Sheet and Cash Fl (TechGraph)
+    [23-Nov] Banco Products (India) Gears Up for Q3 Reveal on 12th Feb - Univest (Univest)
+    [22-Nov] Why Is Banco Products India Share Price Falling - Univest (Univest)
+    [22-Nov] Banco Products (India) Ltd Q1 FY27 Results Preview - Univest (Univest)
+
+  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
+    entry ~734.95  stop 651.85 (2.5 x ATR(14))  risk/share 83.1
+    size: 75 sh (~55,121 INR, 6,232 INR at risk)
+    trading lot 37 sh: partial 33% at 942.70 (2.5R), then trail daily close below 50-DMA
+    core lot    38 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
+
+NEWS RISK — 2 negative filing(s) in the last 90d. Read them before acting.
+========================================================================
+INDGN  [CONFIRMED]   as of 2026-12-16
+========================================================================
+  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
+  Conviction: 69/100 (coverage 100%)
+  Archetype: Turnaround
+    [  15] earnings_inflection        0.332  qtr PAT YoY +10%; decelerating (TTM -4% < 3y 16%); 1 consecutive quarter(s) above their year-ago level; sales +40% YoY, 9 quarters rising — earnings confirmed by the top line
+    [  25] rs_and_stage               0.788  RS percentile 84; TT 8/8, stage 2, VCP none
+    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
+    [  10] smart_money                0.876  FII 11.48->12.4% (+0.92pp); DII 8.06->15.82% (+7.76pp); both FII and DII accumulating; delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.947  deleveraging: debt 490 -> 157 Cr
+    [  15] catalyst                   0.618  lead: M&A/JV; 28 scoreable of 29 read across 15 distinct stories; events: M&A/JV, partnership; sentiment positive (8+/0-); 1 filtered (1 procedural) (news-based v0)
+    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
+    [   5] valuation_sanity           0.45  full price (PEG 2.44)
+
+  Stage      : Stage 2 (advancing)  (30wMA slope 7.79% over 8w, price 17.93% vs 30wMA, pos-in-52w-range 0.897)
+  Base       : depth 5.28%, 6d since 52w high, price 4.35% below base high (714.4)
+  RS vs bench: 3m 1.077 / 6m 1.239 / 12m 1.315  blend 1.269  improving: False
+  Trend tmpl : 8/8 checks  [PASS]
+  vs 50-DMA  : +7.65% (2.44 ATRs)
+  VCP        : none detected
+
+  Read:
+    - Stage 2 + full 8-point trend template
+
+  News (30d)  : 29 headlines | catalyst 0.618 | themes: none
+    [16-Dec] Indegene Limited Acquires Sisua Ltd for Up to GBP 2.65 Million - Multibagg AI (Multibagg AI)
+    [08-Dec] Indegene eyes mid-teens growth over next 3-5 years; expects AI to drive business expansion - CN (CNBC TV18)
+    [08-Dec] Indegene benefits from biotech funding recovery; pharma M&A activity offers fresh opportunities (CNBC TV18)
+    [19-Nov] Indegene joins C-CAMP, Imperial College initiative to deepen India-UK life sciences ties - The  (The Economic Times)
+
+  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
+    entry ~683.35  stop 633.67 (2.5 x ATR(14))  risk/share 49.68
+    size: 125 sh (~85,419 INR, 6,210 INR at risk)
+    trading lot 62 sh: partial 33% at 807.55 (2.5R), then trail daily close below 50-DMA
+    core lot    63 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
+
+NEWS RISK — 1 negative filing(s) in the last 90d. Read them before acting.
+========================================================================
+LUMAXTECH  [CONFIRMED]   as of 2026-12-16
+========================================================================
+  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
+  Conviction: 62/100 (coverage 100%)
+  Archetype: Hyper-growth
+    [  15] earnings_inflection        0.9  qtr PAT YoY +50%; accelerating (TTM 75% > 3y 43%); 9 consecutive quarter(s) above their year-ago level; sales +35% YoY, 9 quarters rising — earnings confirmed by the top line
+    [  25] rs_and_stage               0.818  RS percentile 92; TT 8/8, stage 2, VCP none
+    [   5] theme_tailwind             0.488  EV & auto electrification ranks 34/100 on heat across the 18 themes (theme map, price-derived)
+    [  10] smart_money                0.643  FII 8.0->8.89% (+0.89pp); DII 16.52->17.12% (+0.60pp); both FII and DII accumulating; delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.544  clean balance sheet
+    [  15] catalyst                   0.116  lead: news; 7 scoreable of 8 read across 4 distinct stories; events: none; sentiment neutral (0+/0-); 1 filtered (1 datapage); -0.004 from policy headwind on ev (pressure -0.03 from 1 government/regulatory event(s)): Centre bans export of unsorted waste, scrap of lithium-ion batteries (news-based v0)
+    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
+    [   5] valuation_sanity           0.7  reasonable for growth (PEG 1.04)
+
+  Stage      : Stage 2 (advancing)  (30wMA slope 9.25% over 8w, price 26.41% vs 30wMA, pos-in-52w-range 0.913)
+  Base       : depth 11.3%, 12d since 52w high, price 4.5% below base high (2537.8)
+  RS vs bench: 3m 1.096 / 6m 1.403 / 12m 1.648  blend 1.501  improving: False
+  Trend tmpl : 8/8 checks  [PASS]
+  vs 50-DMA  : +11.85% (2.74 ATRs)
+  VCP        : none detected
+
+  Read:
+    - Stage 2 + full 8-point trend template
+
+  News (30d)  : 8 headlines | catalyst 0.116 | themes: EV & auto electrification
+    [28-Nov] What Should Investors Do About Lumax Auto Technologies After The Recent Rally? - BusinessLine (BusinessLine)
+    [16-Dec] Lumax Auto Technologies (LUMAXTECH) 52 Week High Streak: 2nd Straight Session - Univest (Univest)
+    [26-Nov] Lumax Auto Technologies LUMAXTECH Non-Deal Roadshow Dec 2026 - Kalkine India (Kalkine India)
+    [21-Nov] Pros and Cons of Lumax Auto Technologies Share 2026 - Univest (Univest)
+
+  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
+    entry ~2423.6  stop 2189.14 (2.5 x ATR(14))  risk/share 234.46
+    size: 26 sh (~63,014 INR, 6,096 INR at risk)
+    trading lot 13 sh: partial 33% at 3009.76 (2.5R), then trail daily close below 50-DMA
+    core lot    13 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
+
+========================================================================
+LMW  [CONFIRMED]   as of 2026-12-16
+========================================================================
+  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
+  Conviction: 61/100 (coverage 100%)
+  Archetype: (no archetype — see the Sectors tab for its theme)
+    [  15] earnings_inflection        0.834  qtr PAT YoY +73%; accelerating (TTM 77% > 3y -32%); 3 consecutive quarter(s) above their year-ago level; sales +38% YoY, 3 quarters rising — earnings confirmed by the top line
+    [  25] rs_and_stage               0.758  RS percentile 77; TT 8/8, stage 2, VCP none
+    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
+    [  10] smart_money                0.472  FII 5.47->5.41% (-0.06pp); DII 9.77->9.49% (-0.28pp); little institutional movement either way; delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.76  clean balance sheet
+    [  15] catalyst                   0.284  lead: news; 11 scoreable of 14 read across 10 distinct stories; events: none; sentiment positive (2+/0-); 3 filtered (1 datapage, 2 fluff) (news-based v0)
+    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
+    [   5] valuation_sanity           0.05  froth: P/E 95 on established earnings
+
+  Stage      : Stage 2 (advancing)  (30wMA slope 5.75% over 8w, price 9.76% vs 30wMA, pos-in-52w-range 0.822)
+  Base       : depth 23.99%, 83d since 52w high, price 7.28% below base high (20151.0)
+  RS vs bench: 3m 0.984 / 6m 1.106 / 12m 1.282  blend 1.176  improving: False
+  Trend tmpl : 8/8 checks  [PASS]
+  vs 50-DMA  : +9.11% (2.74 ATRs)
+  VCP        : none detected
+
+  Read:
+    - Stage 2 + full 8-point trend template
+
+  News (30d)  : 14 headlines | catalyst 0.284 | themes: none
+    [16-Dec] LMW Share Price Slides as Textile Machinery Context Matters - Univest (Univest)
+    [08-Dec] LMW Limited (NSE:LMW): What Is the SEBI Special Window for Physical Securities Transfer? - Kalk (Kalkine India)
+    [07-Dec] LMW honored with ‘Titan of Textile Engineering’ award at India ITME 2026 - Textile Today (Textile Today)
+    [04-Dec] LMW Limited (NSE:LMW) Senior Management Change Dec 2026 - Kalkine India (Kalkine India)
+
+  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
+    entry ~18685.0  stop 17260.36 (2.5 x ATR(14))  risk/share 1424.64
+    size: 4 sh (~74,740 INR, 5,699 INR at risk)
+    trading lot 2 sh: partial 33% at 22246.61 (2.5R), then trail daily close below 50-DMA
+    core lot    2 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
+
+========================================================================
+FINEORG  [CONFIRMED]   as of 2026-12-16
+========================================================================
+  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
+  Conviction: 57/100 (coverage 100%)
+  Archetype: (no archetype — see the Sectors tab for its theme)
+    [  15] earnings_inflection        0.7  qtr PAT YoY +39%; accelerating (TTM 20% > 3y -13%); 3 consecutive quarter(s) above their year-ago level; sales +22% YoY, 9 quarters rising — earnings confirmed by the top line
+    [  25] rs_and_stage               0.789  RS percentile 85; TT 8/8, stage 2, VCP none
+    [   5] theme_tailwind             0.427  Specialty chemicals & China+1 ranks 25/100 on heat across the 18 themes (theme map, price-derived)
+    [  10] smart_money                0.382  FII 4.43->4.56% (+0.13pp); DII 11.8->10.26% (-1.54pp); little institutional movement either way; delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.604  debt rising fast (+4300% over 3y)
+    [  15] catalyst                   0.15  lead: news; 16 scoreable of 19 read across 5 distinct stories; events: none; sentiment negative (2+/14-); 3 filtered (1 datapage, 1 listicle, 1 procedural) (news-based v0)
+    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
+    [   5] valuation_sanity           0.55  P/E 40, growth context missing
+
+  Stage      : Stage 2 (advancing)  (30wMA slope 5.59% over 8w, price 19.61% vs 30wMA, pos-in-52w-range 0.845)
+  Base       : depth 7.31%, 3d since 52w high, price 6.61% below base high (6727.0)
+  RS vs bench: 3m 1.098 / 6m 1.166 / 12m 1.453  blend 1.28  improving: False
+  Trend tmpl : 8/8 checks  [PASS]
+  vs 50-DMA  : +12.88% (3.19 ATRs)
+  VCP        : none detected
+
+  Read:
+    - Stage 2 + full 8-point trend template
+
+  News (30d)  : 19 headlines | catalyst 0.15 | themes: Specialty chemicals & China+1
+    [20-Nov] Fine Organic Industries Share Price Today: Sector Context - Univest (Univest)
+    [20-Nov] Fine Organic Industries Q2 Results FY27: PAT Jumps 40.14% - Univest (Univest)
+    [23-Nov] Galaxy Surfactants vs Fine Organic Industries vs Camlin Fine - Univest (Univest)
+    [22-Nov] Fine Organic Industries Share Price Falling - Univest (Univest)
+
+  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
+    entry ~6282.5  stop 5721.61 (2.5 x ATR(14))  risk/share 560.89
+    size: 11 sh (~69,108 INR, 6,170 INR at risk)
+    trading lot 5 sh: partial 33% at 7684.73 (2.5R), then trail daily close below 50-DMA
+    core lot    6 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
+
+========================================================================
+MMFL  [CONFIRMED]   as of 2026-12-16
+========================================================================
+  >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
+  Conviction: 55/100 (coverage 100%)
+  Archetype: (no archetype — see the Sectors tab for its theme)
+    [  15] earnings_inflection        0.887  qtr PAT YoY +133%; accelerating (TTM 39% > 3y -8%); 3 consecutive quarter(s) above their year-ago level; sales +43% YoY, 4 quarters rising — earnings confirmed by the top line
+    [  25] rs_and_stage               0.832  RS percentile 96; TT 8/8, stage 2, VCP none
+    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
+    [  10] smart_money                0.49  FII 1.74->3.1% (+1.36pp); DII 8.55->7.41% (-1.14pp); foreign accumulation into domestic distribution (legs disagree — domestic weighted higher); delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.428  D/E 1.02; equity capital +100% over 3y — check bonus/split vs genuine dilution
+    [  15] catalyst                   0.0  lead: news; 3 scoreable of 6 read across 1 distinct stories; events: none; sentiment neutral (0+/0-); 3 filtered (1 datapage, 2 price_move) (news-based v0)
+    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
+    [   5] valuation_sanity           0.55  P/E 25, growth context missing
+
+  Stage      : Stage 2 (advancing)  (30wMA slope 9.36% over 8w, price 25.06% vs 30wMA, pos-in-52w-range 0.924)
+  Base       : depth 5.28%, 1d since 52w high, price 4.07% below base high (749.7)
+  RS vs bench: 3m 1.091 / 6m 1.425 / 12m 2.073  blend 1.684  improving: False
+  Trend tmpl : 8/8 checks  [PASS]
+  vs 50-DMA  : +19.89% (3.24 ATRs)
+  VCP        : none detected
+
+  Read:
+    - Stage 2 + full 8-point trend template
+
+  News (30d)  : 6 headlines | catalyst 0.0 | themes: none
+    [21-Nov] MM Forgings Ltd. Share Price, Valuation and 52-Week High - Univest (Univest)
+    [15-Dec] 75% returns in 2026! Ramkrishna Forgings shares hit 52-week high with 7% intraday jump | Will r (Livemint)
+    [20-Nov] MM Forgings Share Price Rise: Up 19.99% at Rs 630.45 Today - Univest (Univest)
 
   Entry plan : SKIP — ATR stop would be 12.8% wide — beyond the 12.0% hard cap; setup is untradeably volatile (Design Law #7: skip, don't clamp)
 
-!! EPISODIC PIVOT — gap +8.1% on 9.3x volume (2026-12-15). Event stop = gap-day low 456.5. Check the news radar for the catalyst.
 ========================================================================
-HLEGLAS  [CONFIRMED]   as of 2026-12-15
+PANAMAPET  [CONFIRMED]   as of 2026-12-16
+========================================================================
+  >> CONFIRMED, AWAITING TRIGGER: Stage 2 + trend template, VCP base live — watch the pivot 469.95 for a volume breakout (not yet a backtested entry)
+  Conviction: 66/100 (coverage 100%)
+  Archetype: (no archetype — see the Sectors tab for its theme)
+    [  15] earnings_inflection        0.887  qtr PAT YoY +200%; accelerating (TTM 255% > 3y -3%); 3 consecutive quarter(s) above their year-ago level; sales +123% YoY, 6 quarters rising — earnings confirmed by the top line
+    [  25] rs_and_stage               0.947  RS percentile 87; TT 8/8, stage 2, VCP live
+    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
+    [  10] smart_money                0.432  FII 11.29->11.13% (-0.16pp); DII 0.67->0.01% (-0.66pp); little institutional movement either way; delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.469  debt rising fast (+231% over 3y); negative operating cash flow
+    [  15] catalyst                   0.474  lead: capex/investment (Rs105 Cr); 21 scoreable of 21 read across 6 distinct stories; events: buyback/bonus, capex/investment; sentiment positive (14+/0-) (news-based v0)
+    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
+    [   5] valuation_sanity           0.55  P/E 4, growth context missing
+
+  Stage      : Stage 2 (advancing)  (30wMA slope 9.98% over 8w, price 2.54% vs 30wMA, pos-in-52w-range 0.624)
+  Base       : depth 32.45%, 88d since 52w high, price 23.22% below base high (599.6)
+  RS vs bench: 3m 0.92 / 6m 1.119 / 12m 1.657  blend 1.334  improving: False
+  Trend tmpl : 8/8 checks  [PASS]
+  vs 50-DMA  : +0.63% (0.17 ATRs)
+  VCP        : live valid base
+
+  Read:
+    - Stage 2 + full 8-point trend template
+    - live VCP base — watch the pivot for a fresh trigger
+
+  News (30d)  : 21 headlines | catalyst 0.474 | themes: none
+    [03-Dec] Panama Petrochem Buyback 2026: Rs 105 Crore Open Market Plan - Kalkine India (Kalkine India)
+    [07-Dec] Panama Petrochem standalone profit reaches Rs 369.11 crore - Multibagg AI (Multibagg AI)
+    [03-Dec] Panama Petrochem announces Rs 105 crore share buyback at Rs 570 per share; shares fall 2.5% - M (Moneycontrol.com)
+    [21-Nov] Panama Petrochem Q2 FY27: Date and Expectations - Univest (Univest)
+
+  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
+    entry ~460.4  stop 416.94 (2.5 x ATR(14))  risk/share 43.46
+    size: 143 sh (~65,837 INR, 6,215 INR at risk)
+    trading lot 71 sh: partial 33% at 569.06 (2.5R), then trail daily close below 50-DMA
+    core lot    72 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
+
+NEWS RISK — 2 negative filing(s) in the last 90d. Read them before acting.
+========================================================================
+DIFFNKG  [CONFIRMED]   as of 2026-12-16
+========================================================================
+  >> CONFIRMED, AWAITING TRIGGER: Stage 2 + trend template, VCP base live — watch the pivot 501.0 for a volume breakout (not yet a backtested entry)
+  Conviction: 70/100 (coverage 100%)
+  Archetype: (no archetype — see the Sectors tab for its theme)
+    [  15] earnings_inflection        0.86  qtr PAT YoY +30%; accelerating (TTM 37% > 3y 31%); 8 consecutive quarter(s) above their year-ago level; sales +50% YoY, 8 quarters rising — earnings confirmed by the top line
+    [  25] rs_and_stage               0.96  RS percentile 90; TT 8/8, stage 2, VCP live
+    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
+    [  10] smart_money                0.758  FII 0.14->1.18% (+1.04pp); DII 6.8->8.45% (+1.65pp); both FII and DII accumulating; delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.681  equity capital +32% over 3y — check bonus/split vs genuine dilution
+    [  15] catalyst                   0.15  lead: news; 9 scoreable of 9 read across 4 distinct stories; events: none; sentiment neutral (0+/0-) (news-based v0)
+    [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
+    [   5] valuation_sanity           0.95  P/E 31 cheaper than growth (PEG 1.00)
+
+  Stage      : Stage 2 (advancing)  (30wMA slope 9.4% over 8w, price 16.0% vs 30wMA, pos-in-52w-range 0.866)
+  Base       : depth 26.01%, 70d since 52w high, price 7.83% below base high (519.9)
+  RS vs bench: 3m 1.01 / 6m 1.202 / 12m 1.71  blend 1.405  improving: False
+  Trend tmpl : 8/8 checks  [PASS]
+  vs 50-DMA  : +11.55% (2.7 ATRs)
+  VCP        : live valid base
+
+  Read:
+    - Stage 2 + full 8-point trend template
+    - live VCP base — watch the pivot for a fresh trigger
+
+  News (30d)  : 9 headlines | catalyst 0.15 | themes: none
+    [08-Dec] Diffusion Engineers NSE:DIFFNKG Plant Visit Analysts Dec 2026 - Kalkine India (Kalkine India)
+    [21-Nov] Diffusion Engineers Ltd. Share Price Fall and Valuation - Univest (Univest)
+    [21-Nov] Diffusion Engineers Q1 FY27 Results Preview - Univest (Univest)
+    [09-Dec] Diffusion Engineers hosts Alpha Connect virtual conference Dec 9 - scanx.trade (scanx.trade)
+
+  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
+    entry ~479.2  stop 433.19 (2.5 x ATR(14))  risk/share 46.01
+    size: 135 sh (~64,692 INR, 6,211 INR at risk)
+    trading lot 67 sh: partial 33% at 594.22 (2.5R), then trail daily close below 50-DMA
+    core lot    68 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
+
+========================================================================
+GALAPREC  [CONFIRMED]   as of 2026-12-16
 ========================================================================
   >> CONFIRMED, NO VCP BASE: trend-following read only — no volume-breakout trigger; the +1.27R edge is not established for this entry
-  Conviction: 47/100 (coverage 100%)
-  Archetype: (no archetype — see the Sectors tab for its theme)
-    [  15] earnings_inflection        0.273  qtr PAT YoY +14%; decelerating (TTM -30% < 3y -8%); 1 consecutive quarter(s) above their year-ago level; sales -1% YoY — earnings improving on roughly flat sales, so the gain is margin-led
-    [  25] rs_and_stage               0.736  RS percentile 71; TT 8/8, stage 2, VCP none
-    [   5] theme_tailwind             0.3  no cross-industry theme covers this name (theme map, price-derived)
-    [  10] smart_money                0.495  FII 2.14->1.6% (-0.54pp); DII 4.48->4.78% (+0.30pp); domestic accumulation into foreign distribution (legs disagree — domestic weighted higher); delivery % unavailable for this symbol; bulk/block deals not yet wired in
-    [  20] financial_strength_trend   0.584  clean balance sheet
-    [  15] catalyst                   0.12  lead: news; 7 scoreable of 9 read across 5 distinct stories; events: management exit; sentiment neutral (1+/1-); 2 filtered (2 datapage) (news-based v0)
+  Conviction: 67/100 (coverage 100%)
+  Archetype: Turnaround
+    [  15] earnings_inflection        0.7  qtr PAT YoY +38%; decelerating (TTM 32% < 3y 33%); 7 consecutive quarter(s) above their year-ago level; sales +32% YoY, 9 quarters rising — earnings confirmed by the top line
+    [  25] rs_and_stage               0.822  RS percentile 93; TT 8/8, stage 2, VCP none
+    [   5] theme_tailwind             0.556  Industrial capex & machinery ranks 44/100 on heat across the 18 themes (theme map, price-derived)
+    [  10] smart_money                0.539  FII 1.32->1.26% (-0.06pp); DII 4.98->5.51% (+0.53pp); little institutional movement either way; delivery % unavailable for this symbol; bulk/block deals not yet wired in
+    [  20] financial_strength_trend   0.871  deleveraging: debt 57 -> 33 Cr; equity capital +30% over 3y — check bonus/split vs genuine dilution
+    [  15] catalyst                   0.206  lead: news; 7 scoreable of 11 read across 4 distinct stories; events: expansion; sentiment neutral (1+/0-); 4 filtered (1 datapage, 2 price_move, 1 procedural) (news-based v0)
     [   5] governance                 0.7  no pledge flagged by the source (not a verified zero — screener.in only reports pledge when material); adverse-filing check (auditor exit, modified opinion, pledge, regulatory action) shown separately on this card; related-party exposure is NOT checked — no free source publishes it as structured data
-    [   5] valuation_sanity           0.25  P/E 82 — expensive
+    [   5] valuation_sanity           0.7  reasonable for growth (PEG 1.34)
 
-  Stage      : Stage 2 (advancing)  (30wMA slope 7.24% over 8w, price 19.16% vs 30wMA, pos-in-52w-range 0.957)
-  Base       : depth 37.42%, 89d since 52w high, price 2.07% below base high (485.0)
-  RS vs bench: 3m 1.061 / 6m 1.13 / 12m 1.065  blend 1.104  improving: False
+  Stage      : Stage 2 (advancing)  (30wMA slope 10.68% over 8w, price 26.83% vs 30wMA, pos-in-52w-range 0.94)
+  Base       : depth 17.82%, 1d since 52w high, price 3.2% below base high (1436.4)
+  RS vs bench: 3m 1.262 / 6m 1.245 / 12m 1.994  blend 1.545  improving: True
   Trend tmpl : 8/8 checks  [PASS]
-  vs 50-DMA  : +14.82% (3.35 ATRs)
+  vs 50-DMA  : +21.86% (3.42 ATRs)
   VCP        : none detected
 
   Read:
     - Stage 2 + full 8-point trend template
 
-  News (30d)  : 9 headlines | catalyst 0.12 | themes: none
-    !! RED FLAG: 'management exit' [single low-tier source]: HLE Glascoat CFO Amit Kalra resigns effective November 30, 2026 - scanx.trade
-    [01-Dec] HLE Glascoat Upper Circuit Today: Price, Data and Peers - Univest (Univest)
-    [23-Nov] HLE Glascoat Share Price Today: 8.57% Rise, Key Analysis - Univest (Univest)
-    [30-Nov] HLE Glascoat CFO Amit Kalra resigns effective November 30, 2026 - scanx.trade (scanx.trade)
-    [20-Nov] HLE Glascoat Q2 Results FY27: PAT Up 14.76% to Rs 16.02 Cr - Univest (Univest)
+  News (30d)  : 11 headlines | catalyst 0.206 | themes: Industrial capex & machinery
+    [15-Dec] Gala Precision Engineering shares pop 16% in biggest 1-day rise in 10 months; what's behind the (Livemint)
+    [25-Nov] Gala Precision Engineering: Disc Springs Led 49% FY2026 Mix - Multibagg AI (Multibagg AI)
+    [20-Nov] Gala Precision Engineering Q2 Results FY27 Preview - Univest (Univest)
+    [04-Dec] Gala Precision Q2FY27 Results: Net profit up 26%, capacity expansion outlined - scanx.trade (scanx.trade)
 
-  Entry plan (two-lot, RISK x0.5 — defensive regime, sizing halved):
-    entry ~474.95  stop 429.21 (2.5 x ATR(14))  risk/share 45.74
-    size: 136 sh (~64,593 INR, 6,221 INR at risk)
-    trading lot 68 sh: partial 33% at 589.30 (2.5R), then trail daily close below 50-DMA
-    core lot    68 sh: exit ONLY on weekly close below the 150-day SMA (~30-week MA) — this lot is allowed to become the multibagger
+  Entry plan : SKIP — ATR stop would be 13.1% wide — beyond the 12.0% hard cap; setup is untradeably volatile (Design Law #7: skip, don't clamp)
 
 ```
+
+## Paper book (analyst-driven)
+
+- **PAPER**: SAREGAMA — STOP HIT at 550.20 (low 537.15) — exit all remaining shares

@@ -1,15 +1,15 @@
 {
  "ok": true,
- "generated": "2026-12-15T10:59:53",
+ "generated": "2026-12-16T20:03:01",
  "window_days": 45,
  "half_life_days": 21.0,
- "headlines_read": 8496,
+ "headlines_read": 8741,
  "policy_hits": 5,
  "stories": 5,
  "themes": {
   "datacentre": {
-   "pressure": 0.103,
-   "pos_flow": 0.0801,
+   "pressure": 0.099,
+   "pos_flow": 0.0775,
    "neg_flow": 0.0,
    "n_scored": 1,
    "n_attn": 0,
@@ -29,13 +29,13 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.0801
+     "weight": 0.0775
     }
    ]
   },
   "renewables": {
-   "pressure": 0.088,
-   "pos_flow": 0.0686,
+   "pressure": 0.083,
+   "pos_flow": 0.0642,
    "neg_flow": 0.0,
    "n_scored": 1,
    "n_attn": 0,
@@ -55,14 +55,14 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.0686
+     "weight": 0.0642
     }
    ]
   },
   "ev": {
-   "pressure": -0.033,
+   "pressure": -0.031,
    "pos_flow": 0.0,
-   "neg_flow": 0.0363,
+   "neg_flow": 0.034,
    "n_scored": 1,
    "n_attn": 0,
    "top": [
@@ -81,7 +81,7 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.0363
+     "weight": 0.034
     }
    ]
   },
@@ -118,7 +118,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0801
+   "weight": 0.0775
   },
   {
    "title": "Sembcorp Green Infra IPO: Temasek-backed renewable energy company gets SEBI nod for  ₹3,750 crore public issue",
@@ -135,7 +135,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0686
+   "weight": 0.0642
   },
   {
    "title": "Mangaluru’s Zupple Labs get DRDO mandate to develop blockchain evaluation standards",
@@ -152,7 +152,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0488
+   "weight": 0.0472
   },
   {
    "title": "Centre bans export of unsorted waste, scrap of lithium-ion batteries",
@@ -169,7 +169,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0363
+   "weight": 0.034
   },
   {
    "title": "1,000 extra trains between Delhi, Mumbai, Kolkata and Chennai to ease waiting lists, Railway ministry plans four parallel tracks on 7 major corridors",
@@ -186,7 +186,7 @@
    "hedged": true,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0318
+   "weight": 0.0298
   }
  ]
 }
