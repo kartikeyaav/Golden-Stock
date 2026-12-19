@@ -1,4 +1,4 @@
-# Penny / nano-cap screen — 2026-12-16 16:21
+# Penny / nano-cap screen — 2026-12-19 10:37
 
 **Research surface. Zero capital. Not backtested.** The main system's
 evidence (+1.67R, walk-forward, 13 rejected overlays) says nothing about
@@ -6,7 +6,7 @@ this screen. Every name below is journaled to `journal/penny_journal.csv`
 so the question 'does this add anything?' gets an out-of-sample answer
 instead of an argument.
 
-Universe: 178 names that survived the hard tradability gates
+Universe: 174 names that survived the hard tradability gates
 (EQ series only · no GSM/ASM · band >= 10% · liquidity + circuit floors ·
 listed >= 1 year). Rejects and their reasons: `penny_excluded.csv`.
 
@@ -21,91 +21,55 @@ the one that means genuinely small. Read the MCAP rows first.
 
 | # | Symbol | Arm | Score | Cov | Stage | RS | Turnover | Cap | Archetype | Risk flags |
 |--:|--------|-----|------:|----:|-------|---:|---------:|----:|-----------|-----------|
-| 1 | **ESAFSFB** | PRICE | 79 | 90% | WATCH | 93 | Rs4.87 Cr | — | Turnaround (margin-confirmed) | — |
-| 2 | **MAGADSUGAR** | MCAP | 74 | 90% | CONFIRMED | 87 | Rs0.68 Cr | — | Turnaround (margin-confirmed) + Deleveraging + Momentum | — |
-| 3 | **PNBGILTS** | PRICE | 73 | 90% | WATCH | 68 | Rs6.04 Cr | — | Turnaround (margin-confirmed) | — |
-| 4 | **SCPL** | MCAP | 73 | 90% | EXTENDED | 100 | Rs1.50 Cr | — | — | — |
-| 5 | **EMKAY** | MCAP | 70 | 100% | CONFIRMED | 62 | Rs0.91 Cr | Rs740 Cr | Hyper-growth + Momentum | — |
-| 6 | **BALAJITELE** | PRICE | 68 | 100% | WATCH | 69 | Rs1.06 Cr | Rs1197 Cr | Turnaround (margin-confirmed) + Hyper-growth + Deleveraging | — |
-| 7 | **CONFIPET** | PRICE | 68 | 100% | WATCH | 85 | Rs15.62 Cr | Rs1903 Cr | Hyper-growth | — |
-| 8 | **HITECH** | PRICE | 66 | 100% | BROKEN | 51 | Rs5.96 Cr | Rs1607 Cr | Hyper-growth | — |
-| 9 | **MANALIPETC** | PRICE | 66 | 100% | WATCH | 74 | Rs1.75 Cr | Rs1111 Cr | Hyper-growth | — |
-| 10 | **AMBIKCO** | MCAP | 66 | 90% | ANTICIPATION | 77 | Rs1.52 Cr | — | Deleveraging | — |
-| 11 | **JAGRAN** | PRICE | 64 | 100% | ANTICIPATION | 71 | Rs1.23 Cr | Rs1403 Cr | Deleveraging | — |
-| 12 | **TPLPLASTEH** | PRICE+MCAP | 63 | 100% | WATCH | 86 | Rs1.10 Cr | Rs608 Cr | Hyper-growth | — |
-| 13 | **ANDHRSUGAR** | PRICE | 62 | 100% | BROKEN | 72 | Rs2.42 Cr | Rs1096 Cr | Deleveraging | — |
-| 14 | **MOL** | PRICE | 61 | 100% | WATCH | 63 | Rs2.00 Cr | Rs1286 Cr | — | — |
-| 15 | **GATEWAY** | PRICE | 60 | 100% | WATCH | 68 | Rs4.43 Cr | Rs2866 Cr | — | — |
-| 16 | **JTLIND** | PRICE | 60 | 100% | BROKEN | 72 | Rs16.64 Cr | Rs2620 Cr | Hyper-growth | — |
-| 17 | **MAXIND** | MCAP | 60 | 100% | WATCH | 52 | Rs0.76 Cr | Rs841 Cr | Hyper-growth | 1 |
-| 18 | **DWARKESH** | PRICE+MCAP | 60 | 100% | WATCH | 81 | Rs2.46 Cr | Rs927 Cr | Deleveraging | — |
-| 19 | **GEOJITFSL** | PRICE | 59 | 100% | BROKEN | 78 | Rs2.62 Cr | Rs2135 Cr | Deleveraging | — |
-| 20 | **LIBERTSHOE** | MCAP | 59 | 100% | WATCH | 74 | Rs1.10 Cr | Rs412 Cr | — | — |
+| 1 | **ESAFSFB** | PRICE | 79 | 90% | WATCH | 92 | Rs4.01 Cr | — | Turnaround (margin-confirmed) | — |
+| 2 | **AMANTA** | MCAP | 77 | 90% | CONFIRMED | 96 | Rs2.77 Cr | — | Momentum | — |
+| 3 | **MODIS** | MCAP | 76 | 100% | CONFIRMED | 90 | Rs1.85 Cr | Rs850 Cr | Hyper-growth + Momentum | — |
+| 4 | **PNBGILTS** | PRICE | 74 | 90% | WATCH | 72 | Rs5.76 Cr | — | Turnaround (margin-confirmed) | — |
+| 5 | **SUBEXLTD** | PRICE | 74 | 100% | CONFIRMED | 99 | Rs13.33 Cr | Rs1192 Cr | Momentum | — |
+| 6 | **KESORAMIND** | PRICE+MCAP | 72 | 100% | WATCH | 84 | Rs1.17 Cr | Rs400 Cr | Turnaround (margin-confirmed) + Deleveraging | — |
+| 7 | **EMKAY** | MCAP | 70 | 100% | CONFIRMED | 65 | Rs0.98 Cr | Rs740 Cr | Hyper-growth + Momentum | — |
+| 8 | **CONFIPET** | PRICE | 70 | 100% | WATCH | 86 | Rs7.63 Cr | Rs1903 Cr | Hyper-growth | — |
+| 9 | **TIRUPATIFL** | PRICE | 70 | 90% | WATCH | 98 | Rs3.05 Cr | — | — | — |
+| 10 | **NIVABUPA** | PRICE | 69 | 90% | ANTICIPATION | 60 | Rs3.66 Cr | — | — | — |
+| 11 | **KAMDHENU** | PRICE | 68 | 100% | CONFIRMED | 92 | Rs2.64 Cr | Rs1074 Cr | Hyper-growth + Momentum | — |
+| 12 | **ORICONENT** | PRICE+MCAP | 68 | 100% | ANTICIPATION | 72 | Rs3.61 Cr | Rs894 Cr | Hyper-growth + Deleveraging | — |
+| 13 | **ARIES** | MCAP | 67 | 100% | CONFIRMED | 94 | Rs0.65 Cr | Rs667 Cr | Momentum | — |
+| 14 | **BALAJITELE** | PRICE | 67 | 100% | WATCH | 70 | Rs1.13 Cr | Rs1104 Cr | Turnaround (margin-confirmed) + Hyper-growth + Deleveraging | — |
+| 15 | **MOLDTECH** | PRICE+MCAP | 67 | 100% | WATCH | 75 | Rs0.68 Cr | Rs423 Cr | Hyper-growth + Deleveraging | — |
+| 16 | **MANALIPETC** | PRICE | 66 | 100% | BROKEN | 77 | Rs2.49 Cr | Rs1111 Cr | Hyper-growth | — |
+| 17 | **MGEL** | PRICE+MCAP | 66 | 100% | CONFIRMED | 91 | Rs0.99 Cr | Rs684 Cr | Hyper-growth + Momentum | 1 |
+| 18 | **TPLPLASTEH** | PRICE+MCAP | 66 | 100% | WATCH | 82 | Rs1.43 Cr | Rs608 Cr | Hyper-growth | — |
+| 19 | **HITECH** | PRICE | 66 | 100% | BROKEN | 54 | Rs4.25 Cr | Rs1607 Cr | Hyper-growth | — |
+| 20 | **UNITEDPOLY** | PRICE | 64 | 100% | CONFIRMED | 98 | Rs1.02 Cr | Rs1389 Cr | Momentum | — |
 
-## Not assessed (73)
-
-Their screener.in page carried no readable financials, so **none of
-the survival vetoes could run** — no pledge check, no dilution check,
-no shell check. They are ranked below every assessed name and kept
-out of the journal, because an unexamined company is not a clean one.
-They heal automatically once the page parses (`scripts/heal_fundamentals_cache.py`).
-
-| Symbol | Arm | Stage | RS | What is missing |
-|--------|-----|-------|---:|-----------------|
-| SYNCOMF | PRICE | EXTENDED | 99 | fundamentals unreadable |
-| FILATEX | PRICE | CONFIRMED | 99 | fundamentals unreadable |
-| THOMASCOTT | MCAP | CONFIRMED | 86 | fundamentals unreadable |
-| IRISDOREME | PRICE+MCAP | CONFIRMED | 97 | fundamentals unreadable |
-| ALEMBICLTD | PRICE | CONFIRMED | 83 | fundamentals unreadable |
-| HMVL | PRICE+MCAP | CONFIRMED | 92 | fundamentals unreadable |
-| MIRZAINT | PRICE+MCAP | WATCH | 80 | fundamentals unreadable |
-| DCMSRIND | PRICE+MCAP | CONFIRMED | 96 | fundamentals unreadable |
-| RUSHIL | PRICE+MCAP | CONFIRMED | 76 | fundamentals unreadable |
-| ARIES | MCAP | CONFIRMED | 95 | fundamentals unreadable |
-| UYFINCORP | PRICE+MCAP | CONFIRMED | 98 | fundamentals unreadable |
-| ONWARDTEC | MCAP | WATCH | 92 | fundamentals unreadable |
-| MOREPENLAB | PRICE | WATCH | 98 | fundamentals unreadable |
-| MANINFRA | PRICE | WATCH | 57 | fundamentals unreadable |
-| PREMIERPOL | PRICE+MCAP | WATCH | 94 | fundamentals unreadable |
-| PROZONER | PRICE+MCAP | WATCH | 89 | fundamentals unreadable |
-| JINDWORLD | PRICE | WATCH | 83 | fundamentals unreadable |
-| RBZJEWEL | MCAP | WATCH | 82 | fundamentals unreadable |
-| ABINFRA | PRICE+MCAP | WATCH | 89 | fundamentals unreadable |
-| BANSWRAS | MCAP | ANTICIPATION | 64 | fundamentals unreadable |
-| TNPETRO | PRICE | WATCH | 85 | fundamentals unreadable |
-| DHARMAJ | MCAP | WATCH | 76 | fundamentals unreadable |
-| KAMATHOTEL | MCAP | WATCH | 79 | fundamentals unreadable |
-| INDORAMA | PRICE | WATCH | 96 | fundamentals unreadable |
-| VISAKAIND | PRICE+MCAP | BROKEN | 79 | fundamentals unreadable |
-
-## Vetoed (29) — capped at 25, momentum cannot outvote these
+## Vetoed (57) — capped at 25, momentum cannot outvote these
 
 | Symbol | Reason |
 |--------|--------|
-| PATELENG | promoter pledge 66.8% (> 10%) — the lender, not the promoter, decides when this stock gets sold |
-| MCLOUD | promoter pledge 59.0% (> 10%) — the lender, not the promoter, decides when this stock gets sold |
-| EASEMYTRIP | promoter pledge 25.8% (> 10%) — the lender, not the promoter, decides when this stock gets sold; share capital up 125% in 3 years — serial issuance di |
-| RTNPOWER | promoter pledge 43.1% (> 10%) — the lender, not the promoter, decides when this stock gets sold |
-| UTKARSHBNK | share capital up 62% in 3 years — serial issuance dilutes every rupee of future earnings |
+| SBC | promoter pledge 41.6% (> 10%) — the lender, not the promoter, decides when this stock gets sold |
+| DHANBANK | share capital up 56% in 3 years — serial issuance dilutes every rupee of future earnings |
+| ONEPOINT | promoter pledge 39.4% (> 10%) — the lender, not the promoter, decides when this stock gets sold |
+| UGROCAP | promoter holding only 2.88% and institutions hold just 9.1% — nobody with size is accountable for this company; share capital up 66% in 3 years — seri |
 | BAJAJHIND | promoter pledge 100.0% (> 10%) — the lender, not the promoter, decides when this stock gets sold; share capital up 93% in 3 years — serial issuance di |
 | GRMOVER | share capital up 242% in 3 years — serial issuance dilutes every rupee of future earnings |
-| JISLJALEQS | promoter pledge 40.8% (> 10%) — the lender, not the promoter, decides when this stock gets sold |
-| ASIANTILES | share capital up 133% in 3 years — serial issuance dilutes every rupee of future earnings |
-| OMAXE | negative net worth (Rs-925 Cr) — accumulated losses have eaten the equity; recovery requires dilution |
-| ROTO | share capital up 217% in 3 years — serial issuance dilutes every rupee of future earnings |
-| DHANBANK | share capital up 56% in 3 years — serial issuance dilutes every rupee of future earnings |
-| JYOTISTRUC | share capital up 64% in 3 years — serial issuance dilutes every rupee of future earnings |
-| ONEPOINT | promoter pledge 39.4% (> 10%) — the lender, not the promoter, decides when this stock gets sold |
+| EASEMYTRIP | promoter pledge 25.8% (> 10%) — the lender, not the promoter, decides when this stock gets sold; share capital up 125% in 3 years — serial issuance di |
+| TEMBO | promoter pledge 40.6% (> 10%) — the lender, not the promoter, decides when this stock gets sold; share capital up 73% in 3 years — serial issuance dil |
 | SMCGLOBAL | share capital up 100% in 3 years — serial issuance dilutes every rupee of future earnings |
-| SCODATUBES | share capital up 5900% in 3 years — serial issuance dilutes every rupee of future earnings |
-| ALLCARGO | share capital up 52% in 3 years — serial issuance dilutes every rupee of future earnings |
-| UNIECOM | share capital up 83% in 3 years — serial issuance dilutes every rupee of future earnings |
-| STEELXIND | promoter pledge 100.0% (> 10%) — the lender, not the promoter, decides when this stock gets sold |
-| MTNL | negative net worth (Rs-31602 Cr) — accumulated losses have eaten the equity; recovery requires dilution |
-| NARMADA | share capital up 180% in 3 years — serial issuance dilutes every rupee of future earnings |
-| ZUARI | promoter pledge 27.6% (> 10%) — the lender, not the promoter, decides when this stock gets sold |
-| GREENPOWER | promoter pledge 100.0% (> 10%) — the lender, not the promoter, decides when this stock gets sold |
-| MAMATA | share capital up 733% in 3 years — serial issuance dilutes every rupee of future earnings |
+| JISLJALEQS | promoter pledge 40.8% (> 10%) — the lender, not the promoter, decides when this stock gets sold |
+| JYOTISTRUC | share capital up 64% in 3 years — serial issuance dilutes every rupee of future earnings |
+| ROTO | share capital up 217% in 3 years — serial issuance dilutes every rupee of future earnings |
+| DBREALTY | promoter pledge 32.6% (> 10%) — the lender, not the promoter, decides when this stock gets sold |
+| MCLOUD | promoter pledge 59.0% (> 10%) — the lender, not the promoter, decides when this stock gets sold |
+| SALSTEEL | share capital up 71% in 3 years — serial issuance dilutes every rupee of future earnings |
+| RTNPOWER | promoter pledge 43.1% (> 10%) — the lender, not the promoter, decides when this stock gets sold |
+| VIDYAWIRES | share capital up 425% in 3 years — serial issuance dilutes every rupee of future earnings |
+| PATELENG | promoter pledge 66.8% (> 10%) — the lender, not the promoter, decides when this stock gets sold |
+| SOLARWORLD | share capital up 13338% in 3 years — serial issuance dilutes every rupee of future earnings |
+| UTKARSHBNK | share capital up 62% in 3 years — serial issuance dilutes every rupee of future earnings |
+| REGAAL | share capital up 420% in 3 years — serial issuance dilutes every rupee of future earnings |
+| ASIANTILES | share capital up 133% in 3 years — serial issuance dilutes every rupee of future earnings |
+| GKENERGY | share capital up 4000% in 3 years — serial issuance dilutes every rupee of future earnings |
+| VIKRAN | promoter pledge 26.0% (> 10%) — the lender, not the promoter, decides when this stock gets sold; share capital up 7779% in 3 years — serial issuance d |
 | BLKASHYAP | promoter pledge 94.4% (> 10%) — the lender, not the promoter, decides when this stock gets sold |
 
 ---
