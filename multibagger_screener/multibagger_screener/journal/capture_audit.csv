@@ -615,3 +615,31 @@ audit_date,window,rank,symbol,window_return_pct,turnover_cr,classification,ident
 2026-12-11,6m,5,DIACABS,106.6,91.02,CAUGHT EARLY,True,VALIDATED VCP ENTRY,2026-06-12,201.91,107.8,107.8,1.0,2026-11-03,,already CONFIRMED entering the window; flagged with most of the move still ahead
 2026-12-11,6m,6,WELSPUNLIV,104.6,131.17,CAUGHT EARLY,True,CONFIRMED (watch pivot),2026-06-15,144.93,104.2,113.6,0.92,,,flagged with most of the move still ahead
 2026-12-11,6m,7,SUDEEPPHRM,103.4,31.28,TOO YOUNG,False,,,,,120.1,,,,<260 bars for most of the window — no base can form (EP is the only path; EP did not fire)
+2026-12-18,1w,1,BAJAJHCARE,39.7,404.83,EXTENDED / NO ENTRY,False,,,,,45.9,,,,in a straight-up run (EXTENDED) — deliberately not chased; the intended entry is an EXTENDED->pullback re-entry that never set up
+2026-12-18,1w,2,HLEGLAS,30.0,46.74,CAUGHT EARLY,True,VALIDATED VCP ENTRY + EPISODIC PIVOT,2026-12-14,431.8,28.9,36.7,0.79,2026-12-14,2026-12-15,flagged with most of the move still ahead
+2026-12-18,1w,3,SPAL,24.2,93.32,NO STRUCTURE,False,,,,,30.4,,,,never passed the Stage-2 8-point trend template — did not meet the mechanical uptrend gate
+2026-12-18,1w,4,XPROINDIA,22.7,109.25,NO STRUCTURE,False,,,,,29.4,,,,never passed the Stage-2 8-point trend template — did not meet the mechanical uptrend gate
+2026-12-18,1w,5,BLS,22.5,590.16,NO STRUCTURE,False,,,,,24.5,,,,never passed the Stage-2 8-point trend template — did not meet the mechanical uptrend gate
+2026-12-18,1w,6,UNICHEMLAB,22.1,328.12,EXTENDED / NO ENTRY,False,,,,,27.9,,,,in a straight-up run (EXTENDED) — deliberately not chased; the intended entry is an EXTENDED->pullback re-entry that never set up
+2026-12-18,1w,7,CENTUM,22.0,133.76,CAUGHT EARLY,True,CONFIRMED (watch pivot),2026-12-11,4316.1,22.5,22.5,1.0,,,already CONFIRMED entering the window; flagged with most of the move still ahead
+2026-12-18,1m,1,HUBTOWN,64.5,240.51,NO STRUCTURE,False,,,,,68.3,,,,never passed the Stage-2 8-point trend template — did not meet the mechanical uptrend gate
+2026-12-18,1m,2,EMUDHRA,62.5,29.07,NO STRUCTURE,False,,,,,88.9,,,,never passed the Stage-2 8-point trend template — did not meet the mechanical uptrend gate
+2026-12-18,1m,3,BAJAJHCARE,48.9,101.09,EXTENDED / NO ENTRY,False,,,,,55.5,,,,in a straight-up run (EXTENDED) — deliberately not chased; the intended entry is an EXTENDED->pullback re-entry that never set up
+2026-12-18,1m,4,NELCAST,45.6,55.88,CAUGHT EARLY,True,CONFIRMED (watch pivot),2026-11-23,153.02,43.1,52.5,0.82,,,flagged with most of the move still ahead
+2026-12-18,1m,5,ARIS,45.3,55.98,CAUGHT EARLY,True,CONFIRMED (watch pivot),2026-11-18,146.12,51.2,51.2,1.0,,,already CONFIRMED entering the window; flagged with most of the move still ahead
+2026-12-18,1m,6,GREAVESCOT,42.3,280.12,ALREADY FLAGGED,True,,,,,49.9,,,,"CONFIRMED before the window opened — on the radar the whole time, no fresh transition alert"
+2026-12-18,1m,7,KITEX,40.1,194.06,NO STRUCTURE,False,,,,,45.8,,,,never passed the Stage-2 8-point trend template — did not meet the mechanical uptrend gate
+2026-12-18,3m,1,NELCAST,93.0,26.67,CAUGHT,True,CONFIRMED (watch pivot),2026-11-23,153.02,43.1,102.1,0.42,,,flagged mid-move
+2026-12-18,3m,2,GREAVESCOT,92.2,149.75,CAUGHT EARLY,True,CONFIRMED (watch pivot),2026-09-28,230.4,73.5,102.5,0.72,,,flagged with most of the move still ahead
+2026-12-18,3m,3,CHEMPLASTS,92.0,37.1,EXTENDED / NO ENTRY,False,,,,,111.1,,,,in a straight-up run (EXTENDED) — deliberately not chased; the intended entry is an EXTENDED->pullback re-entry that never set up
+2026-12-18,3m,4,CUPID,67.1,654.68,CAUGHT EARLY,True,CONFIRMED (watch pivot),2026-09-18,265.0,79.2,79.2,1.0,,,already CONFIRMED entering the window; flagged with most of the move still ahead
+2026-12-18,3m,5,ARIS,59.2,35.44,CAUGHT EARLY,True,CONFIRMED (watch pivot),2026-10-05,140.24,57.6,65.7,0.88,,,flagged with most of the move still ahead
+2026-12-18,3m,6,MANAKCOAT,58.5,29.17,CAUGHT EARLY,True,CONFIRMED (watch pivot),2026-11-04,150.93,41.8,65.6,0.64,,,flagged with most of the move still ahead
+2026-12-18,3m,7,ICIL,58.2,48.81,CAUGHT EARLY,True,CONFIRMED (watch pivot),2026-09-18,447.35,63.0,63.0,1.0,,,already CONFIRMED entering the window; flagged with most of the move still ahead
+2026-12-18,6m,1,CUPID,150.3,688.58,CAUGHT EARLY,True,CONFIRMED (watch pivot),2026-07-22,206.9,129.6,168.5,0.77,,,flagged with most of the move still ahead
+2026-12-18,6m,2,ATHERENERG,126.4,577.41,CAUGHT EARLY,True,CONFIRMED (watch pivot),2026-06-19,971.7,131.9,131.9,1.0,,,already CONFIRMED entering the window; flagged with most of the move still ahead
+2026-12-18,6m,3,TFCILTD,126.4,155.56,CAUGHT EARLY,True,CONFIRMED (watch pivot),2026-07-14,80.53,119.7,138.6,0.86,,,flagged with most of the move still ahead
+2026-12-18,6m,4,SSWL,107.2,72.42,CAUGHT EARLY,True,CONFIRMED (watch pivot),2026-08-20,304.8,93.2,157.0,0.59,,,flagged with most of the move still ahead
+2026-12-18,6m,5,DIACABS,99.3,86.93,CAUGHT EARLY,True,VALIDATED VCP ENTRY,2026-06-19,209.24,105.3,105.3,1.0,2026-11-03,,already CONFIRMED entering the window; flagged with most of the move still ahead
+2026-12-18,6m,6,LAURUSLABS,92.5,490.0,CAUGHT EARLY,True,CONFIRMED (watch pivot),2026-07-07,1477.4,92.6,101.4,0.91,,,already CONFIRMED entering the window; flagged with most of the move still ahead
+2026-12-18,6m,7,SIGMAADV,92.5,23.74,CAUGHT EARLY,True,CONFIRMED (watch pivot),2026-07-08,531.5,119.2,121.9,0.98,,,flagged with most of the move still ahead
