@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20 10:51",
+ "generated": "2026-12-21 20:07",
  "n_checked": 1003,
  "n_flagged": 76,
- "asm_total": 159,
+ "asm_total": 154,
  "syms": {
   "AEGISVOPAK": {
    "flags": [
@@ -92,7 +92,7 @@
    "flags": [
     {
      "code": "ASM",
-     "detail": "LT Stage III",
+     "detail": "LT Stage II",
      "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
     },
     {
@@ -351,11 +351,6 @@
   "GREAVESCOT": {
    "flags": [
     {
-     "code": "ASM",
-     "detail": "ST Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    },
-    {
      "code": "BAND 10%",
      "detail": "10% circuit band",
      "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
@@ -363,7 +358,7 @@
    ],
    "band": 10.0,
    "series": "EQ",
-   "worst": "ASM"
+   "worst": "BAND 10%"
   },
   "HAPPYFORGE": {
    "flags": [
@@ -859,18 +854,6 @@
    "series": "EQ",
    "worst": "ASM"
   },
-  "ANTELOPUS": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "LT Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
-  },
   "SPORTKING": {
    "flags": [
     {
@@ -895,6 +878,18 @@
    "series": "EQ",
    "worst": "BAND 10%"
   },
+  "HUBTOWN": {
+   "flags": [
+    {
+     "code": "ASM",
+     "detail": "LT Stage I",
+     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
+    }
+   ],
+   "band": 20.0,
+   "series": "EQ",
+   "worst": "ASM"
+  },
   "VERANDA": {
    "flags": [
     {
@@ -915,6 +910,11 @@
   "HLEGLAS": {
    "flags": [
     {
+     "code": "ASM",
+     "detail": "ST Stage I",
+     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
+    },
+    {
      "code": "BAND 5%",
      "detail": "5% circuit band",
      "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
@@ -922,7 +922,7 @@
    ],
    "band": 5.0,
    "series": "EQ",
-   "worst": "BAND 5%"
+   "worst": "ASM"
   },
   "SAKSOFT": {
    "flags": [
