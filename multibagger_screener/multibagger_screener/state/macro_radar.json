@@ -1,15 +1,15 @@
 {
  "ok": true,
- "generated": "2026-12-21T19:57:20",
+ "generated": "2026-12-22T17:40:54",
  "window_days": 45,
  "half_life_days": 21.0,
- "headlines_read": 7993,
- "policy_hits": 7,
- "stories": 7,
+ "headlines_read": 8127,
+ "policy_hits": 6,
+ "stories": 6,
  "themes": {
   "datacentre": {
-   "pressure": 0.296,
-   "pos_flow": 0.2598,
+   "pressure": 0.288,
+   "pos_flow": 0.2513,
    "neg_flow": 0.0,
    "n_scored": 2,
    "n_attn": 1,
@@ -29,7 +29,7 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.1941
+     "weight": 0.1878
     },
     {
      "title": "SpaceX Receives Government Approval to Launch Space Data Centers",
@@ -46,7 +46,7 @@
      "hedged": false,
      "sources": 1,
      "retellings": 1,
-     "weight": 0.0657
+     "weight": 0.0636
     }
    ]
   },
@@ -109,14 +109,6 @@
    "n_scored": 0,
    "n_attn": 1,
    "top": []
-  },
-  "railways": {
-   "pressure": 0.0,
-   "pos_flow": 0.0,
-   "neg_flow": 0.0,
-   "n_scored": 0,
-   "n_attn": 1,
-   "top": []
   }
  },
  "events": [
@@ -135,7 +127,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.1941
+   "weight": 0.1878
   },
   {
    "title": "Power Minister inaugurates India’s largest single-site govt-owned data centre",
@@ -169,7 +161,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0657
+   "weight": 0.0636
   },
   {
    "title": "Sembcorp Green Infra IPO: Temasek-backed renewable energy company gets SEBI nod for  ₹3,750 crore public issue",
@@ -203,7 +195,7 @@
    "hedged": false,
    "sources": 1,
    "retellings": 1,
-   "weight": 0.0401
+   "weight": 0.0388
   },
   {
    "title": "Centre bans export of unsorted waste, scrap of lithium-ion batteries",
@@ -221,23 +213,6 @@
    "sources": 1,
    "retellings": 1,
    "weight": 0.0288
-  },
-  {
-   "title": "1,000 extra trains between Delhi, Mumbai, Kolkata and Chennai to ease waiting lists, Railway ministry plans four parallel tracks on 7 major corridors",
-   "date": "2026-11-07T17:32:05",
-   "source": "The Economic Times",
-   "link": "https://economictimes.indiatimes.com/industry/transportation/railways/1000-extra-trains-between-delhi-mumbai-kolkata-and-chennai-to-ease-waiting-lists-railway-ministry-plans-four-parallel-tracks-on-7-major-corridors/articleshow/135635762.cms",
-   "themes": [
-    "railways"
-   ],
-   "polarity": "attn",
-   "event": "",
-   "amount_cr": null,
-   "tier": 1,
-   "hedged": true,
-   "sources": 1,
-   "retellings": 1,
-   "weight": 0.0253
   }
  ]
 }

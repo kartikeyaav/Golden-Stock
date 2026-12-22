@@ -428,224 +428,222 @@
   ],
   [
    "2026-12-21",
-   1023047.21
+   1022836.67
+  ],
+  [
+   "2026-12-22",
+   1014303.36
   ]
  ],
  "preview": {
-  "asof": "2026-12-21",
+  "asof": "2026-12-22",
   "exposure": 0.5,
-  "breadth": 40.2,
-  "eligible": 627,
+  "breadth": 38.1,
+  "eligible": 629,
   "targets": [
    {
-    "sym": "CUPID",
-    "rank": 1,
-    "score": 4.489,
-    "r6": 140.5,
-    "r12": 382.1,
-    "vol": 58.7,
+    "sym": "STLTECH",
+    "rank": 17,
+    "score": 2.468,
+    "r6": -11.9,
+    "r12": 408.2,
+    "vol": 64.0,
     "held": true,
-    "close": 431.7
+    "close": 540.3
+   },
+   {
+    "sym": "CUPID",
+    "rank": 3,
+    "score": 3.859,
+    "r6": 120.6,
+    "r12": 339.9,
+    "vol": 59.1,
+    "held": true,
+    "close": 402.9
    },
    {
     "sym": "WELCORP",
-    "rank": 11,
-    "score": 2.892,
-    "r6": 68.0,
-    "r12": 203.8,
-    "vol": 46.6,
+    "rank": 14,
+    "score": 2.538,
+    "r6": 57.7,
+    "r12": 185.7,
+    "vol": 46.7,
     "held": true,
-    "close": 2362.4
+    "close": 2294.2
    },
    {
     "sym": "SHILPAMED",
-    "rank": 9,
-    "score": 2.966,
-    "r6": 66.6,
-    "r12": 197.4,
-    "vol": 44.2,
+    "rank": 10,
+    "score": 2.779,
+    "r6": 64.6,
+    "r12": 184.7,
+    "vol": 44.3,
     "held": true,
-    "close": 965.85
+    "close": 940.7
    },
    {
     "sym": "SANSERA",
     "rank": 6,
-    "score": 3.136,
-    "r6": 67.5,
-    "r12": 205.7,
-    "vol": 43.1,
+    "score": 3.052,
+    "r6": 65.9,
+    "r12": 203.2,
+    "vol": 43.2,
     "held": true,
-    "close": 5270.6
+    "close": 5219.6
    },
    {
     "sym": "LAURUSLABS",
-    "rank": 2,
-    "score": 3.855,
-    "r6": 85.0,
-    "r12": 157.4,
-    "vol": 33.2,
+    "rank": 1,
+    "score": 4.18,
+    "r6": 97.2,
+    "r12": 168.7,
+    "vol": 33.7,
     "held": true,
-    "close": 2690.6
+    "close": 2860.0
    },
    {
     "sym": "CPPLUS",
-    "rank": 26,
-    "score": 2.062,
-    "r6": 19.4,
-    "r12": 177.0,
+    "rank": 30,
+    "score": 1.862,
+    "r6": 17.9,
+    "r12": 162.4,
     "vol": 42.6,
     "held": true,
-    "close": 4319.9
+    "close": 4194.9
    },
    {
     "sym": "DIACABS",
-    "rank": 5,
-    "score": 3.315,
-    "r6": 104.5,
-    "r12": 197.0,
-    "vol": 47.9,
+    "rank": 8,
+    "score": 2.845,
+    "r6": 90.3,
+    "r12": 173.4,
+    "vol": 48.3,
     "held": true,
-    "close": 418.1
+    "close": 392.55
    },
    {
     "sym": "SKYGOLD",
-    "rank": 15,
-    "score": 2.576,
-    "r6": 79.7,
-    "r12": 183.4,
-    "vol": 52.2,
+    "rank": 18,
+    "score": 2.466,
+    "r6": 79.9,
+    "r12": 170.3,
+    "vol": 52.1,
     "held": true,
-    "close": 904.5
+    "close": 898.1
    },
    {
     "sym": "SONACOMS",
-    "rank": 13,
-    "score": 2.613,
-    "r6": 58.6,
-    "r12": 98.3,
-    "vol": 32.0,
+    "rank": 16,
+    "score": 2.506,
+    "r6": 56.0,
+    "r12": 95.8,
+    "vol": 32.1,
     "held": true,
-    "close": 985.0
+    "close": 965.95
    },
    {
     "sym": "ATHERENERG",
-    "rank": 3,
-    "score": 3.842,
-    "r6": 122.7,
-    "r12": 214.1,
-    "vol": 46.7,
+    "rank": 4,
+    "score": 3.676,
+    "r6": 116.3,
+    "r12": 210.3,
+    "vol": 46.8,
     "held": true,
-    "close": 2205.0
+    "close": 2160.0
    },
    {
     "sym": "AKUMS",
-    "rank": 16,
-    "score": 2.518,
-    "r6": 52.6,
-    "r12": 119.1,
-    "vol": 34.9,
+    "rank": 12,
+    "score": 2.565,
+    "r6": 56.9,
+    "r12": 115.8,
+    "vol": 34.8,
     "held": true,
-    "close": 936.2
+    "close": 956.35
    },
    {
     "sym": "WELSPUNLIV",
-    "rank": 29,
-    "score": 1.931,
-    "r6": 62.1,
-    "r12": 102.8,
-    "vol": 45.4,
+    "rank": 37,
+    "score": 1.718,
+    "r6": 56.1,
+    "r12": 91.5,
+    "vol": 45.8,
     "held": true,
-    "close": 275.35
+    "close": 261.2
+   },
+   {
+    "sym": "SIGMAADV",
+    "rank": 2,
+    "score": 4.002,
+    "r6": 61.9,
+    "r12": 442.8,
+    "vol": 56.7,
+    "held": true,
+    "close": 995.9
    },
    {
     "sym": "SHREEJISPG",
-    "rank": 4,
-    "score": 3.735,
-    "r6": 96.4,
-    "r12": 190.8,
-    "vol": 40.3,
+    "rank": 5,
+    "score": 3.4,
+    "r6": 88.9,
+    "r12": 177.6,
+    "vol": 40.7,
     "held": true,
-    "close": 958.75
+    "close": 908.9
    },
    {
     "sym": "MBAPL",
-    "rank": 8,
-    "score": 2.993,
-    "r6": 71.8,
-    "r12": 145.0,
-    "vol": 37.7,
+    "rank": 9,
+    "score": 2.788,
+    "r6": 67.3,
+    "r12": 136.3,
+    "vol": 37.8,
     "held": true,
-    "close": 196.68
+    "close": 192.93
    },
    {
     "sym": "ANANDRATHI",
-    "rank": 12,
-    "score": 2.688,
-    "r6": 31.8,
-    "r12": 67.2,
+    "rank": 15,
+    "score": 2.522,
+    "r6": 28.7,
+    "r12": 65.9,
     "vol": 19.1,
     "held": true,
-    "close": 2510.0
+    "close": 2487.9
    },
    {
     "sym": "RUBICON",
-    "rank": 10,
-    "score": 2.899,
-    "r6": 49.4,
-    "r12": 217.2,
-    "vol": 43.7,
+    "rank": 11,
+    "score": 2.729,
+    "r6": 47.7,
+    "r12": 204.5,
+    "vol": 43.5,
     "held": true,
-    "close": 2079.4
+    "close": 2092.9
    },
    {
     "sym": "THELEELA",
-    "rank": 14,
-    "score": 2.586,
-    "r6": 61.1,
-    "r12": 91.1,
+    "rank": 13,
+    "score": 2.54,
+    "r6": 61.0,
+    "r12": 88.4,
     "vol": 31.9,
     "held": true,
-    "close": 786.95
+    "close": 778.9
    },
    {
     "sym": "SAILIFE",
     "rank": 7,
-    "score": 3.084,
-    "r6": 78.5,
-    "r12": 134.5,
+    "score": 2.938,
+    "r6": 73.4,
+    "r12": 132.3,
     "vol": 36.8,
     "held": true,
-    "close": 2151.5
-   },
-   {
-    "sym": "SUDEEPPHRM",
-    "rank": 17,
-    "score": 2.354,
-    "r6": 82.3,
-    "r12": 125.7,
-    "vol": 47.7,
-    "held": false,
-    "close": 1551.3
-   },
-   {
-    "sym": "PVRINOX",
-    "rank": 18,
-    "score": 2.268,
-    "r6": 68.9,
-    "r12": 57.6,
-    "vol": 32.6,
-    "held": false,
-    "close": 1671.4
+    "close": 2118.1
    }
   ],
-  "adds": [
-   "PVRINOX",
-   "SUDEEPPHRM"
-  ],
-  "drops": [
-   "SIGMAADV",
-   "STLTECH"
-  ]
+  "adds": [],
+  "drops": []
  },
- "updated": "2026-12-21 20:03"
+ "updated": "2026-12-22 17:45"
 }
