@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-22 17:48",
+ "generated": "2026-12-23 17:32",
  "n_checked": 1003,
  "n_flagged": 76,
- "asm_total": 154,
+ "asm_total": 158,
  "syms": {
   "AEGISVOPAK": {
    "flags": [
@@ -351,6 +351,11 @@
   "GREAVESCOT": {
    "flags": [
     {
+     "code": "ASM",
+     "detail": "LT Stage I",
+     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
+    },
+    {
      "code": "BAND 10%",
      "detail": "10% circuit band",
      "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
@@ -358,7 +363,7 @@
    ],
    "band": 10.0,
    "series": "EQ",
-   "worst": "BAND 10%"
+   "worst": "ASM"
   },
   "HAPPYFORGE": {
    "flags": [
@@ -813,6 +818,18 @@
    "series": "EQ",
    "worst": "BAND 10%"
   },
+  "AGIIL": {
+   "flags": [
+    {
+     "code": "BAND 10%",
+     "detail": "10% circuit band",
+     "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
+    }
+   ],
+   "band": 10.0,
+   "series": "EQ",
+   "worst": "BAND 10%"
+  },
   "GOPAL": {
    "flags": [
     {
@@ -839,18 +856,6 @@
     }
    ],
    "band": 10.0,
-   "series": "EQ",
-   "worst": "ASM"
-  },
-  "CHEMPLASTS": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "ST Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
    "series": "EQ",
    "worst": "ASM"
   },
@@ -884,9 +889,14 @@
      "code": "ASM",
      "detail": "LT Stage I",
      "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
+    },
+    {
+     "code": "BAND 10%",
+     "detail": "10% circuit band",
+     "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
     }
    ],
-   "band": 20.0,
+   "band": 10.0,
    "series": "EQ",
    "worst": "ASM"
   },
@@ -948,18 +958,6 @@
    "series": "EQ",
    "worst": "BAND 10%"
   },
-  "HPL": {
-   "flags": [
-    {
-     "code": "ASM",
-     "detail": "ST Stage I",
-     "why": "exchange flag for manipulation or abnormal volatility. 100% margin, no intraday leverage."
-    }
-   ],
-   "band": 20.0,
-   "series": "EQ",
-   "worst": "ASM"
-  },
   "SHANTIGOLD": {
    "flags": [
     {
@@ -971,6 +969,18 @@
    "band": 20.0,
    "series": "EQ",
    "worst": "ASM"
+  },
+  "MANAKCOAT": {
+   "flags": [
+    {
+     "code": "BAND 10%",
+     "detail": "10% circuit band",
+     "why": "the day's range is narrower than a normal ATR stop, so a gap to the limit fills no stop at all."
+    }
+   ],
+   "band": 10.0,
+   "series": "EQ",
+   "worst": "BAND 10%"
   },
   "BAJAJHCARE": {
    "flags": [
